@@ -1,6 +1,10 @@
 name: Extract Zamboni 450 parts list
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/extract-pdf.yml'
 permissions:
   contents: write
 jobs:
@@ -43,6 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -rf extraction/previews\n          git add -f extraction/
+          rm -rf extraction/previews
+          git add -f extraction/
           git commit -m "Extract searchable text from Zamboni 450 parts list" || echo "No changes"
           git push
