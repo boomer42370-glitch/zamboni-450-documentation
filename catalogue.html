@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalogue complet — Zamboni 450</title>
+<style>
+:root{font-family:Arial,sans-serif;color:#17212b;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}header{background:#152b40;color:#fff;padding:18px 22px}header h1{margin:0 0 5px;font-size:23px}header p{margin:0;color:#d4e0ea}.wrap{max-width:1600px;margin:auto;padding:16px}.notice{background:#fff4d8;border:1px solid #e8cc80;border-radius:8px;padding:11px 14px;margin-bottom:13px;font-size:13px}.tabs,.subtabs{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.tabs button,.subtabs button{border:1px solid #aebbc5;background:#fff;border-radius:7px;padding:9px 12px;cursor:pointer;font-weight:600}.tabs button.active,.subtabs button.active{background:#173d5c;color:#fff;border-color:#173d5c}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340px,.9fr);gap:14px}.panel{background:#fff;border:1px solid #dce2e7;border-radius:10px;padding:13px;min-width:0}.panel h2{font-size:17px;margin:0 0 10px}.pdfbox{height:690px;border:1px solid #d5dce2;border-radius:7px;overflow:hidden;background:#e8edf1}.pdfbox iframe{width:100%;height:100%;border:0}.pagebar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:9px 0}.pagebar button,.action{border:0;border-radius:6px;background:#17618d;color:white;padding:8px 11px;cursor:pointer}.pagebar button:disabled{opacity:.4}.muted{font-size:12px;color:#66737e}.search{width:100%;padding:11px;border:1px solid #bac5cf;border-radius:7px;margin-bottom:8px}.results{max-height:330px;overflow:auto;border:1px solid #e4e9ed;border-radius:7px}.result{padding:9px;border-bottom:1px solid #edf0f2;font-size:13px;display:grid;grid-template-columns:1fr auto;gap:8px}.result small{display:block;color:#63717d;margin-top:3px;white-space:pre-wrap}.result button,.remove{border:0;border-radius:5px;background:#17618d;color:#fff;padding:7px;cursor:pointer}.quote{margin-top:14px;border-top:1px solid #dfe5e9;padding-top:12px}.qrow{display:grid;grid-template-columns:1fr 65px 28px;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #edf0f2;font-size:12px}.qrow input{width:100%;padding:6px;border:1px solid #cbd4db;border-radius:5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.secondary{background:#596875}.empty{padding:15px;text-align:center;color:#71808b}.foot{font-size:11px;color:#65727d;margin-top:10px}@media(max-width:900px){.layout{grid-template-columns:1fr}.pdfbox{height:560px}}@media print{header,.notice,.tabs,.subtabs,.layout>section:first-child,.search,.results,.actions,.foot{display:none!important}.layout{display:block}.panel{border:0}.quote{display:block!important}}
+</style></head>
+<body><header><h1>Zamboni 450 — Catalogue complet des pièces</h1><p>Navigation par thèmes et sous-ensembles · Références du catalogue constructeur DM-20376 / REV 07/22/26</p></header>
+<div class="wrap"><div class="notice"><b>Important :</b> les vues et tableaux sont ceux du PDF constructeur. Vérifie toujours le numéro de série et la configuration de la machine avant commande. GEN 1 / GEN 2 sont séparées lorsque le catalogue les distingue. Le devis est une liste de pièces sans prix.</div>
+<div class="tabs" id="groups"></div><div class="subtabs" id="sections"></div>
+<div class="layout"><section class="panel"><h2 id="viewTitle">Vue et planches constructeur</h2><div class="pagebar"><button id="prev">◀ Page précédente</button><span id="pageLabel" class="muted"></span><button id="next">Page suivante ▶</button><a id="openPdf" class="muted" target="_blank" rel="noopener">Ouvrir le PDF complet</a></div><div class="pdfbox"><iframe id="pdf" title="Catalogue constructeur Zamboni 450"></iframe></div><p class="foot">Le lecteur affiche la page originale du PDF. Utilise les commandes du lecteur pour zoomer et examiner les traits de repérage.</p></section>
+<section class="panel"><h2>Recherche dans tout le catalogue</h2><input id="search" class="search" type="search" placeholder="N° de pièce, repère ou désignation…"><div id="results" class="results"><div class="empty">Chargement de l'index constructeur…</div></div>
+<div class="quote"><h2>Mon devis</h2><div id="quote"><div class="empty">Ajoute les pièces souhaitées depuis les résultats.</div></div><div class="actions"><button class="action" onclick="window.print()">Imprimer / enregistrer en PDF</button><button class="action secondary" id="clear">Vider le devis</button></div><p class="foot">Aucun prix n'est affiché. Tu peux modifier les quantités et supprimer chaque ligne.</p></div></section></div></div>
+<script>
+const groups=[
+{name:"1 · Moteur et pompes",sections:[["1.10","Motor and Pumps",6,11],["1.20","Motor Module To Chassis Mounting",12,13],["1.70","Hydrostatic Motor & Fittings",14,15]]},
+{name:"2 · Systèmes électriques",sections:[["2.10","Electrical Control Panel",16,17],["2.20","Electrical Control Enclosure",18,19],["2.30","Battery Pack Assembly & Chargers",20,30],["2.40","Dash Components",31,32],["2.50","Wiring Diagram",33,34]]},
+{name:"3 · Essieux et transmission",sections:[["3.10","Front And Rear Axles, Steering & Suspension",35,37],["3.20","Front Axle Assembly",38,41],["3.30","Rear Axle Assembly",42,45],["3.40","Tire Wash (Optional)",46,47],["3.50","Transfer Case & Drive Line",48,49]]},
+{name:"4 · Commandes du véhicule",sections:[["4.10","Steering & Braking Systems",50,52],["4.20","Hydrostatic Drive Control",53,54]]},
+{name:"5 · Carrosserie et siège",sections:[["5.10","Body Panels Front & Side, & Guide Roll",55,56],["5.20","Operator’s Seat & Rear Body Panels",57,59]]},
+{name:"6 · Convoyeur à neige",sections:[["6.10","Vertical Conveyor & Optional Snow Breaker",60,62],["6.10B","Hydraulic Snow Breaker",63,64]]},
+{name:"7 · Système hydraulique",sections:[["7.10","Hydraulic System Components",65,67],["7.20","Hydraulic System Hoses",68,70],["7.30","Hydraulic Oil Tank, Filter & Fittings",71,72]]},
+{name:"8 · Réservoirs à neige",sections:[["8.10","Front Dumping Snow Tank & Lid",73,75],["8.20","Side Dumping Snow Tank & Lid (Optional)",76,77]]},
+{name:"9 · Réservoirs d’eau",sections:[["9.10","Ice Making Water Tank",78,79],["9.20","Wash Water Tank (Optional)",80,81]]},
+{name:"10 · Conditioner",sections:[["10.10","Conditioner",82,87],["10.15","Wash Water Pump",88,89],["10.20","Down Pressure Cylinder, Lift Bar & Yoke",90,91],["10.30","Board Brush System",92,96],["10.40","Edger Attachment, Bolt onto Conditioner (Optional)",97,98]]},
+{name:"11 · Roulements convoyeur",sections:[["11.10","Conveyor Bearings",99,99]]}
+];
+const $=id=>document.getElementById(id);let groupIndex=0,sectionIndex=0,page=6,maxPage=11,allText="",parts=[],quote=[];
+const pdfUrl="450%20Parts%20List%20(1).pdf";
+function current(){return groups[groupIndex].sections[sectionIndex]}
+function renderTabs(){
+ $('groups').innerHTML=groups.map((g,i)=>'<button class="'+(i===groupIndex?'active':'')+'" data-g="'+i+'">'+g.name+'</button>').join('');
+ $('groups').querySelectorAll('button').forEach(b=>b.onclick=()=>{groupIndex=+b.dataset.g;sectionIndex=0;renderTabs();selectSection()});
+ $('sections').innerHTML=groups[groupIndex].sections.map((s,i)=>'<button class="'+(i===sectionIndex?'active':'')+'" data-s="'+i+'">'+s[0]+' · '+s[1]+'</button>').join('');
+ $('sections').querySelectorAll('button').forEach(b=>b.onclick=()=>{sectionIndex=+b.dataset.s;selectSection()});
+}
+function showPage(p){page=Math.max(current()[2],Math.min(maxPage,p));$('pdf').src=pdfUrl+'#page='+page+'&zoom=page-width';$('pageLabel').textContent='Page '+page+' / '+maxPage+' · '+current()[1];$('prev').disabled=page<=current()[2];$('next').disabled=page>=maxPage;$('openPdf').href=pdfUrl+'#page='+page}
+function selectSection(){const s=current();maxPage=s[3];renderTabs();$('viewTitle').textContent=s[0]+' — '+s[1];showPage(s[2])}
+$('prev').onclick=()=>showPage(page-1);$('next').onclick=()=>showPage(page+1);
+function addPart(p){const k=p.no+'|'+p.desc;let x=quote.find(q=>q.key===k);if(x)x.qty++;else quote.push({key:k,no:p.no,desc:p.desc,qty:1});renderQuote()}
+function renderResults(){
+ const q=$('search').value.trim().toLowerCase();let matches=parts.filter(p=>!q||(p.no+' '+p.desc+' '+p.context).toLowerCase().includes(q)).slice(0,150);
+ $('results').innerHTML=matches.length?matches.map((p,i)=>'<div class="result"><div><b>'+esc(p.no)+'</b><small>'+esc(p.desc)+'\n'+esc(p.context)+'</small></div><button data-i="'+i+'">Ajouter</button></div>').join(''):'<div class="empty">Aucune référence trouvée. Essaie un numéro ou un autre mot.</div>';
+ $('results').querySelectorAll('button').forEach(b=>b.onclick=()=>addPart(matches[+b.dataset.i]));
+}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderQuote(){
+ $('quote').innerHTML=quote.length?quote.map((p,i)=>'<div class="qrow"><div><b>'+esc(p.no)+'</b><br>'+esc(p.desc)+'</div><input type="number" min="1" value="'+p.qty+'" data-q="'+i+'"><button class="remove" data-r="'+i+'">×</button></div>').join(''):'<div class="empty">Aucune pièce ajoutée.</div>';
+ $('quote').querySelectorAll('[data-q]').forEach(e=>e.onchange=()=>{quote[+e.dataset.q].qty=Math.max(1,+e.value||1);renderQuote()});
+ $('quote').querySelectorAll('[data-r]').forEach(e=>e.onclick=()=>{quote.splice(+e.dataset.r,1);renderQuote()});
+}
+$('clear').onclick=()=>{quote=[];renderQuote()};$('search').oninput=renderResults;
+fetch('extraction/texte_extrait.txt').then(r=>{if(!r.ok)throw Error('Index introuvable');return r.text()}).then(t=>{
+ allText=t;const lines=t.split(/\r?\n/);const re=/\b[A-Z0-9]{1,4}-[A-Z0-9]{3,}[A-Z0-9-]*\b/;
+ for(let i=0;i<lines.length;i++){const m=lines[i].trim().match(re);if(!m)continue;const no=m[0];let desc=lines.slice(i+1,i+4).map(x=>x.trim()).filter(Boolean).join(' ').slice(0,180);if(!desc)desc='Référence constructeur';let ctx='';for(let j=i;j>=Math.max(0,i-12);j--){if(/===== PAGE/.test(lines[j])){ctx=lines[j].replace(/[=]/g,'').trim();break}}parts.push({no,desc,context:ctx})}
+ $('search').placeholder='Rechercher parmi '+parts.length+' occurrences constructeur…';renderResults();
+}).catch(e=>$('results').innerHTML='<div class="empty">Erreur de chargement de l’index : '+esc(e.message)+'</div>');
+renderTabs();selectSection();renderQuote();
+</script></body></html>
