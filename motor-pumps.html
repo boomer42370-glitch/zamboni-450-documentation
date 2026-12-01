@@ -35,7 +35,7 @@ function renderList(){
  $('partlist').innerHTML=items.map(p=>'<div class="row"><b>Rep. '+p.item+'</b><div><b>'+p.partNo+'</b><small>'+p.description+'</small><small>Qté catalogue : '+p.qty+' · S/N '+p.serialRange+'</small></div><button data-index="'+data.items.indexOf(p)+'">Ajouter</button></div>').join('')||'<div class="empty">Le repère '+window.selected+' est visible sur le dessin, mais aucune référence correspondante n’est indiquée dans le tableau constructeur de cette famille.</div>';
  $('partlist').querySelectorAll('button').forEach(b=>b.onclick=()=>add(Number(b.dataset.index)));
  $('markers').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.item===window.selected));
- $('hotspots').querySelectorAll('.hotspot').forEach(b=>b.classList.toggle('active',b.dataset.item===window.selected));
+ // Aucun repère cliquable n'est superposé au dessin : sélection via les boutons sous l'image.
 }
 function renderHotspots(g){ /* Les repères sont volontairement proposés uniquement sous le dessin. */ }
 function itemsForGeneration(g){return data.items.filter(p=>p.generation===g)}
