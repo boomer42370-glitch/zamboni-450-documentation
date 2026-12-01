@@ -19,7 +19,7 @@ jobs:
           pip install pymupdf
       - name: Extract PDF text and page previews
         run: |
-          mkdir -p extraction/previews
+          mkdir -p extraction/previews extraction/diagrams
           python - <<'PY'
           import fitz, os
           pdf_path = "450 Parts List (1).pdf"
@@ -31,6 +31,9 @@ jobs:
                   out.write(page.get_text("text"))
                   pix = page.get_pixmap(matrix=fitz.Matrix(1.0,1.0), alpha=False)
                   pix.save(f"extraction/previews/page-{i+1:03}.png")
+                  if i in (5, 8):
+                      diagram = page.get_pixmap(matrix=fitz.Matrix(2.0,2.0), alpha=False)
+                      diagram.save(f"extraction/diagrams/page-{i+1:03}.png")
           with open("extraction/nombre_pages.txt", "w") as f:
               f.write(str(len(doc)))
           PY
