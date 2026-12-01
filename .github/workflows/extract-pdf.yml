@@ -75,6 +75,38 @@ jobs:
           with open("extraction/diagrams/dimensions.json", "w") as f:
               json.dump(out, f, indent=2)
           PY
+      - name: Extract vector callout positions
+        run: |
+          python - <<'PY'
+          import fitz, json, re
+          doc = fitz.open("450 Parts List (1).pdf")
+          result = {}
+          for n in (6, 9):
+              page = doc[n-1]
+              labels = []
+              for block in page.get_text("dict")["blocks"]:
+                  for line in block.get("lines", []):
+                      for span in line.get("spans", []):
+                          label = span["text"].strip()
+                          if re.fullmatch(r"\\d{1,2}", label):
+                              x0, y0, x1, y1 = span["bbox"]
+                              labels.append({
+                                  "label": label,
+                                  "x": round((x0+x1)/2/page.rect.width*100, 4),
+                                  "y": round((y0+y1)/2/page.rect.height*100, 4),
+                                  "font": span.get("font", ""),
+                                  "size": round(span.get("size", 0), 2)
+                              })
+              result[f"page-{n:03}"] = {
+                  "width": page.rect.width,
+                  "height": page.rect.height,
+                  "labels": labels
+              }
+          with open("extraction/diagrams/callout_positions.json", "w", encoding="utf-8") as f:
+              json.dump(result, f, ensure_ascii=False, indent=2)
+          print("Vector callouts:", {k: len(v["labels"]) for k,v in result.items()})
+          print("Detected labels:", {k: sorted(set(x["label"] for x in v["labels"])) for k,v in result.items()})
+          PY
       - name: Commit extracted text
         run: |
           git config user.name "github-actions[bot]"
