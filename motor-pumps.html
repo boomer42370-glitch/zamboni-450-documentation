@@ -10,7 +10,9 @@
 <div class="controls"><input id="search" type="search" placeholder="Rechercher une référence ou une désignation…" style="flex:1;min-width:230px"><select id="generation"><option value="GEN 1">GEN 1 — S/N 12276 à 14664</option><option value="GEN 2">GEN 2 — S/N 14665 et suivants</option></select></div>
 <div class="layout"><section class="panel"><h2>Vue éclatée constructeur</h2><div class="drawing"><canvas id="model3d" class="model3d" aria-label="Vue éclatée 3D schématique du moteur et des pompes"></canvas></div><div class="model-controls"><button id="explode">Vue éclatée</button><button id="assemble">Vue assemblée</button><button id="resetView">Réinitialiser la vue</button></div><p class="model-note">Modèle 3D schématique reconstruit à partir des planches constructeur. Les formes et espacements sont indicatifs, pas des plans CAO Zamboni.</p><div class="caption" id="diagramCaption">Sélectionnez un repère dans la liste située sous le dessin pour afficher les pièces correspondantes.</div><h2 style="margin-top:16px">Numéros des repères</h2><div class="parts" id="markers"></div></section>
 <section class="panel quote-panel"><h2>Pièces de la famille</h2><div class="partlist" id="partlist"></div><h2 style="margin-top:20px">Mon devis</h2><div id="quote"><div class="empty">Cliquez sur « Ajouter » pour constituer votre devis.</div></div><div class="actions"><button class="action" onclick="window.print()">Imprimer / enregistrer en PDF</button><button class="action secondary" id="clear">Vider le devis</button></div><p class="foot">Le devis contient uniquement les pièces ajoutées. Modifiez les quantités ou supprimez les lignes si nécessaire.</p></section></div></div>
-<script>
+<script type="module">
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+import { OrbitControls } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js";
 let data,quote=[];
 const $=id=>document.getElementById(id);
 let scene,camera,renderer,orbit,modelRoot,parts3d=[],exploded=true,selected3d=null;
