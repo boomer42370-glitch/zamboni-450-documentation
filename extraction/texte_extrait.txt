@@ -1,0 +1,10481 @@
+Document: 450 Parts List (1).pdf
+Nombre de pages: 99
+
+
+
+===== PAGE 1 =====
+PARTS LIST
+450
+MODEL
+ELECTRIC
+DM-20376 / REV 07/22/26
+M
+A
+D
+E
+ 
+I
+N
+ 
+U
+S
+A
+  Zamboni USA
+Zamboni Company USA, Inc.
+15714 Colorado Ave.
+Paramount, CA USA 90723-4211
+ (562) 633-0751     
+ (562) 633-9365
+M
+A
+D
+E
+I
+N
+ 
+C
+A
+N
+A
+D
+A
+ 
+•
+ 
+F
+A
+B
+R
+I
+Q
+U
+É
+ 
+A
+U
+ 
+C
+A
+N
+A
+D
+A
+  Zamboni Canada
+Zamboni Company Ltd.
+38 Morton Ave. East, Box 1388
+Brantford, ON Canada N3T 5T6
+ (519) 758-5000     
+ (519) 758-0500
+M
+A
+D
+E
+I
+N
+ 
+C
+A
+N
+A
+D
+A
+ 
+•
+ 
+F
+A
+B
+R
+I
+Q
+U
+É
+ 
+A
+U
+ 
+C
+A
+N
+A
+D
+A
+  Zamboni Quebec
+Robert Boileau Inc.
+4255 Rue Hickmore
+Saint-Laurent, Québec H4T 1S5 Canada
+ (514) 333-8420     
+ (877) 333-8420
+M
+A
+D
+E
+ 
+I
+N
+ 
+S
+W
+E
+D
+E
+N
+  Zamboni Europe
+Zamboni Europe AB
+Murarmörkret 4
+SE-811 74 Österfärnebo Sweden
+ +46 291 206 80     
+ +46 291 206 83
+
+
+===== PAGE 2 =====
+In addition to following proper operational procedures, periodic lubrication and maintenance is important for the safe 
+and reliable performance of your Zamboni ice resurfacing machine.
+Improper operation, improper maintenance or lack of maintenance of this machine is dangerous and could result in 
+injury or death. 
+Read, understand and observe all safety precautions, warnings and labels described in this machine’s Operating 
+Instructions before performing lubrication or maintenance and prior to operating this machine.
+These warnings in the manuals and on the machine are identified by the symbol:
+IMPORTANT SAFETY NOTICE
+DANGER
+DANGER
+Do not operate or perform maintenance on this machine unless you have read and understood the 
+machine’s Operating Instructions. Improper machine operation and maintenance is dangerous and 
+could result in injury or death. Contact Zamboni for free replacement manuals. Proper operation 
+and maintenance is your responsibility.
+Operations that may cause product damage are identified on the product and in this publication. 
+Zamboni cannot anticipate every possible circumstance that might involve potential hazard.
+WHEN ORDERING REPLACEMENT PARTS, PLEASE SUPPLY THE FOLLOWING:
+•	 Part Number (please use the new part number if old and new are listed) 
+•	 Description
+•	 Quantity required
+•	 Model number and serial number of your machine
+•	 Shipping instructions (air, surface, parcel post)
+For a list of the most current publications or if you have any questions regarding the correct part number for your 
+machine, please contact your Zamboni Authorized Distributor. You can locate your Authorized Distributor online at: 
+https://zamboni.com/distributor-locator/
+This Parts List is applicable to all Zamboni Model 450 ice resurfacers and includes identification of optional equipment 
+not present on all machines.
+The right column of the Parts List indicates the serial number range of the machines for which a given part is 
+applicable. Items which are listed without an index number are usually closely related to the preceding indexed item 
+and in most cases identify a fastener used with that indexed item.
+M
+A
+D
+E
+ 
+I
+N
+ 
+U
+S
+A
+  Zamboni USA
+Zamboni Company USA, Inc.
+15714 Colorado Ave.
+Paramount, CA USA 90723-4211
+ (562) 633-0751     
+ (562) 633-9365
+M
+A
+D
+E
+I
+N
+ 
+C
+A
+N
+A
+D
+A
+ 
+•
+ 
+F
+A
+B
+R
+I
+Q
+U
+É
+ 
+A
+U
+ 
+C
+A
+N
+A
+D
+A
+  Zamboni Canada
+Zamboni Company Ltd.
+38 Morton Ave. East, Box 1388
+Brantford, ON Canada N3T 5T6
+ (519) 758-5000     
+ (519) 758-0500
+M
+A
+D
+E
+I
+N
+ 
+C
+A
+N
+A
+D
+A
+ 
+•
+ 
+F
+A
+B
+R
+I
+Q
+U
+É
+ 
+A
+U
+ 
+C
+A
+N
+A
+D
+A
+  Zamboni Quebec
+Robert Boileau Inc.
+4255 Rue Hickmore
+Saint-Laurent, Québec H4T 1S5 Canada
+ (514) 333-8420     
+ (877) 333-8420
+M
+A
+D
+E
+ 
+I
+N
+ 
+S
+W
+E
+D
+E
+N
+  Zamboni Europe
+Zamboni Europe AB
+Murarmörkret 4
+SE-811 74 Österfärnebo Sweden
+ +46 291 206 80     
+ +46 291 206 83
+
+
+===== PAGE 3 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+3
+Table of Contents
+Table of Contents
+Introduction  
+  5
+Motor and Pumps  
+  6
+1.10 Motor and Pumps
+6
+Motor and Pumps  
+  12
+1.20 Motor Module To Chassis Mounting
+12
+1.70 Hydrostatic Motor & Fittings
+14
+Electrical Systems  
+  16
+2.10 Electrical Control Panel
+16
+2.20 Electrical Control Enclosure
+18
+2.30 Battery Pack Assembly & Chargers
+20
+2.40 Dash Components
+31
+2.50 Wiring Diagram
+23
+Axles, Wheels, Tires, Drive Line, Transfer Case  
+  35
+3.10 Front And Rear Axles, Steering & Suspension
+35
+3.20 Front Axle Assembly
+38
+3.30 Rear Axle Assembly
+42
+3.40 Tire Wash (Optional)
+46
+3.50 Transfer Case & Drive Line
+48
+Vehicle Control Systems  
+  50
+4.10 Steering & Braking Systems
+50
+4.20 Hydrostatic Drive Control
+53
+Operator’s Seat, Body Panels, Guide Roll, Nameplates  
+  55
+5.10 Body Panels Front & Side, & Guide Roll
+55
+5.20 Operator’s Seat & Rear Body Panels
+57
+Vertical Conveyor & Snow Breaker  
+  60
+6.10 Vertical Conveyor & Optional Snow Breaker
+60
+6.10 Hydraulic Snow Breaker
+63
+Hydraulic System  
+  65
+7.10 Hydraulic System Components
+65
+7.20 Hydraulic System Hoses
+68
+7.30 Hydraulic Oil Tank, Filter & Fittings
+71
+Snow Tanks  
+  73
+8.10 Front Dumping Snow Tank & Lid
+73
+8.20 Side Dumping Snow Tank & Lid (Optional)
+76
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 4 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+4
+Table of Contents
+Table of Contents
+Water Tanks  
+  78
+9.10 Ice Making Water Tank
+78
+9.20 Wash Water Tank (Optional)
+80
+Conditioner  
+  82
+10.10 Conditioner
+82
+10.15 Wash Water Pump
+88
+10.20 Down Pressure Cylinder, Lift Bar & Yoke
+90
+10.30 Board Brush System
+92
+10.40 Edger Attachment, Bolt onto Conditioner (Optional)
+97
+Conveyor Bearings  
+  99
+11.10 Conveyor Bearings
+99
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 5 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Introduction :   Ice Making Water Tank
+5
+Introduction
+Introduction
+The serial number of this machine is
+450 – 
+The motor serial number is
+The motor code number is
+Paint colour codes & brand
+Sherwin Williams Genesis Acrylic Urethane
+Snow tank colour
+Body colour
+This parts list is applicable for all Zamboni Model 450 ice resurfacers. The right-hand column of the listing 
+contains the serial numbers of the machines for which a given part is usable. When two or more part numbers 
+are listed under a single index number, one part is used for one series of machines and the other part (or 
+parts) is used in the same physical location for the serial numbers listed opposite the part number.
+Be certain to include the following information when ordering parts from Zamboni:
+1.	 Part number, item description and quantity required.
+2.	 Model and serial number of your machine.
+3.	 Shipping instructions (air, surface, parcel post).
+If you have any questions concerning the correct part for your machine, please contact our customer service 
+office by mail - or call us direct.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 6 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+6
+1.10 Motor and Pumps
+Motor and Pumps
+2
+27
+22
+1
+3
+4
+5
+6
+7
+8
+9
+10
+33
+34
+19
+7
+20 21
+11
+12
+13
+14
+15
+16
+17
+19
+18
+23
+24
+25
+32
+31
+30
+40
+29
+28
+35
+36
+37
+38
+39
+26
+18
+19
+41 33 34
+GEN 1
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 7 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+7
+Motor and Pumps
+1.10 Motor and Pumps
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2L-55700
+MOTOR,96V PMAC, M450
+1
+12276-14664
+2
+2P-0404A
+PUMP,HYDROSTATIC M46,
+1
+12276-14664
+2P-0404B
+SHAFT (15T Long X 9T for 2P-0403A & 2P-0404A)
+1
+12276-14664
+2P-05872
+SHAFT BEARING (For 2P-0403A & 2P-0404A)
+1
+12276-14664
+KZ-0404S
+SHAFT KIT  
+(15T Long X 9T Long for 2P-0403A & 2P-0404A)
+1
+12276-14664
+2P-05864
+SHAFT SEAL (For 2P-0403A & 2P-0404A)
+1
+12276-14664
+2P-05869
+CRUSH RING (Charge Pump)
+1
+12276-14664
+KZ-0586P
+CONTROL SPOOL SEAL KIT  
+(For 2P-0403A, 2P-05860, 2P-05870)
+1
+12276-14664
+2P-0586L
+CONTROL SPOOL LEVER
+1
+12276-14664
+KZ-05870
+GASKET & SEAL KIT (All M46 Pumps)
+1
+12276-14664
+3
+2P-0401A
+PUMP,HYDRAULIC, V10P
+1
+12276-14664
+2P-0401K
+SEAL KIT FOR 2P-0401A PUMP
+1
+12276-14664
+4
+3M-04410
+MOUNT, ELECTRIC MOTOR, 450
+1
+12276-14664
+5
+3M-56510
+RUBBER MOUNT,650 PUMP
+4
+12276-14664
+6
+HF-22860
+3/4 SS MILITARY WASHER
+4
+12276-14664
+7
+HD-12862
+WASHER, SPECIAL (1.50 x .469 x .19 TK)
+8
+12276-14664
+8
+HA-10015
+BOLT, HEX HD (3/8-16 x 1.75)
+4
+12276-14664
+9
+5T-05230
+BRKT, PUMP SUPPORT
+1
+12276-14664
+10
+1P-03002
+NEUTRAL START & HYDROBACK
+1
+12276-14664
+11
+5T-05220
+BRKT, HYDROSTAT CABLE & NEUTRAL
+1
+12276-14664
+12
+7P-79621
+SWITCH, NEUTRAL SAFETY
+1
+12276-14664
+13
+32-04050
+HYDROBACK UNIT
+1
+12276-14664
+14
+HF-07718
+STUD, 1/4-28x2-3/4 SST
+1
+12276-14664
+15
+4J-04011
+BALL JOINT,WITH STUD
+1
+12276-14664
+16
+HA-07982
+JAM NUT, HEX (1/4-28 GR 5)
+1
+12276-14664
+17
+5T-05225
+BRKT, HYDROBACK MOUNT
+1
+12276-14664
+18
+HA-10860
+WASHER, FLAT (3/8)
+1
+12276-14664
+19
+HA-10981
+NUT, NYLOC (3/8-16 GR 5)
+10
+12276-14664
+20
+HM-17860
+WASHER, FLAT (M10)
+6
+12276-14664
+21
+HM-17011
+BOLT, HEX HD (M10x1.5x20mm)
+6
+12276-14664
+22
+3M-04420
+RISER, ELECTRIC MOTOR, 450
+1
+12276-14664
+23
+HA-10861
+WASHER, FLAT, SAE SFD (3/8)
+5
+12276-14664
+24
+HA-10862
+WASHER, LOCK (3/8)
+2
+12276-14664
+25
+HA-10114
+CAPSCREW, SKT HD (3/8-16 x 1.5)
+2
+12276-14664
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 8 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+8
+Motor and Pumps
+1.10 Motor and Pumps
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+26
+HA-10011
+BOLT, HEX HD (3/8-16 x 1)
+5
+12276-14664
+27
+F1-18040
+PLUG, MALE, O-RING BOSS, 08 (3/4 - 16)
+2
+12276-14664
+28
+F1-62360
+FITTING-STR (12JICM-16ORBM)
+2
+12276-14664
+29
+FW-4268A
+ELBOW,90 DEG MALE, 12ORB-16BEAD
+1
+12276-14664
+30
+FW-4262T
+FITTING, STR, 20 BEAD TO 16 ORBM
+1
+12276-14664
+31
+F1-62150
+FITTING-STR (08JICM-08ORBM)
+1
+12276-14664
+33
+HA-06862
+WASHER, LOCK (1/4)
+2
+12276-14664
+34
+HA-07980
+NUT, HEX (1/4-28 GR 5)
+2
+12276-14664
+35
+HD-14860
+WASHER, FLAT (1/2)
+2
+12276-14664
+36
+HA-14862
+WASHER, LOCK (1/2)
+2
+12276-14664
+37
+HA-14115
+CAPSCREW, SKT HD (1/2-13 x 1.75)
+2
+12276-14664
+38
+HA-10009
+BOLT, HEX HD (3/8-16 x 0.75)
+2
+12276-14664
+39
+HA-10995
+NUT, STOVER 3/8-16
+2
+12276-14664
+40
+FW-4277A
+FITTING-SWEPT 90 (20 BEAD-16ORBM)
+1
+12276-14664
+41
+HA-06860
+WASHER, FLAT (1/4)
+1
+12276-14664
+26
+HA-10011
+BOLT, HEX HD (3/8-16 x 1)
+5
+12276-14664
+27
+F1-18040
+PLUG, MALE, O-RING BOSS, 08 (3/4 - 16)
+2
+12276-14664
+28
+F1-62360
+FITTING-STR (12JICM-16ORBM)
+2
+12276-14664
+29
+FW-4268A
+ELBOW,90 DEG MALE, 12ORB-16BEAD
+1
+12276-14664
+30
+FW-4262T
+FITTING, STR, 20 BEAD TO 16 ORBM
+1
+12276-14664
+31
+F1-62150
+FITTING-STR (08JICM-08ORBM)
+1
+12276-14664
+33
+HA-06862
+WASHER, LOCK (1/4)
+2
+12276-14664
+34
+HA-07980
+NUT, HEX (1/4-28 GR 5)
+2
+12276-14664
+35
+HD-14860
+WASHER, FLAT (1/2)
+2
+12276-14664
+36
+HA-14862
+WASHER, LOCK (1/2)
+2
+12276-14664
+37
+HA-14115
+CAPSCREW, SKT HD (1/2-13 x 1.75)
+2
+12276-14664
+38
+HA-10009
+BOLT, HEX HD (3/8-16 x 0.75)
+2
+12276-14664
+39
+HA-10995
+NUT, STOVER 3/8-16
+2
+12276-14664
+40
+FW-4277A
+FITTING-SWEPT 90 (20 BEAD-16ORBM)
+1
+12276-14664
+41
+HA-06860
+WASHER, FLAT (1/4)
+1
+12276-14664
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 9 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+9
+1.10 Motor and Pumps
+Motor and Pumps
+14
+15
+16
+20
+21
+41
+33
+34
+36
+35
+18
+19
+24
+25
+34
+38
+39
+18
+28
+13
+11
+12
+1
+7
+8
+7
+6
+5
+19
+19
+17
+3
+4
+22
+37
+32
+26
+23
+9
+27
+31
+40
+29
+30
+2
+33
+10
+42
+GEN 2
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 10 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+10
+Motor and Pumps
+1.10 Motor and Pumps
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2L-55750
+MOTOR,96V PMAC, M450 GEN 2
+1
+14665-
+2
+2P-0404A
+PUMP,HYDROSTATIC M46,
+1
+14665-
+2P-0404B
+SHAFT (15T Long X 9T for 2P-0403A & 2P-0404A)
+1
+14665-
+2P-05872
+SHAFT BEARING (For 2P-0403A & 2P-0404A)
+1
+14665-
+KZ-0404S
+SHAFT KIT (15T Long X 9T Long for 2P-0403A & 
+2P-0404A)
+1
+14665-
+2P-05864
+SHAFT SEAL (For 2P-0403A & 2P-0404A)
+1
+14665-
+2P-05869
+CRUSH RING (Charge Pump)
+1
+14665-
+KZ-0586P
+CONTROL SPOOL SEAL KIT (For 2P-0403A, 2P-
+05860, 2P-05870)
+1
+14665-
+2P-0586L
+CONTROL SPOOL LEVER
+1
+14665-
+KZ-05870
+GASKET & SEAL KIT (All M46 Pumps)
+1
+14665-
+3
+2P-0401A
+PUMP,HYDRAULIC, V10P
+1
+14665-
+2P-0401K
+SEAL KIT FOR 2P-0401A PUMP
+1
+14665-
+4
+3M-04410
+MOUNT, ELECTRIC MOTOR, 450
+1
+14665-
+5
+3M-56510
+RUBBER MOUNT,650 PUMP
+4
+14665-
+6
+HF-22860
+3/4 SS MILITARY WASHER
+4
+14665-
+7
+HD-12862
+WASHER, SPECIAL (1.50 x .469 x .19 TK)
+8
+14665-
+8
+HA-10015
+BOLT, HEX HD (3/8-16 x 1.75)
+4
+14665-
+9
+5T-05231
+BRKT, PUMP SUPPORT, GEN 2 MOTOR
+1
+14665-
+10
+1P-03002
+NEUTRAL START & HYDROBACK
+1
+14665-
+11
+5T-05221
+BRKT, HYDROSTAT CABLE & NEUTRAL
+1
+14665-
+12
+7P-79621
+SWITCH, NEUTRAL SAFETY
+1
+14665-
+13
+32-04050
+HYDROBACK UNIT
+1
+14665-
+14
+HF-07718
+STUD, 1/4-28x2-3/4 SST
+1
+14665-
+15
+4J-04011
+BALL JOINT,WITH STUD
+1
+14665-
+16
+HA-07982
+JAM NUT, HEX (1/4-28 GR 5)
+1
+14665-
+17
+5T-05235
+BRKT, AUTO-BACK, GEN 2 MOTOR
+1
+14665-
+18
+HA-10860
+WASHER, FLAT (3/8)
+1
+14665-
+19
+HA-10981
+NUT, NYLOC (3/8-16 GR 5)
+10
+14665-
+20
+HM-17860
+WASHER, FLAT (M10)
+6
+14665-
+21
+HM-17011
+BOLT, HEX HD (M10x1.5x20mm)
+6
+14665-
+22
+3M-04420
+RISER, ELECTRIC MOTOR, 450
+1
+14665-
+23
+HA-10861
+WASHER, FLAT, SAE SFD (3/8)
+9
+14665-
+24
+HA-10862
+WASHER, LOCK (3/8)
+3
+14665-
+25
+HA-10863
+CAPSCREW, SKT HD (3/8-16 X 1.5)
+3
+14665-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 11 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.10 Motor and Pumps
+11
+Motor and Pumps
+1.10 Motor and Pumps
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+26
+HA-10011
+BOLT, HEX HD (3/8-16 x 1)
+5
+14665-
+27
+F1-18040
+PLUG, MALE, O-RING BOSS, 08 (3/4 - 16)
+2
+14665-
+28
+F1-62360
+FITTING-STR (12JICM-16ORBM)
+2
+14665-
+29
+FW-4268A
+ELBOW, 90 DEG MALE, 12ORB-16BEAD
+1
+14665-
+30
+FW-4262T
+FITTING, STR, 20 BEAD TO 16 ORBM
+1
+14665-
+31
+F1-62150
+FITTING-STR (08JICM-08ORBM)
+1
+14665-
+33
+HA-06862
+WASHER, LOCK (1/4)
+2
+14665-
+34
+HA-07980
+NUT, HEX (1/4-28 GR 5)
+2
+14665-
+35
+HD-14860
+WASHER, FLAT (1/2)
+2
+14665-
+36
+HA-14862
+WASHER, LOCK (1/2)
+2
+14665-
+37
+HA-14115
+CAPSCREW, SKT HD (1/2-13 x 1.75)
+2
+14665-
+38
+HA-10009
+BOLT, HEX HD (3/8-16 x 0.75)
+2
+14665-
+39
+HA-10995
+NUT, STOVER 3/8-16
+2
+14665-
+40
+FW-4277A
+FITTING-SWEPT 90 (20 BEAD-16ORBM)
+1
+14665-
+41
+HA-06860
+WASHER, FLAT (1/4)
+2
+14665-
+42
+3M-04430
+SPACER, MOTOR TO PUMP, 450
+1
+14665-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 12 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.20 Motor Module To Chassis Mounting
+12
+Motor and Pumps
+1.20 Motor Module To Chassis Mounting
+1.20 Motor Module To Chassis Mounting
+Motor and Pumps
+3
+4
+2
+1
+5
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 13 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.20 Motor Module To Chassis Mounting
+13
+Motor and Pumps
+1.20 Motor Module To Chassis Mounting
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+HA-10861
+WASHER, FLAT, SAE SFD (3/8)
+4
+12276-
+2
+HA-10015
+BOLT, HEX HD (3/8-16 x 1.75)
+4
+12276-
+3
+HD-12862
+WASHER, SPECIAL (1.50 x .469 x .19 TK)
+4
+12276-
+4
+HA-10995
+NUT, STOVER 3/8-16
+4
+12276-
+5
+MOTOR AND PUMP MODULE
+REF
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 14 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.70 Hydrostatic Motor & Fittings
+14
+Motor and Pumps
+1.70 Hydrostatic Motor & Fittings
+1
+2
+3
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 15 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Motor and Pumps : 1.70 Hydrostatic Motor & Fittings
+15
+Motor and Pumps
+1.70 Hydrostatic Motor & Fittings
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2M-04450
+MOTOR, HYDROSTATIC 15 T., 2.1 CU. IN (4353028)
+1
+12276-
+2P-05864
+SHAFT SEAL
+1
+12276-
+2
+F1-62260
+ADAPTER, 12 MB, x 12 MJ
+2
+12276-
+3
+F1-64380
+ADAPTER, 10 MB, x 12 FPX
+1
+12276-
+4
+84-05870
+WRENCH, HYDROSTAT BYPASS (Internal Hex)
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 16 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.10 Electrical Control Panel
+16
+2.10 Electrical Control Panel
+Electrical Systems
+1
+4
+2
+3
+5
+5
+6
+7
+8
+9
+10
+11
+12
+13 14
+17
+15
+16
+18
+19
+20
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 17 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.10 Electrical Control Panel
+17
+Electrical Systems
+2.10 Electrical Control Panel
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+7T-0446B
+PLATE, CONTROL PANEL, 450
+1
+12276-
+2
+7T-5570A
+CONTROL., SEVCON GEN4, PROG., M450, IFM
+1
+12276-13406
+7T-5570B
+CONTROL., SEVCON GEN4, PROG., M450, PRAN
+1
+13406-
+3
+78-30120
+FUSE, TYPE ANN 500 AMP
+1
+12276-
+4
+HA-06113
+CAPSCREW, SKT HD (1/4-20 x 1.25)
+4
+12276-
+5
+7T-0450A
+CONTACTOR, 400A W/ 12VDC COIL
+2
+12276-12507
+7T-0450B
+CONTACTOR, 500A W/ 12VDC COIL
+1
+12822-
+6
+7T-5530W
+TERMINAL SUB ASSEMBLY
+1
+12276-
+7
+HA-02709
+SCREW, FILLISTER HD (# 8-32 x 0.75)
+2
+12276-
+8
+75-55755
+BUSBAR, CONTACTOR TO CONTROLLER +
+1
+12276-
+9
+7T-06715
+DIN RAIL, 3.5 INCH
+1
+12276-
+10
+7T-06710
+SOCKET RELAY,8 PIN,SCREW TERMS
+3
+12276-
+11
+75-55750
+BUSBAR, CONTACTORS, 450
+1
+12276-
+12
+HA-04406
+SCREW, RND HD (# 10-32 x 0.50)
+2
+12276-
+13
+HA-03860
+WASHER, FLAT (#10)
+4
+12276-
+14
+HA-04111
+MACH SCREW, SKT HD (10-32 x 1.00)
+4
+12276-
+15
+78-55340
+FUSE HOLDER, 1/4x1 1/4
+1
+12276-
+16
+HA-01406
+SCREW, RND HD (# 6-32 x 0.50)
+1
+12276-
+17
+78-5533A
+FUSE,20A 552 SEVCON PANEL MDA 20A,250V
+1
+12276-
+18
+75-55749
+BUSBAR, MAIN GROUND, 450
+1
+12276-
+19
+7T-06700
+RELAY,DPDT,12VDC,15A,650
+2
+12276-
+20
+7T-06730
+RELAY,DPDT,12VDC COIL,10A 120VDC,450
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 18 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.20 Electrical Control Enclosure
+18
+2.20 Electrical Control Enclosure
+Electrical Systems
+1
+4
+2
+3
+5
+6
+7
+8
+9
+10
+12
+13
+11
+15
+14
+16
+17
+18
+19
+20
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 19 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.20 Electrical Control Enclosure
+19
+Electrical Systems
+2.20 Electrical Control Enclosure
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+7T-06630
+CONTROLLER ENCLOSURE, 16x16x6
+1
+12276-
+2
+7T-0446A
+CONTROL PANEL, 450
+1
+12276-
+3
+HD-10867
+WASHER, FLAT (3/8) L9
+4
+12276-
+4
+HA-10981
+NUT, NYLOC (3/8-16 GR 5)
+4
+12276-
+5
+7T-55710
+BATTERY MGMT SYSTEM (BMS), 4s2p
+1
+12276-
+7T-55720
+BATTERY MGMT SYSTEM (BMS), 4s3p
+12276-
+6
+27-30020
+CLAMP, CUSHIONED TUBE
+1
+12276-
+7
+HA-04114
+CAPSCREW, SKT HD (10-32 x 0.50)
+4
+12276-
+8
+HA-04993
+NUT, NYLOC (10-32 GR 5)
+4
+12276-
+9
+75-55760
+BUSBAR, MAIN POSITIVE TO CONTACTORS
+1
+12276-
+10
+7T-5522D
+CABLE GLAND, PG21, EMC, 11-17.5MM
+5
+12276-
+11
+75-55711
+GROUND CABLE, MAIN, 450
+1
+12276-
+12
+7T-55246
+HEADER, HVSL800 AMPHENOL
+1
+12276-
+13
+7T-5522E
+LOCKNUT, CABLE GLAND, EMC, PG21
+5
+12276-
+14
+HA-06993
+NUT, NYLOC (1/4-20 GR 5)
+4
+12276-
+15
+HA-06109
+CAPSCREW, SKT HD (1/4-20 x 0.75)
+4
+12276-
+16
+HA-06862
+WASHER, LOCK (1/4)
+2
+12276-
+17
+HM-09007
+BOLT, HEX HD (M6x1x12mm)
+2
+12276-
+18
+HM-13860
+WASHER, FLAT (M8 NARROW)
+1
+12276-
+19
+HA-08862
+WASHER, LOCK (5/16)
+1
+12276-
+20
+HM-13980
+NUT, HEX, M8x1.25
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 20 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+20
+2.30 Battery Pack Assembly & Chargers
+Electrical Systems
+1
+2
+3
+4
+29
+30
+31
+5
+6
+7
+9
+22
+8
+34
+35
+11
+12 13
+10
+14
+15 16
+17
+25 26
+27
+18
+19 24
+20
+21
+33
+32
+23
+15
+28
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 21 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+21
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+77-44610
+BASE, BATTERY BOX, 450
+1
+12276-
+2
+HA-08978
+RIVET NUT, 5/16-18 (.027-.15 GRIP)
+24
+12276-
+3
+8P-04020
+LINER, BATTERY TRAY, 450
+1
+12276-
+4
+4X-42330
+GROMMET FRAME,90D, 4 POSITION
+1
+12276-
+5
+HA-03993
+NUT, NYLOC (10-24 GR 5)
+4
+12276-
+6
+HA-04109
+CAPSCREW, SKT HD (10-32 x 0.75)
+4
+12276-
+7
+KZ-55711
+KIT, BATTERY MODULE SWAP, M450 GEN1
+8
+12276-12504
+77-55710
+BATTERY MODULE, LITHIUM, 25.7V, 72AH
+8
+12276-12504
+DK-55710
+INSTRUCT., LI MODULE SWAP, M450 GEN1
+1
+12276-12504
+8
+77-44640
+BRACKET, BATTERY TIE DOWN, 450
+1
+12276-
+9
+75-55736
+BUSBAR SPACER, 450
+4
+12276-
+10
+75-55735
+BUSBAR, BATTERY JUMPER, 450
+6
+12276-
+11
+75-55740
+BUSBAR, BATTERY CONNECT
+1
+12276-
+12
+HN-13860
+WASHER, FLAT SST (M8 NARROW)
+32
+12276-
+13
+HN-13011
+BOLT, HEX HD, SST (M8x1.25x20mm)
+31
+12276-
+14
+77-44620
+FRONT PANEL, BATTERY BOX,
+1
+12276-
+15
+HF-08866
+WASHER,SEALING 5/16 SST BOND TO NEOPRENE
+37
+12276-
+16
+HA-08981
+NUT, NYLOC (5/16-18 GR 5)
+22
+12276-
+17
+77-75255
+SPACER AND FUSE MOUNT, 450
+1
+12276-
+18
+77-75250
+SPACER, BATTERY BOX, 450
+3
+12276-
+19
+78-30155
+FUSE BLOCK, MODULAR, 5/16-18x1 STUD
+4
+12276-
+20
+78-30150
+FUSE, 150 VDC / 150 AMP
+2
+12276-
+21
+75-55748
+BUSBAR, BATT. BANK 2&3, 450
+1
+12276-
+22
+75-55747
+BUSBAR, BATT. BANK 1, 450 4s2p
+1
+12276-
+23
+HA-08011
+BOLT, HEX HD (5/16-18 x 1)
+24
+12276-
+24
+HA-04313
+SCREW, FLT HD (# 10-32 x 1.25)
+4
+12276-
+25
+HA-03860
+WASHER, FLAT (#10)
+4
+12276-
+26
+HA-04993
+NUT, NYLOC (10-32 GR 5)
+4
+12276-
+27
+75-55746
+BUSBAR, MAIN POSITIVE, 450
+1
+12276-
+28
+75-4500B
+ASSY, BATTERY CABLES, 450
+1
+12276-
+29
+4X-41215
+GROMMET, KT 15 GREY
+2
+12276-
+30
+4X-41206
+GROMMET, KT 6 GREY
+2
+12276-
+31
+4X-41306
+PLUG, ST 6
+1
+12276-
+32
+77-44626
+COVER, BATTERY BOX, 450
+1
+12276-
+33
+HN-13014
+BOLT, HEX HD, SST (M8x1.25x25mm)
+1
+12276-
+34
+HA-08860
+WASHER, FLAT (5/16)
+5
+12276-
+35
+HA-08009
+BOLT, HEX HD (5/16-18 x 0.75)
+5
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 22 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
++
+-
+24V
+150 AMP
+150 AMP
+PUMP 
+MOTOR
+B
+C
+A
+14
+10
+9
+2
+1
+A
+B
+150 AMP
+15
+75
+50
+30
+DISCHARGE
+CONTACTOR
+CHARGE
+CONTACTOR
+1
+2
+3
+4
+5
+DC / DC
+#1 (STD)
+1
+2
+3
+4
+5
+DC / DC
+#2 (OPT)
+1
+2
+3
+4
+13
+15
+18
+19
+20
+21
+24
+26
+27
+30
+31
+33
+35
+M1
+M2
+M3
+B+
++
+B-
+KEY SWITCHED B+
+CAN TERMINATION (SERVICE)
+CONTACTOR 1 SWITCHED -
+CONTACTOR 1 SUPPLY
+DIGITAL INPUT 8 (SIN INPUT)
+CAN HIGH
+DIGITAL INPUT 1 (SPEED LOW)
+DIGITAL INPUT 3 (NEUTRAL SAFE)
+DIGITAL INPUT 5 (PTC+)
+MOTOR THERMISTOR IN
+CAN LOW (SERVICE)
+ENCODER POWER SUPPLY (+5V)
+CAN LOW
+PUMP 
+CTRL
+500 AMP
+ENCODER COS INPUT
+ENCODER 0V
+DIGITAL INPUT 4 (PARKING BRAKE)
+DIGITAL INPUT 2 (SPEED HIGH)
+DP1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+DP2
+18 RD-BK
+18 BL
+18 BN
+18 BN
+18 YL
+18 OR
+18 VT
+18 RD-GN
+ 18 BK
+18 YL
+18 BL
+18 RD
+18 GN
+18 BL
+18 BN
+18 GN
+18 BL
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+1
+2
+DP21
+1
+2
+18 RD
+18 BK
+18 RD
+18 BK
+K
+C
+DP8
+20 BK
+20 GN
+E
+J
+20 YL
+20 RD
+G
+20 OR
+A
+H
+20 WT
+20 BN
+D
+20 BL
+1
+2
+DP9
+DP26
+1
+2
+18 RD-LT BL
+18 LT BL
+18 RD-LT BL
+18 LT BL
+3
+4
+3
+4
+18 YL
+18 GN
+18 YL
+18 GN
+5
+5
+18 BK
+18 BARE
+6
+6
+1
+2
+DP10
+BBOX
+1
+2
+18 BK
+18 BK
+3
+4
+3
+4
+18 WT
+18 GN
+5
+5
+18 RD
+1
+2
+DP11
+DP14
+1
+2
+16 WT
+16 BK
+14 WT
+14 BK
+3
+4
+3
+4
+18 RD-WT
+18 BK-WT
+14 RD
+14 GY
+5
+5
+18 RD-BK
+14 RD-BK
+6
+6
+18 RD
+14 RD-TN
+DR1
+DP13
+A B
+12 RD
+12 BK-RD
+12 RD
+12 BK-RD
+C D
+12 YL
+12 BK-YW
+12 YL
+12 BK-YL
+G
+12 WT
+14 WT
+12 BK
+12 RD-WT
+14 BK
+14 RD
+18 BK
+18 WT
+18 BK
+18 WT
+H K R S
+2
+1
+DP19
+DP31
+DP16
+C B
+18 GN
+18 YL
+18 GN
+4
+3
+DP29
+DP17
+4
+3
+18 GN
+18 YL
+A
+18 YL
+2
+1
+2
+1
+A B
+DP18
+A B
+18 RD
+18 BK
+3
+8
+9
+10
+11
+12
+14
+15
+16
+18
+21
+22
+23
+24
+25
+26
+DP20
+18 RD
+18 BK
+18 BK-WT
+18 BK
+18 WT
+18 GN
+18 RD
+18 RD
+18 RD
+18 PK
+18 BK
+18 BK-WT
+18 BK
+18 WT
+18 GN
+18 RD
+1
+2
+9
+10
+14
+DP19
+18 BN
+18 BN-WT
+18 RD
+18 VT
+18 VT-WT
+3
+8
+9
+10
+11
+12
+14
+15
+16
+18
+21
+22
+23
+24
+25
+26
+1
+2
+DP3
+DP22
+1
+2
+18 RD-WT
+18 BK-WT
+18 RD
+18 BK
+1
+2
+DP23
+DP4
+1
+2
+18 BK-WT
+18 BK
+3
+4
+3
+4
+18 YW
+18 GN
+18 WT
+18 GN
+1
+2
+DP5
+DP24
+1
+2
+18 CLR
+18 BK
+3
+4
+3
+4
+18 WT
+18 GN
+5
+5
+18 RD
+18 RD
+18 BK-WT
+18 BK
+18 WT
+18 GN
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+DP6
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+18 RD-BK
+18 RD
+18 GN
+18 WT
+18 BN
+18 GN
+18 BN
+18 BL
+18 LT BL
+18 YL
+18 RD-LT BL
+18 WT
+18 YL
+18 BK
+18 OR
+18 RD
+18 BK
+18 VT
+18 RD-GN
+18 BK
+18 YL
+18 RD-WT
+18 BK-WT
+16 WT
+16 BK
+18 RD
+18 GN
+18 GN
+18 WT
+18 BL
+18 RD-BK
+18 RD
+18 RD
+18 BK
+F
+F
+M
+M
+18 BN
+18 BN-WT
+18 BK
+18 RD
+F
+F
+M
+M
+18 BK
+18 RD
+R1
+9
+12
+14
+13
+4
+8
+5
+1
+R2
+9
+12
+14
+13
+4
+8
+5
+1
+R3
+9
+12
+14
+13
+4
+8
+5
+1
+18 RD
+18 RD-BK
+18 PK
+18 RD
+18 BK
+18 RD
+18 RD
+18 BN
+18 LT BL
+18 VT-WT
+18 VT
+18 RD-BK
+18 RD
+18 GN
+20 BN
+20 BL
+20 OR
+18 BN
+20 WT
+18 LT BL
+18 YL
+18 RD-LT BL
+18 WT
+18 YL
+18 BK
+20 BK
+18 RD
+18 BK
+18 VT
+18 YL
+20 GN
+20 YL
+18 RD-WT
+18 BK-WT
+16 WT
+16 BK
+20 RD
+20 GN
+18 GN
+18 WT
+18 BL
+18 RD-BK
+15 AMP
+18 BN
+16 WT
+16 WT
+1
+2
+DP7
+DP15
+1
+2
+18 RD-BK
+18 RD
+18 RD-BK
+18 RD
+3
+4
+3
+4
+18 YL
+18 GN
+18 YL
+18 GN
+5
+5
+18 VT
+18 VT
+6
+7
+18 BL
+18 YL
+18 BL
+18 YL
+8
+9
+18 GN
+18 WT
+18 GN
+18 WT
+10
+18 BN
+18 BN
+11
+18 BK
+18 BK
+12
+6
+7
+8
+9
+10
+11
+12
+A B C D G H K R S
+DC / DC
+CONNECT
+0.5 AMP
+14 RD
+14 RD-TN
+14 RD-BK
+18 WT
+18 BK
+18 BN
+18 WT
+18 BL
+18 VT
+18 GN
+18 YW
+18 RD
+18 RD-BK
+BATTERY 
+MANAGEMENT 
+SYSTEM (BMS)
+C B A
+BARE
+BARE
+6
+7
+1
+2
+8
+9
+3
+4
+10
+5
+FUSE BANK 1
+6
+7
+1
+2
+8
+9
+3
+4
+10
+5
+FUSE BANK 2
+PARKING 
+BRAKE SW
+GROUND BANKS
+1
+2
+DP12
+NEUTRAL SW
+1
+2
+18 RD
+18 BK
+18 RD
+18 BK
+18 RD-BK
+18 YL
+1
+2
+DP25
+18 RD-LT BL
+18 LT BL
+3
+4
+18 YL
+18 GN
+5
+6
+DASH COMPONENTS - REFER TO SHEET 2 OF 2
+SHEET   OF 
+DESC:
+UNLESS OTHERWISE SPECIFIED:
+DIMENSIONS ARE IN INCHES
+TOLERANCES:
+ANGULAR:  MACHINED: ±0.5°
+BEND: ±1°
+TWO PLACE DECIMAL: ±0.03
+THREE PLACE DECIMAL: ±0.015
+INTERPRET GEOMETRIC
+TOLERANCING PER ASME Y14.5
+DATE:
+DRAWN BY:
+ZAMBONI COMPANY LTD.
+THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY OF FRANK J. ZAMBONI & CO., INC.. ANY
+REPRODUCTION IN PART OR AS A WHOLE WITHOUT THE WRITTEN PERMISSION OF FRANK J. ZAMBONI & CO., INC. IS PROHIBITED
+DWG. NO.
+SIZE
+B
+MATERIAL:
+FINISH:
+DO NOT SCALE
+DRAWING
+LBS.
+WEIGHT:
+REV.
+DLJ
+2020/03/06
+-
+-
+-
+-
+SCHEMATIC, ELECTRICAL, BATTERY AND MOTOR
+M450 S/N 12276 - 12507
+DK-00450
+B
+1
+2
+DC-DC BOX
+CONTROLLER BOX
+SPEED SW
+R1 = 7T-06730 120VDC COIL / 12V LOAD
+R2 = 7T-06700 12VDC COIL / 12V LOAD
+R3 = 7T-06700 12VDC COIL / 12V LOAD
+M450 SCHEMATIC, ELECTRICAL, BATTERY AND MOTOR (GEN 1)  - Serial No. 12276
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 23 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+23
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+2
+CHARGER (GEN 1)
+CHARGER CONNECTOR (GEN 1)
+1
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 24 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+24
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+CHARGER
+1
+79-33670
+CHARGER, 96VDC BASSI, 3x380/415 50/60HZ
+1
+12276 -12507
+1
+79-33680
+CHARGER, 96VDC BASSI, 3×230/440
+1
+12276 -12507
+1
+79-33690
+CHARGER, 96VDC BASSI, 3×208/240/480
+1
+12276 -12507
+2
+75-06300
+CONNECTOR KIT, FEMALE, ANDERSON EBC 160
+1
+12276 -12507
+(MACHINE SIDE)
+N/S
+75-06310
+CONNECTOR KIT, MALE, ANDERSON EBC 160
+(CHARGER SIDE)
+N/S
+75-06321
+VOLTAGE CODE PIN, GREEN, EBC 160  
+(1 required per connector kit)
+1
+12276 -12507
+N/S = Not Shown
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 25 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+25
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+77-55725 - Battery Pack Assembly - GEN 2 - Serial No. 12822
+1
+2
+7
+6
+5
+3
+8
+4
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 26 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+26
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+77-55725 - Battery Pack Assembly - GEN 2 - Serial No. 12822 (Continued)
+10
+12
+13
+14
+9
+4
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 27 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+27
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+77-55725 - Battery Pack Assembly - GEN 2
+1
+77-55725
+BATTERY PACK, 96V, 21.5 kWh, M450
+1
+12822 –
+2
+77-55730
+BATTERY PACK MODULE
+8
+12822 –
+3
+7T-55725
+BMS
+1
+12822 –
+4
+7K-55725
+CURRENT HALL SENSOR
+1
+12822 –
+5
+78-30160
+FUSE BASE
+1
+12822 –
+6
+78-30165
+FUSE
+1
+12822 –
+7
+79-80215
+DC/DC
+1
+12822 –
+8
+3E-02775
+PRECHARGE RELAY
+1
+12822 –
+9
+7T-0450C
+MAIN CONTACTOR
+1
+12822 –
+10
+75-06205
+AMPHENOL 19 PIN SOCKET
+1
+12822 –
+11
+75-06210
+AMPHENOL 19 PIN PLUG
+1
+12822 –
+12
+75-06345
+DIN 320A CONNECTOR KIT, PLUG, MALE PINS 
+(CHARGER SIDE)
+1
+12822 –
+13
+75-06342
+DIN 320A CONNECTOR KIT, FEMALE  
+(MACHINE SIDE)
+1
+12822 –
+14
+75-55777
+CHARGE CABLE, M450 GEN 2
+1
+12822 –
+N/S
+75-06341
+CODING PIN, GREEN, REMA 320  
+(1 required per connector kit)
+1
+12822 –
+N/S = Not Shown
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 28 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+2.30 Battery Pack Assembly & Chargers
+Electrical Systems
+PUMP 
+MOTOR
+B
+C
+A
+15
+75
+50
+30
+CHARGE CONTACTOR
+1
+2
+3
+4
+5
+DC / DC
+#1 (STD)
+1
+2
+3
+4
+5
+DC / DC
+#2 (OPT)
+1
+2
+3
+4
+13
+15
+18
+19
+20
+21
+24
+26
+27
+30
+31
+33
+35
+M1
+M2
+M3
+B+
++
+B-
+KEY SWITCHED B+
+CAN TERMINATION (SERVICE)
+CONTACTOR 1 SWITCHED -
+CONTACTOR 1 SUPPLY
+DIGITAL INPUT 8 (SIN INPUT)
+CAN HIGH
+DIGITAL INPUT 1 (SPEED LOW)
+DIGITAL INPUT 3 (NEUTRAL SAFE)
+DIGITAL INPUT 5 (PTC+)
+MOTOR THERMISTOR IN
+CAN LOW (SERVICE)
+ENCODER POWER SUPPLY (+5V)
+CAN LOW
+PUMP 
+CTRL
+500 AMP
+ENCODER COS INPUT
+ENCODER 0V
+DIGITAL INPUT 4 (PARKING BRAKE)
+DIGITAL INPUT 2 (SPEED HIGH)
+DP1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+DP2
+18 RD-BK
+18 BL
+18 BK
+18 BN
+18 YL
+18 OR
+18 BK
+18 RD-GN
+ 18 GN
+18 YL
+18 BL
+18 RD
+18 GN
+18 BL
+18 BN
+18 GN
+18 BL
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+1
+2
+1
+2
+16 WT
+16 BK
+14 WT
+14 BK
+3
+4
+3
+4
+16 OR
+14 OR
+DR1
+DP13
+A B
+12 RD
+12 BK-RD
+12 RD
+12 BK-RD
+C D
+12 YL
+12 BK-YW
+12 YL
+12 BK-YL
+G
+12 WT
+14 WT
+12 BK
+12 RD-WT
+14 BK
+14 OR
+H K S
+DP31
+DP5
+C B
+18 GN
+18 YL
+18 GN
+WS1
+WP1
+18 GN
+18 YL
+A
+18 YL
+4
+3
+A B
+DP18
+A B
+18 RD
+18 BK
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+DP3
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+18 GN
+18 BN
+18 OR
+18 RD-GN
+18 GN
+18 YL
+16 BK
+18 RD
+18 BL
+18 BL
+18 BK
+20 BN
+20 BL
+20 OR
+18 BN
+20 WT
+20 BK
+18 RD-GN
+20 GN
+20 YL
+16 BK
+20 RD
+18 BL
+18 BK
+A B C D G H K S
+18 BN
+18 BK
+18 BL
+18 BK
+18 GN
+18 YW
+18 RD-WT
+18 RD-BK
+C B A
+BARE
+6
+7
+1
+2
+8
+9
+3
+4
+10
+5
+FUSE BANK 1
+6
+7
+1
+2
+8
+9
+3
+4
+10
+5
+FUSE BANK 2
+PARKING 
+BRAKE SW
+12V -
+1
+2
+DC1
+NEUTRAL SW
+1
+2
+18 RD
+18 BK
+18 BK
+18 BK
+DASH COMPONENTS - REFER TO SHEET 2 OF 2
+SHEET   OF 
+DESC:
+UNLESS OTHERWISE SPECIFIED:
+DIMENSIONS ARE IN INCHES
+TOLERANCES:
+ANGULAR:  MACHINED: ±0.5°
+BEND: ±1°
+TWO PLACE DECIMAL: ±0.03
+THREE PLACE DECIMAL: ±0.015
+INTERPRET GEOMETRIC
+TOLERANCING PER ASME Y14.5
+DATE:
+DRAWN BY:
+ZAMBONI COMPANY LTD.
+THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY OF FRANK J. ZAMBONI & CO., INC.. ANY
+REPRODUCTION IN PART OR AS A WHOLE WITHOUT THE WRITTEN PERMISSION OF FRANK J. ZAMBONI & CO., INC. IS PROHIBITED
+DWG. NO.
+SIZE
+B
+MATERIAL:
+FINISH:
+DO NOT SCALE
+DRAWING
+LBS.
+WEIGHT:
+REV.
+DLJ
+2020/07/10
+-
+-
+-
+-
+SCHEMATIC, ELECTRICAL, M450
+GEN2 BATTERY PACK
+DK-00455
+C
+1
+2
+DC-DC BOX
+CONTROLLER BOX
+SPEED SW
+A
+B
+C
+D
+E
+F
+G
+H
+J
+K
+1
+2
+3
+4
+AP1
+18 RD
+18 OR
+18 BN
+18 RD-WT
+18 BK-WT
+18 YW
+18 GN
+18 RD-LT BL
+18 YL
+18 GN
+18 BK-WT
+1
+2
+3
+4
+BATTERY 
+MANAGEMENT 
+SYSTEM (BMS)
+A
+B
+C
+D
+E
+F
+G
+H
+J
+K
+16 RD
+16 OR
+16 BN
+18 VT
+18 YW
+18 WT
+18 BL
+18 DK-GN
+18 LT-GN
+12V + FROM CHARGER
+CAN HI
+CAN LO
+12V -
+DP**
+96V + BATTERY TO KEY
+KEY ON
+96V + FROM KEY START
+12V + FROM PACK DC-DC
+12V - PACK DC-DC
+CAN HI
+CAN LO
+ALARM BUZZER 12V +
+ALARM BUZZER 12V -
+B+
+B-
+500 AMP
+DISCHARGE CONTACTOR
+12VDC
+96VDC
+12V +
+12V GND
+CHARGE COIL
+POWER SUPPLY 
+SELF LOCKING COIL
+DISCHARGE COIL
+POWER SUPPLY SELF 
+LOCKING RELAY
+DISCHARGE
+CONTACTOR
+M
+M
+F
+F
+18 BN
+18 BK
+96V GROUND BANK
+DP27
+20 WT
+20 BL + 20 BN
+18 YW + 20 BK
+18 GN + 20 GY
+1
+2
+3
+4
+5
+6
+DP30
+1
+2
+3
+4
+18 BK
+18 RD
+18 GN
+18 YL
+1
+2
+3
+4
+20 BN
+20 WT
+20 BL
+20 BK
+DP28
+5
+20 GY
+DP4
+DP14
+1
+2
+DP25
+3
+4
+5
+6
+DP**
+2
+1
+2
+1
+96V + (CHARGE)
+96V - (CHARGE)
+2
+1
+4
+3
+2
+1
+K
+C
+SP1
+20 BK
+20 GN
+A
+J
+20 WT
+20 RD
+E
+H
+20 YL
+20 BN
+D
+20 BL
+G
+20 OR
+96V FUSE BANK
+FUSE 1 - 10A
+18 RD-WT
+18 RD-WT
+16 WT
+16 WT
+18 RD
+18 RD
+16 OR
+16 OR
+18 RD-BK
+18 RD-BK
+18 OR
+18 OR
+18 YL
+18 GN
+BARE
+18 RD
+18 RD-GN
+16 WT
+16 WT
+16 WT
+18 BK
+18 BK
+18 BK
+18 BK
+18 BK
+18 BK
+18 YL
+18 GN
+18 BK
+BATTERY PACK
+FUSE 2 - 15A
+FUSE 3 - 10A
+18 RD-WT
+18 RD-BK
+RELAY 1
+RELAY 2
+18 BK-WT
+18 RD-WT
+16 WT
+RELAY 3
+2
+1
+3
+4
+5
+7
+8
+6
+12V -
+18 BN
+18 RD-WT
+E-STOP
+KEY SW
+1
+5
+9
+4
+8
+12
+13
+14
++
+1
+5
+9
+4
+8
+12
+13
+14
++
+18 RD
+18 BK
+18 RD-WT
+18 BK-WT
+18 BK
+18 WT
+DC / DC
+CONNECT
+0.5 AMP
+18 RD
+DP19
+2
+1
+18 BK
+18 WT
+18 BK
+18 WT
+18 BK
+18 WT
+18 BK
+12 OR
+14 RD
+14 RD
+16 RD
+16 RD
+18 BK-WT
+18 RD
+18 RD
+18 BK
+18 GN
+CONNECT TO MOUNTING SCREW
+12V OUTPUT
+96V INPUT
+SCHEMATIC, M450 GEN2 BATTERY PACK - Serial No. 12822
+11
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 29 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+29
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+BASSI CHARGER (GEN 2)
+BASSI CHARGER (GEN 3)
+1
+2
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 30 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.30 Battery Pack Assembly & Chargers
+30
+Electrical Systems
+2.30 Battery Pack Assembly & Chargers
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+BASSI CHARGER (GEN 2)
+1
+79-33750
+CHARGER, GEN2, 96VDC BASSI, 3X480/600VAC
+1
+12822 – 
+13401, 13403, 
+13404, 13405, 
+13407, 13409
+1
+79-33760
+CHARGER, GEN2 BASSI, 3X380/415 50/60HZ
+1
+12822 – 
+13401, 13403, 
+13404, 13405, 
+13407, 13409
+1
+79-33770
+CHARGER, GEN2, 96VDC BASSI, 3X230/440
+1
+12822 – 
+13401, 13403, 
+13404, 13405, 
+13407, 13409
+1
+79-33780
+CHARGER, GEN2, 96VDC BASSI, 3X208/240/480
+1
+12822 – 
+13401, 13403, 
+13404, 13405, 
+13407, 13409
+BASSI CHARGER (GEN 3)
+2
+79-33850
+CHARGER, GEN3, 96VDC BASSI, 3X480/600VAC
+1
+450-13402, 
+13406, 13408, 
+13410 –
+2
+79-33860
+CHARGER, GEN3 BASSI, 3X380/415 50/60HZ
+1
+450-13402, 
+13406, 13408, 
+13410 –
+2
+79-33870
+CHARGER, GEN3, 96VDC BASSI, 3X230/440
+1
+450-13402, 
+13406, 13408, 
+13410 –
+2
+79-33880
+CHARGER, GEN3, 96VDC BASSI, 3X208/240/480
+1
+450-13402, 
+13406, 13408, 
+13410 –
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 31 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.40 Dash Components
+31
+Electrical Systems
+2.40 Dash Components
+7
+1
+6
+10
+9
+5
+8
+15
+2
+14
+12
+13
+11
+12
+11
+12
+16
+11
+3
+4
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 32 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.40 Dash Components
+32
+Electrical Systems
+2.40 Dash Components
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+78-65000
+MINI FUSE BLOCK, 10 POSITION
+2
+12276-
+2
+71-1000E
+DOUBLE ROW,8 POS. 3 HOLE TERM BLOCK
+1
+12276-
+3
+71-1000C
+45 DEGREE TAB,20 AMP
+8
+12276-
+4
+71-1000B
+JUMPER SPADE TERMINAL BLOCK
+7
+12276-
+5
+7K-04510
+DISPLAY, IFM EFECTOR, M450
+1
+12276-
+6
+7K-04505
+DISPLAY BRACKET, IFM EFECTOR, M450
+1
+12276-
+7
+7T-04520
+CONTROLLER, IFM EFECTOR, 450
+1
+12276-
+8
+7P-04400
+IGNITION SWITCH 7/8 PILOT (Bosch)
+1
+12276-
+9
+7P-04410
+KEY BLANK FOR BOSCH SWITCH
+1
+12276-
+10
+7P-40500
+SWITCH, N/O WATERPROOF
+1
+12276-
+11
+7P-77350
+ROCKER SW. SPST PLAIN BLACK ON/OFF
+3
+12276-
+12
+7P-77370
+ROCKER SW. SPST RED PILOT LIGHT ON/OFF
+OPT
+12276-
+13
+7P-69641
+SWITCH,PUSH BUTTON,DOME,N.C.
+OPT
+12276-
+14
+7P-77365
+ROCKER SW SPDT PLAIN BLACK ON/OFF/ON MOM
+1
+12276-
+15
+7P-40350
+SWITCH, E-STOP, 40mm MUSHROOM
+1
+12276-
+16
+XX-XXXX
+SWITCH (OPTION DEPENDENT)
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 33 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.50 Wiring Diagram
+33
+Electrical Systems
+2.50 Wiring Diagram
+Electrical Schematics are being developed and an updated file will soon 
+replace these two pages. For current information, please contact the 
+Engineering team in Brantford at 519.758.5000.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 34 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Electrical Systems : 2.50 Wiring Diagram
+34
+Electrical Systems
+2.50 Wiring Diagram
+Electrical Schematics are being developed and an updated file will soon 
+replace these two pages. For current information, please contact the 
+Engineering team in Brantford at 519.758.5000.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 35 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.10 Front And Rear Axles, Steering & Suspension
+35
+3.10 Front And Rear Axles, Steering & Suspension
+Axles, Wheels, Tires, Drive Line, Transfer Case
+44
+35
+45
+44
+42
+41
+40
+46
+47
+48
+43
+49
+22
+26
+20
+19
+16
+50
+28 27
+29
+11
+11
+10
+30
+15
+16
+5
+6
+21
+34
+17 18
+23
+24
+25
+41
+42
+43
+36
+37
+39
+38
+35A
+35B
+44
+41
+CHASSIS
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 36 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.10 Front And Rear Axles, Steering & Suspension
+36
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.10 Front And Rear Axles, Steering & Suspension
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+AXLE OIL CAP FRONT & REAR  7.4 US PTS, 3.5 LITRES (With Street Elbow)
+AXLE WEIGHT FRONT & REAR  232 LBS EACH, 105 KG.
+1
+1D-4400F
+FRONT AXLE (044BA102-2)
+1
+12276-
+5
+4J-0401A
+TIE ROD END, 7/8-18 RH x 36-1/2 x 9/16-18
+1
+12276-
+4D-18971
+TIE ROD ASSEMBLY (includes #5,6,16,19,20)
+1
+12276-
+6
+4D-01000
+SLEEVE & CLAMP ASSEMBLY, TIE ROD,
+7/8-18 x 4-1/2
+1
+12276-
+9
+HA-52711
+COTTER PIN, 1/8 x 1 (Included with Item 7)
+1
+12276-
+10
+2Y-20090
+CYLINDER SHUR-LIFT (2 x 8)
+1
+12276-
+10A
+2Y-6229K
+SEAL KIT (Shur-Lift 2Y-62290, 20090, 20100)
+1
+12276-
+11
+F2-69040
+90° ELBOW, 04FS x 04MP
+2
+12276-
+15
+27-80400
+CLAMP ASSY, 7/8 STEERING SLEEVE
+1
+12276-
+16
+4J-01000
+TIE ROD END, 7/8-18 LH x 3-3/8 x 9/16-18
+2
+12276-
+17
+HA-17985
+NUT, SLOTTED HEX, 9/16-18 (Included with Item 16)
+1
+12276-
+18
+HA-52711
+COTTER PIN, 1/8 x 1 (Included with Item 16)
+1
+12276-
+19
+HA-17985
+NUT, SLOTTED HEX, 9/16-18 (Included with Item 5)
+1
+12276-
+20
+HA-52711
+COTTER PIN, 1/8 x 1 (Included with Item 5)
+1
+12276-
+21
+1K-0954A
+U-BOLT 9/16" DIA
+2
+12276-
+22
+HA-17983
+NUT, HEAVY HEX PATTERN, 9/16-18
+4
+12276-
+23
+1B-0450W
+WHEEL, RADIAL 
+(White c/w Valve Stem 15x7) (8 Spoke)
+4
+12276-
+1B-0450C
+WHEEL, RADIAL 
+(Chrome c/w Valve Stem 15x7) (8 Spoke)
+OPT
+24
+1B-0440A
+TIRE, RADIAL, C/W STUDS (LT215/75R15)
+4
+12276-
+25
+HA-15989
+NUT, WHEEL LUG, TAPERED, 1/2-20 RH
+20
+12276-
+HD-1600C
+LUG NUT FOR CHROME WHEEL, 
+1/2-20 RH x 1-1/2 LG
+20/OPT
+26
+HA-16862
+LOCKWASHER 9/16"
+4
+12276-
+27
+4J-04040
+5/8 MALE ROD EYE
+1
+12276-
+1Z-3017B
+GREASE FITTING 4MM
+1
+12276-
+28
+HA-19982
+5/8 x 18 JAM NUT
+1
+12276-
+29
+HA-18018
+5/8 NC BOLT, 2-1/2" LG. (Sub HE-18018)
+1
+12276-
+HE-18018
+5/8 NC BOLT, 2-1/2" LG. SPECIAL 
+(1-1/2" No Thread)
+1
+12276-
+30
+HA-18986
+5/8 NC HEX LOCK NUT
+1
+12276-
+34
+FD-04210
+90° STREET ELBOW, 3/4 NPT
+2
+12276-10727
+FD-04210
+90° STREET ELBOW, 1/2 NPT
+2
+10728-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 37 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.10 Front And Rear Axles, Steering & Suspension
+37
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.10 Front And Rear Axles, Steering & Suspension
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+35
+REAR AXLE (See Section 3.10) (044AA 114-2)
+1
+12276-
+35A
+FD-13010
+COUPLING 1/8 NPT
+1
+12276-
+35B
+FF-0101R
+NIPPLE 1/8 NPT x 3-1/2" LG
+1
+12276-
+36
+2F-3250A
+PINION SEAL (Included with Item 1)
+1
+12276-
+37
+1E-4500F
+END YOKE (26T “U” Bolt Style)
+SEE AXLE ASS’Y PAGE
+38
+HA-22861
+WASHER (Incl. with Item 1 & 35) 
+1
+12276-
+39
+HA-23981
+NUT (Incl. with Item 1 & 35)
+1
+12276-
+40
+1L-75100
+LEAF SPRING WITH BUSHINGS
+2
+12276-
+41
+Oct 1, 40500
+BUSHING, SUSPENSION
+6
+12276-
+42
+1M-40510
+STRAP, SPRING SHACKLE
+4
+12276-
+43
+HA-13020
+SCREW, HEX HEAD, 7/16-20 X 3 GRADE 5
+6
+12276-
+44
+HA-13981
+LOCKNUT, HEX, 7/16-20
+6
+12276-
+45
+1K-1302D
+U-BOLT, 7/16-20 X 3-5/16 X 5-15/16
+4
+12276-
+46
+1P-55680
+PLATE, AXLE SPRING
+2
+12276-
+47
+HA-12862
+LOCKWASHER, 7/16
+8
+12276-
+48
+HD-13981
+NUT, HIGH HEX, 7/16-20
+8
+12276-
+49
+1P-0440L&R
+CHASSIS TO AXLE MT BKT
+2
+12276-
+50
+1D-44001
+CHASSIS TO STEERING CYL MT BKT
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 38 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.20 Front Axle Assembly
+38
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.20 Front Axle Assembly
+20
+17
+15
+18
+23 30
+2
+16
+3
+4
+3
+6
+32
+19
+21
+29
+25
+27
+1
+24
+40
+41
+42
+45
+67
+76
+52
+75
+74
+73
+72
+57
+58
+59
+71 70
+69
+62
+68
+77
+78
+47
+48
+49
+50A
+50
+39
+38
+44
+43
+42A
+22
+31
+7
+8
+33
+34
+35
+36
+37
+9
+10 11
+12
+13
+26
+28
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 39 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.20 Front Axle Assembly
+39
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.20 Front Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+AA
+1D-4400F
+AXLE ASS'Y, FRONT, INCL. HUBS   232 LB/105KG
+1
+12276-
+1
+* *
+HOUSING  (Axle)
+1
+12276-
+2
+*
+GEAR & PINION ASS'Y  (Drive)
+1
+12276-
+3
+*
+SLINGER  (Pinion Bearing Inner)
+1
+12276-
+4
+BO-5315V
+KIT  (Inner Pinion Bearing)
+1
+12276-
+5
+*
+SHIM  (Drive Pinion Adjusting)
+12276-
+6
+*
+BAFFLE  (Pinion Bearing)
+12276-
+7
+*
+SHIM  (Pinion Bearing Adjusting)
+12276-
+8
+BO-5028V
+KIT  (Outer Pinion Bearing)
+1
+12276-
+9
+*
+SLINGER  (Pinion Bearing Outer)
+1
+12276-
+10
+2F-3250A
+SEAL  (Pinion)
+1
+12276-
+11
+1F-45100
+END YOKE (Strap Style)
+1
+12276-
+1H-74455
+BEARING STRAP & BOLTS
+2
+12276-
+12
+HA-22861
+WASHER  (Pinion Nut)
+1
+12276-
+13
+HA-23981
+NUT  (Pinion)
+1
+12276-
+15
+1F-95540
+COVER  (Carrier w/Plug)
+1
+12276-
+16
+1F-94460
+GASKET (Carrier Cover)
+1
+12276-
+17
+FL-18210
+PLUG, 3/4" NPT (Cover)
+1
+12276-10727
+FL-18210
+PLUG, 1/2" NPT (Cover)
+1
+10728-
+18
+1F-95549
+BOLT (Carrier Cover)
+10
+12276-
+19
+* *
+CAP  (Differential Bearing)
+1
+12276-
+20
+1F-72919
+BOLT  (Differential Bearing Cap)
+4
+12276-
+21
+BO-5255V
+KIT  (Differential Bearing)
+1
+12276-
+22
+*
+SHIM  (Differential Bearing)
+12276-
+23
+*
+CASE  (Differential)
+1
+12276-
+24
+1F-72918
+BOLT  (Drive Gear)
+10
+12276-
+25
+*
+PINION  (Differential)
+2
+12276-
+26
+*
+GEAR  (Differential)
+2
+12276-
+27
+*
+THRUST WASHER  (Differential Pinion)
+2
+12276-
+28
+*
+THRUST WASHER  (Differential Gear)
+2
+12276-
+29
+*
+SHAFT  (Differential)
+1
+12276-
+30
+15-81620
+LOCK  (Differential Shaft)
+1
+12276-
+31
+1F-72916
+PLUG  (Vent)
+1
+12276-
+32
+2F-93460
+SEAL & GUIDE  (Tube)
+2
+12276-
+33
+HA-23985
+NUT  (Hex. Slotted)
+2
+12276-
+34
+HA-52712
+PIN  (Cotter)
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 40 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.20 Front Axle Assembly
+40
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.20 Front Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+35
+1F-94470
+RING  (Adjusting Split)
+2
+12276-
+36
+SEE KIT H
+SOCKET ASS'Y  (Upper)
+12276-
+37
+HA-23988
+NUT  (Hex. Jam)
+2
+12276-
+38
+SEE KIT H
+SOCKET ASS'Y  (Lower)
+12276-
+39
+HA-7112A
+RING  (Snap)
+2
+12276-
+40
+1F-72917
+SCREW  (Stop)
+2
+12276-
+41
+HA-11982
+NUT  (Jam)
+2
+12276-
+42
+SEE KIT 
+F&G
+KNUCKLE ASS'Y
+12276-
+   42A
+1F-1670A
+STUD  (1/4-24 x 1-1/2 LG)
+6
+12276-
+43
+HA-17985
+NUT  (Hex. Slotted)
+2
+12276-
+44
+HA-57211
+PIN  (Cotter)
+2
+12276-
+45
+4D-18970
+TIE ROD ASS'Y
+1
+12276-
+47
+INCL W/#67
+SLINGER  (Spindle Yoke)
+6
+12276-
+48
+2F-95310
+SEAL  (Oil, Spindle)
+2
+12276-
+49
+1F-95460
+SPACER  (Wheel Bearing Spindle)
+2
+12276-
+50
+1X-92080
+BEARING ASS'Y  (Needle)
+2
+12276-
+50A
+2F-95320
+LIP SEAL
+2
+12276-
+52
+HA-11981
+NUT  (Brake Mounting)
+6
+12276-
+57
+1F-95440
+NUT & PIN ASS'Y  (Inner Lock)
+2
+12276-
+58
+1F-95450
+LOCK  (Retaining Nut)
+2
+12276-
+59
+1F-95390
+NUT  (Wheel Bearing Adjusting)
+2
+12276-
+84-54130
+LOCKNUT REMOVAL SOCKET ½" DRIVE (For 1F-95390)
+1
+12276-
+62
+HA-7080A
+RING  (Snap)
+2
+12276-
+67A
+1F-4400L
+SHAFT & JOINT ASS’Y L.H. 
+(19.34”)  Centre Line of “U”
+1
+12276-
+67B
+1F-4400R
+SHAFT & JOINT ASS’Y R.H. 
+(18.81”)  Joint to Shaft End
+1
+12276-
+68
+1F-95400
+DUST COVER
+2
+12276-
+69
+1F-95410
+GEAR  (Axle Drive)
+2
+12276-
+70
+1F-95420
+SPRING  (Pressure)
+2
+12276-
+71
+1F-95430
+PLATE  (Spring Retaining)
+2
+12276-
+72
+BL-6501V
+KIT  (Outer Wheel Bearing)
+2
+12276-
+73
+1F-4400C
+HUB  (Wheel)
+2
+12276-
+74
+BL-6104V
+KIT  (Inner Wheel Bearing)
+2
+12276-
+75
+2F-4400C
+SEAL  (Oil)
+2
+12276-
+76
+SEE KIT D
+SPINDLE  (Wheel Bearing)
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 41 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.20 Front Axle Assembly
+41
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.20 Front Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+77
+1F-4501H
+STUD, WHEEL (1/2 X 20, R.H. 1-13/16 LG .585 Body)
+10
+12276-
+78
+00-09560
+CROSS, SHAFT & JOINT ASS'Y
+2
+12276-
+*
+PART NOT SERVICED INDIVIDUALLY
+* *
+CONSULT ZAMBONI FACTORY
+LEFT SIDE INDICATES DRIVER'S SIDE OF THE RESURFACER
+KIT A
+1F-95060
+DRIVE GEAR AND PINION ASSEMBLY
+(Includes Items 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 16, 22, 24)
+1
+12276-
+KIT B
+1F-94970
+DIFFERENTIAL CASE ASSEMBLY  
+(Includes Items 16, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30)
+1
+12276-
+KIT C
+1F-95590
+DIFFERENTIAL PARTS  
+(Includes Items 16, 24, 25, 26, 27, 28, 29, 30)
+1
+12276-
+KIT D
+1F-95300
+WHEEL BEARING SPINDLE  
+(Includes Items 48, 49, 50, 76)
+***
+12276-
+KIT F
+1F-1668B
+STEERING KNUCKLE - R.H.  
+(Includes Items 33, 34, 35, 36, 37, 38, 39, 42)
+1
+12276-
+KIT G
+1F-1668A
+STEERING KNUCKLE - L.H.  
+(Includes Items 33, 34, 35, 36, 37, 38, 39, 42)
+1
+12276-
+KIT H
+1F-93610
+SOCKET ASSEMBLY  
+(Includes Items 33, 34, 35, 36, 37, 38, 39)
+***
+12276-
+*** ONE KIT REQUIRED PER SIDE
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 42 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.30 Rear Axle Assembly
+42
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.30 Rear Axle Assembly
+3
+3
+11
+14
+12
+7
+4
+13
+18
+15
+10
+9
+2
+17
+6
+22
+19
+20
+39
+40
+41
+6
+2
+29
+15
+16
+14
+17
+19
+18
+20
+28
+24
+38
+31
+37
+36
+35
+34
+33
+32
+26
+25
+27
+30
+22
+21
+23
+3
+4
+5
+7
+8
+9
+10
+11
+12
+16
+5
+1
+15
+23
+24
+25
+8
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 43 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.30 Rear Axle Assembly
+43
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.30 Rear Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+AA
+1E-4500F
+AXLE ASS'Y  (W/Hub, Drum & Metallic Brk Lining - 
+044AA114-2) 
+1
+12276-
+1
+* *
+HOUSING  (Axle)      232 LB/105 KG
+12276-
+2
+*
+GEAR & PINION ASS'Y  (Drive)
+12276-
+3
+BO-5315V
+INNER PINION BEARING KIT
+1
+12276-
+4
+*
+SHIM  (Drive Pinion Adjusting)
+12276-
+5
+*
+BAFFLE
+12276-
+6
+*
+SHIM  (Pinion Bearing Adjusting)
+12276-
+7
+BO-5028V
+OUTER PINION BEARING KIT
+1
+12276-
+8
+*
+SLINGER  (Pinion Bearing Outer)
+12276-
+9
+2F-3250A
+PINION SEAL
+1
+12276-
+10
+1F-45100
+END YOKE (Strap Style, 26T)
+1
+12276-
+1H-74455
+BEARING STRAP & BOLTS
+2
+12276-
+11
+HA-22861
+WASHER  (Pinion Nut)
+1
+12276-
+12
+HA-23981
+NUT  (Pinion)
+1
+12276-
+14
+1F-95545
+COVER  (Carrier) (c/w Plug)
+1
+12276-
+15
+1F-94460
+GASKET  (Differential Cover)
+1
+12276-
+16
+*
+PLUG  (Cover)
+12276-
+17
+1F-95549
+BOLT  (Carrier Cover)
+10
+12276-
+18
+* *
+CAP  (Differential Bearing)
+12276-
+19
+1F-72919
+BOLT  (Differential Bearing Cap)
+4
+12276-
+20
+BO-5255V
+KIT  (Differential Bearing)
+1
+12276-
+21
+*
+SHIM KIT  (Differential Bearing)
+12276-
+22
+*
+CASE  (Differential)
+12276-
+23
+*
+BOLT  (Drive Gear)
+12276-
+24
+*
+PINION  (Differential)
+12276-
+25
+*
+GEAR  (Differential)
+12276-
+26
+*
+THRUST WASHER  (Differential Pinion)
+12276-
+27
+*
+THRUST WASHER  (Differential Gear)
+12276-
+28
+*
+SHAFT  (Differential)
+12276-
+29
+15-81620
+LOCK  (Differential Shaft)
+1
+12276-
+30
+*
+BOLT (Axle Shaft Retaining)
+12276-
+31
+*
+NUT  (Axle Shaft Retaining)
+12276-
+32
+2F-2440A
+SEAL  (Shaft Inboard)
+2
+12276-
+33
+NPN
+RING  (Bearing Retaining)  (Supplied with Item 34)
+2
+12276-
+34
+00-09556
+AXLE  (Shaft Bearing Assembly)
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 44 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.30 Rear Axle Assembly
+44
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.30 Rear Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+35
+2F-3046A
+SEAL  (Shaft Outboard)
+2
+12276-
+36
+1F-4501A
+RETAINER  (Axle Shaft, 4 Bolt)
+2
+12276-
+37
+1F-4501B
+SHAFT  (Axle Flanged, 4 Bolt) (3.42 Drum Pilot, 26.25 
+LG)
+2
+12276-
+38
+1F-4501H
+BOLT, WHEEL (1/2 X 20 R.H. 1-13/16 LG .585 Body) 
+5
+12276-
+39
+1F-72916
+PLUG, VENT
+1
+12276-
+40
+FF-13010
+1/8 NPT COUPLING, GALVANIZED
+1
+12276-
+41
+FF-0101R
+1/8 NPT x 3½" LG NIPPLE, GALVANIZED
+1
+12276-
+*
+PART NOT SERVICED INDIVIDUALLY
+* *
+CONSULT ZAMBONI FACTORY
+LEFT SIDE INDICATES DRIVER'S SIDE OF THE RESURFACER
+KIT A
+1F-95060
+DRIVE GEAR AND PINION ASSEMBLY (Includes 
+Items 2,3,4,5,6,7,8,9,11,12,15,21,23)
+1
+12276-
+KIT B
+1F-94970
+DIFFERENTIAL CASE ASSEMBLY (Includes Items 15, 
+20-29)
+1
+12276-
+KIT C
+1F-95590
+DIFFERENTIAL PARTS (Includes Items 15, 23-29)
+1
+12276-
+BRAKE ASSEMBLY
+1J-4500L
+BRAKE ASS’Y L.H. 12.76 DIA COMPLETE
+1
+12276-
+1J-4500R
+BRAKE ASS’Y R.H. 12.76 DIA COMPLETE
+1
+12276-
+AA
+1J-4500C
+DRUM (Wheel Brake 12.76 Dia.)
+2
+12276-
+1L
+*
+PLATE ASS'Y BACKING (L.H. 12.76 Dia.)
+12276-
+1R
+*
+PLATE ASS'Y BACKING (R.H. 12.76 Dia.)
+12276-
+1J-45012
+KIT, SHOE & LINING ASS'Y (Both Sides 2.25" x 11.03")
+1
+12276-
+4
+*
+SPRING  (Coil Tension)
+12276-
+5
+*
+SPRING, COMPRESSION  (Strut)
+12276-
+6
+*
+SPRING  (Coil Tension)
+12276-
+7
+*
+CABLE ASS'Y  (Brake)
+12276-
+8L
+*
+LEVER & PIN ASS'Y (L.H.)
+12276-
+8R
+*
+LEVER & PIN ASS'Y (R.H.)
+12276-
+9
+*
+RING  (Retaining)
+12276-
+10
+*
+WASHER  (Spring)
+12276-
+11
+*
+COVER (Brake Adjusting)
+12276-
+12
+*
+RETAINER (Brake Shoe Anchor)
+12276-
+13
+*
+BRACKET  (Brake Cable)
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 45 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.30 Rear Axle Assembly
+45
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.30 Rear Axle Assembly
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+14
+*
+SCREW  (Washer Ass'y)
+12276-
+15
+*
+CONNECTING LINK  (Wheel Cylinder)
+12276-
+16
+*
+STRUT, RIBBED (Parking Brake)
+12276-
+17L
+*
+BRACKET, LINK ADJ.  (L.H.)
+12276-
+17R
+*
+BRACKET, LINK ADJ.  (R.H.)
+12276-
+18L
+1J-44031
+CYLINDER ASS'Y, Brake  (L.H.)
+1
+12276-
+18R
+1J-44032
+CYLINDER ASS'Y, Brake  (R.H.)
+1
+12276-
+*
+KIT, WHEEL CYL. REPAIR (Seals)
+*
+KIT, BRAKE HOLD DOWN 
+19
+*
+CUP, BRAKE SHOE HOLD DOWN  (See Kit 1J-44034)
+12276-
+20
+*
+SPRING  (See Kit 1J-44034)
+12276-
+21
+*
+PIN  (See Kit 1J-44034)
+12276-
+22
+*
+SOCKET, BRAKE  (Adjusting, No Thread)
+12276-
+25L
+*
+SOCKET, BRAKE  (L.H. Adjusting Thread)
+12276-
+25R
+*
+SOCKET, BRAKE  (R.H. Adjusting Thread)
+12276-
+24L
+*
+SCREW, BRAKE ADJUSTING  (L.H.)
+12276-
+24R
+*
+SCREW, BRAKE ADJUSTING  (R.H.)
+12276-
+23
+*
+WASHER, FLAT  (Adjusting Screw)
+12276-
+*
+PART NOT SERVICED INDIVIDUALLY
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 46 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.40 Tire Wash (Optional)
+46
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.40 Tire Wash (Optional)
+WATER IN
+DRIVER SIDE
+FRONT
+7
+22
+9
+8
+10
+15
+5
+11
+6
+4
+3
+1
+13
+26
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 47 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.40 Tire Wash (Optional)
+47
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.40 Tire Wash (Optional)
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2P-3205K
+PUMP,3.3 GPM, 12V C/W CHECK VALVE & 
+CONNECTOR (Aquatec)
+1
+12276-10735
+PUMP,3.3 GPM, 12V & CONNECTOR, NON CHECK 
+VALVE
+1
+10736-
+2P-32021
+CHECK VALVE (Aquatec Built into Pump)
+1
+12276-10735
+2
+3
+3R-32021
+WATER STRAINER (Aquatec)
+1
+12276-
+4
+45-00116
+INNER FENDER, LEFT REAR
+1
+12276-
+5
+5T-32050
+NOZZLE MOUNT, REAR
+2
+12276-
+6
+5T-32060
+NOZZLE MOUNT, FRONT
+2
+12276-
+7
+FP-0811A
+NTL12 1/2" BARB 90° NOZZLE C/W LOCKNUT 
+PLASTIC
+4
+12276-
+8
+FP-1100A
+8027 NOZZLE SWIVEL NUT PLASTIC
+4
+12276-
+9
+FA-32000
+SPRAY TIP 
+4
+12276-
+10
+FP-0808A
+8-126-00 1/2" BARB TEE PLASTIC
+2
+12276-
+11
+FP-0812B
+T3412 1/2" x 1/2" x 3/4" BARB TEE PLASTIC
+1
+12276-
+12
+13
+FP-1200C
+90° PLASTIC FITTING, QUAD X 3/4 HOSE BARB
+1
+12276-
+14
+15
+RH-2000A
+1/2 ID HEATER HOSE, BULK
+17
+12276-
+16
+RH-4000A
+3/4 ID HEATER HOSE, BULK
+2
+12276-
+17
+27-2006B
+CLAMP, STAINLESS STEEL HOSE, WORM SIZE 6 
+(Narrow Wd.)
+12
+12276-
+18
+27-2008A
+CLAMP, STAINLESS STEEL HOSE, WORM SIZE 8
+6
+12276-
+19
+7P-77370
+ROCKER SW. SPST RED PILOT LIGHT ON/OFF
+1
+12276-
+20
+78-77540
+DIODE ASS’Y C/W MALE/FEMALE SPADE 
+TERMINALS
+1
+12276-
+21
+75-32050
+WIRING HARNESS
+1
+12276-
+22
+HD-10868
+FIBRE WASHER 3/8 ID x 5/8 OD x 1/16 TK
+4
+12276-
+23
+27-30060
+CLAMP, STEEL LOOM TYPE VINYL INSULATED 1" ID
+3
+12276-
+24
+FP-0812C
+HOSE ADAPTER, 1/2 NPT x 3/4 BARB
+1
+12276-
+25
+FP-1200D
+STR, PLASTIC, 3/4” HOSE BARB x QUAD
+1
+12276-
+26
+2V-32510
+CHECK VALVE, 1/2" NPT MALE (1-2.5 PSI)
+1
+10736-11093
+2V-32510
+CHECK VALVE, 1/2" NPT MALE (5 PSI)
+1
+12276-
+27-2012A
+CLAMP, S/S HOSE, WORM SIZE 12
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 48 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.50 Transfer Case & Drive Line
+48
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.50 Transfer Case & Drive Line
+1
+2
+3
+4
+5
+6
+7
+8
+9
+16
+17
+18
+10
+11
+13
+14
+15
+19 20
+OIL FILL / LEVEL PORT
+FRONT
+REAR
+40
+41
+43
+43A
+44
+45
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 49 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Axles, Wheels, Tires, Drive Line, Transfer Case : 3.50 Transfer Case & Drive Line
+49
+Axles, Wheels, Tires, Drive Line, Transfer Case
+3.50 Transfer Case & Drive Line
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+OIL CAPACITY APPROX. 4.22 U.S PINTS OR 2 LITRES 80W90
+WEIGHT = 108 LB.
+2J-05900
+GEAR BOX, TRANSFER CASE 4-1 
+12276-
+1&2
+HOUSING HALF, TRANSFER CASE (NOT SERVICED) 
+12276-
+3
+2J-0590C
+PINION GEAR, INPUT
+1
+12276-
+4
+2J-0590D
+OUTPUT GEAR, 4:1 RATIO
+1
+12276-
+5
+2J-0590B
+SHAFT, OUTPUT
+1
+12276-
+6
+15-05116
+KEY, 1/2” SQ x 1.5 LONG
+1
+12276-
+7
+1X-05900
+BEARING, SINGLE ROW DEEP GROOVE
+4
+12276-
+8
+2F-05905
+OIL SEAL, END CAP 80mm ODx10mm TK
+1
+12276-
+9
+2F-05900
+OIL SEAL, 1.875 x 3.00 x .312
+2
+12276-
+10
+FL-1812M
+PLUG, SQ HD STL, MAGNETIC
+1
+12276-
+11
+FL-18160
+PLUG, 1/2 NPT HEX SKT
+1
+12276-
+12
+16-04710
+PIN, DOWEL, 1/4 x 7/8
+2
+12276-
+13
+HA-14120
+CAPSCREW, SKT HD (1/2-13 x 3)
+6
+12276-
+14
+HA-14116
+CAPSCREW, SKT HD (1/2-13 x 2)
+1
+12276-
+15
+3R-05900
+BREATHER, GEAR BOX
+1
+12276-
+16
+2E-0155B
+O-RING, .094 TK x 4.0 ID BN 70
+1
+12276-
+17
+2J-05905
+MOUNT, ODG TRANSFER CASE
+1
+12276-
+18
+2J-05910
+MOUNT, ODG TRANSFER CASE
+1
+12276-
+19
+HA-15027
+BOLT, HEX HD (1/2-20 x 5.5)
+2
+12276-
+20
+HA-15986
+NUT, STOVER 1/2-20
+2
+12276-
+40
+1H-16440
+DRIVE SHAFT (Less end yoke & U bolts)
+2
+12276-
+41
+1H-74440
+END YOKE (1310 Series 1 3/8-10 Spline, “U Bolt”)
+2
+12276-
+HD-12862
+FLAT WASHER, SPECIAL 7/16
+4
+12276-
+HA-12862
+LOCKWASHER, 7/16
+2
+12276-
+HA-12015
+HEX HD BOLT, 7/16-14 x 1-3/4 (Loc-tited)
+2
+12276-
+43
+00-03876
+U-BOLT, NUT & WASHER
+4
+12276-
+43A
+1H-74455
+BEARING STRAP & BOLTS
+4,8
+12276-
+44
+IF-73060
+SNAP-RING
+8
+12276-
+45
+IF-16440
+CROSS BEARING
+4
+12276-
+46
+10-85000
+SPACER BUSHING 7/16 ID x 1"OD x 1/4TK
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 50 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vehicle Control Systems : 4.10 Steering & Braking Systems
+50
+4.10 Steering & Braking Systems
+Vehicle Control Systems
+7
+7
+6
+5
+8
+4
+2
+1
+3
+1
+2
+3
+11
+10
+9
+8
+5
+8
+7
+6
+4
+12
+13
+14
+16
+18
+19
+17
+15
+20
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 51 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vehicle Control Systems : 4.10 Steering & Braking Systems
+51
+Vehicle Control Systems
+4.10 Steering & Braking Systems
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+STEERING
+1
+4C-05010
+CONTROL, POWER STEERING (291-1034-001)
+1
+12276-
+2
+4C-79980
+COLUMN, STEERING CONTROL (Splined)
+1
+12276-
+3
+F1-74390
+45° ELBOW, 06MB x 06MJ
+4
+12276-
+F1-74410
+45 ADAPTER, 08MB x 06MJ
+4
+12276-
+4
+4C-05200
+STEERING WHEEL (Splined)
+1
+12276-
+5
+HA-24982
+LOCKNUT, HEX THIN PATTERN 13/16 X 20UNEF
+1
+12276-
+6
+4C-05201
+STEERING WHEEL CAP
+1
+12276-
+7
+81-79700
+SNOW FLAKE PLATE
+1
+12276-
+8
+4C-05202
+SPINNER KNOB FOR 4C-05200
+1
+12276-
+HA-08017
+5/16 NF X 2 1/4 HEX HD BOLT FOR SPINNER KNOB
+1
+12276-
+HA-08981
+5/16 NF LOCK NUT
+1
+12276-
+9
+HA-10013
+BOLT  HEX HD, 3/8-16 X 1 1/4 LG
+2
+12276-
+10
+HA-10862
+LOCK WASHER 3/8
+2
+12276-
+BRAKING
+1
+4M-40490
+COVER, BRAKE PEDAL
+1
+12276-
+2
+49-40480
+PEDAL
+1
+12276-
+3
+HA-18980
+NUT, HEX 5/8-11
+1
+12276-
+4
+4M-31550
+MASTER CYLINDER
+1
+12276-
+4A
+KV-93640
+REPAIR KIT, MASTER CYLINDER (Not Illustrated)
+A/R
+12276-
+4B
+4M-3155C
+CAP FOR MASTER CYLINDER
+1
+12276-
+4C
+C5-00210
+BRAKE LIGHT SWITCH
+1
+12276-
+5
+HD-1301L
+STUD, ALL THREAD, 7/16-20 x 3
+1
+12276-
+6
+F4-15070
+REDUCING ADAPTER, INVERTED FLARE 7/16-20 x 3
+1
+12276-
+7
+HA-10020
+SCREW, HEX HD, 3/8-16 x 3
+2
+12276-
+8
+HA-13980
+NUT, HEX, 7/16-20
+2
+12276-
+9
+36-35700
+CLEVIS YOKE
+1
+12276-
+10
+16-35700
+PIN, CLEVIS, 7/16 x 1-1/16
+1
+12276-
+11
+HA-51711
+COTTER PIN, 3/32 x 1
+1
+12276-
+12
+HA-10981
+LOCKNUT, HEX, 3/8-16
+2
+12276-
+13
+4P-0400A
+BRAKE LINE, (Use 4P-33000)
+1
+12276-
+14
+4R-40370
+CLIP, BRAKE HOSE
+1
+12276-
+15
+25-79300
+BRAKE HOSE & TEE
+1
+12276-
+16
+4P-0400B
+BRAKE LINE (Use 4P-33000)
+1
+12276-
+17
+4P-0400C
+BRAKE LINE (Use 4P-33000)
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 52 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vehicle Control Systems : 4.10 Steering & Braking Systems
+52
+Vehicle Control Systems
+4.10 Steering & Braking Systems
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+18
+BRAKE ASSEMBLY, LEFT WHEEL, RIGHT WHEEL – 
+SEE BRAKE ASS’Y PAGE
+ 
+19
+BRAKE DRUM
+ 
+20
+5T-73680
+BRAKE TEE MOUNT BRKT
+1
+12276-
+MECHANICAL EMERGENCY AND PARKING BRAKE (Not Illustrated) OPTIONAL EQUIPMENT 
+KZ-04570
+PARKING BRAKE KIT, MECHANICAL
+1
+12276-
+22
+4M-0700A
+LEVER ASS'Y (Dual) SET SCREW LOCK ON HANDLE
+1
+12276-
+23
+HA-13980
+SPACERS FOR LEVER (Use 7/16 Nut)
+2
+12276-
+24
+33-0078A
+LH WHEEL CABLE
+1
+12276-
+25
+33-0096A
+RH WHEEL CABLE
+1
+12276-
+26
+4M-0690A
+PARKING BRAKE CABLE RETAINING BRKT
+1
+12276-
+27
+7D-11060
+RED CAP ON LEVER HANDLE
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 53 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vehicle Control Systems : 4.20 Hydrostatic Drive Control
+53
+Vehicle Control Systems
+4.20 Hydrostatic Drive Control
+14
+15
+19
+16
+23
+20
+9
+21
+17
+43
+31
+38
+33
+34
+30
+9
+28
+29
+10
+11
+12
+25
+37
+39
+26
+39
+27
+40
+41
+24
+35
+37
+42
+18
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 54 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vehicle Control Systems : 4.20 Hydrostatic Drive Control
+54
+Vehicle Control Systems
+4.20 Hydrostatic Drive Control
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+9
+33-0445A
+CABLE, HYDRO, 120” LG (BULK HD STYLE)
+1
+12276-
+10
+HA-04980
+NUT, HEX 10-32NC
+1
+12276-
+11
+36-05100
+CLEVIS YOKE
+1
+12276-
+12
+HA-61222
+CLEVIS PIN
+1
+12276-
+14
+32-05010
+HARDWARE KIT (Neutral Start Switch)
+1
+12276-
+15
+7P-79620
+SWITCH, NEUTRAL START
+1
+12276-
+16
+4J-42940
+BALL JOINT 
+1
+12276-
+17
+5T-04010
+WELDMENT, NEUTRAL SW. & CABLE MT.
+1
+12276-
+18
+1P-03002
+CABLE MOUNT BRKT.
+1
+12276-
+19
+HA-10009
+SCREW, HEX HD 3/8-16 X 3/4
+2
+12276-
+20
+HA-06860
+WASHER FLAT, 1/4
+1
+12276-
+21
+HA-50711
+COTTER PIN, 1/16 X 1
+1
+12276-
+22
+HA-06862
+WASHER FLAT 1/4 ID X 1/2 X 1/16
+4
+12276-
+23
+24
+4M-05001
+FOOT PEDAL
+1
+12276-
+25
+39-04000
+FOOT PEDAL CONTROL LEVER
+1
+12276-
+26
+15-01100
+KEY 3/16 SQ x 1" LG
+1
+12276-
+27
+HD-0840F
+SET SCREW
+1
+12276-
+28
+32-0405B
+CABLE MOUNTING BRACKET
+1
+12276-
+29
+HA-06009
+1/4 NC x 3/4 LG HEX BOLTS
+2
+12276-
+30
+HA-06981
+1/4 NC LOCKNUT
+2
+12276-
+31
+32-04050
+HYDROBACK (Spring Centering Unit) (Mounted on 
+Transmission)
+1
+12276-
+33
+HF-07718
+1/4 x 28NF THD STUD 2-1/2" LG 18/8
+1
+12276-
+34
+4J-04011
+HYDROBACK BALL JOINT
+1
+12276-
+35
+HA-10015
+3/8 NC x 1-3/4" LG HEX BOLT (Front Pedal Stop)
+1
+12276-
+37
+HA-10980
+3/8 HEX NUTS
+2
+12276-
+38
+HA-07980
+1/4 x 28 NF HEX NUT
+2
+12276-
+39
+1X-05000
+THRUST WASHER (Bronze)
+2
+12276-
+40
+HA-08006
+5/16 NC x 1/2" LG HEX HD. BOLT
+1
+12276-
+41
+HA-08860
+5/16 FLAT WASHER
+1
+12276-
+42
+33-0520A
+CABLE BELLOWS C/W TIE
+1
+12276-
+43
+32-04450
+MT BKT, HYDROBACK TO ENGINES
+1
+12276-
+32-04460
+MT BKT, HYDROBACK TO ENGINES
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 55 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Operator’s Seat, Body Panels, Guide Roll, Nameplates : 5.10 Body Panels Front & Side, & Guide Roll
+55
+5.10 Body Panels Front & Side, & Guide Roll
+Operator’s Seat, Body Panels, Guide Roll, Nameplates
+20
+27
+18
+1
+17
+12
+13
+14
+15
+25
+16
+19
+2
+24
+8
+31
+7
+11
+9
+6
+5
+3
+4
+26
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 56 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Operator’s Seat, Body Panels, Guide Roll, Nameplates : 5.10 Body Panels Front & Side, & Guide Roll
+56
+Operator’s Seat, Body Panels, Guide Roll, Nameplates
+5.10 Body Panels Front & Side, & Guide Roll
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+45-00055
+CHASSIS ASS'Y  (Includes Bulkhead)   WT= 975 LB.
+1
+12276-
+2
+45-00015
+DOOR (C/W Headlight Holes Rectangular)
+1
+12276-
+3
+45-00024
+HINGE BRACKET
+2
+12276-
+4
+HA-08211
+BOLT, CARRIAGE 5/16-18 NC x 1" LG
+4
+12276-
+5
+HA-06860
+WASHER, FLAT 5/16
+4
+12276-
+6
+HA-08981
+NUT, 5/16-18 NC
+4
+12276-
+7
+45-00029
+HEADLIGHT MOUNTING BRACKET
+2
+12276-
+8
+HA-08069
+SCREW, FLAT HD. SOC. 5/16-18 NC x 3/4 LG
+2
+12276-
+9
+HA-72902
+CAGE NUT 5/16
+2
+12276-
+10
+HA-02506
+SCREW,TRUSS HD. #8-32 NC x 1/2" LG
+12
+12276-
+11
+HA-02981
+NUT, #8-32 NC
+12
+12276-
+12
+8R-04410
+GUIDE WHEEL
+1
+12276-
+13
+15-15440
+GUIDE WHEEL SHAFT ASS'Y
+1
+12276-
+14
+HA-12011
+BOLT, HEX. HD. 7/16-14 NC x 1" LG
+1
+12276-
+15
+HA-12981  
+NUT, HEX NYLOCK 7/16-14 NC
+1
+12276-
+16
+81-16040
+ZAMBONI NAMEPLATE
+1
+12276-
+17
+1L-10000
+GAS SPRING, FRONT DOOR
+1
+12276-
+18
+4J-10000
+BALL STUD & NUT SET
+2
+12276-
+19
+EC-1000L
+BRACKET, GAS SPRING MOUNT
+1
+12276-
+20
+45-00025
+SIDE PANEL SUPPORT (For Non-Board Brush Application)
+1
+12276-
+21
+NPN
+SAFETY DECAL KIT
+1
+12276-
+22
+NPN      
+INSTRUCTIONAL DECAL KIT
+1
+12276-
+23
+45-00117
+SPLASH GUARD ALTERNATOR
+1
+12276-
+24
+HA-13866
+SHIM WASHER, 1/2 ID (Door)
+2
+A/R
+25
+2F-0440A
+SEAL, FOAM, 1/2 x 3/4 C/W TAPE
+4 Ft.
+12276-
+26
+5M-0440A
+SEAL, SNOW TANK FRONT TO CHASSIS
+1
+12276-
+27
+1M-0440A
+STRAP, SNOW TANK FRONT TO CHASSIS
+1
+12276-
+28
+HA-06211
+BOLT, CARRIAGE, 1/4 x 20NC 1" LG
+9
+12276-
+HA-06862
+LOCKWASHER, 1/4 
+9
+12276-
+HA-06981
+NUT, HEX, 1/4 x 20NC 
+9
+12276-
+KZ-15450B/M LOWER GUIDE WHEEL KIT C/W SECOND GUIDE WHEEL
+OPT 
+12276-
+15-15450
+SHAFT ASS’Y, LOWER GUIDE WHEEL
+1
+12276-
+29
+8T-12550
+RUBBER BUMPER, BOARD BRUSH
+1
+12276-
+30
+KZ-15450
+LOWER GUIDE WHEEL KIT
+1/OPT
+12276-
+31
+45-00045
+HEADLIGHT SUPPORT BRACKET
+2
+12276-
+32
+HP-32894
+GUIDE WHEEL SPACER
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 57 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Operator’s Seat, Body Panels, Guide Roll, Nameplates : 5.20 Operator’s Seat & Rear Body Panels
+57
+Operator’s Seat, Body Panels, Guide Roll, Nameplates
+5.20 Operator’s Seat & Rear Body Panels
+33
+10
+12
+36
+20
+21
+18
+19
+17
+37
+12
+5
+14 26
+25
+34
+28
+27
+26
+30
+29
+26
+28
+9
+7
+32
+31
+6
+8
+4
+3
+35
+1
+2
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 58 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Operator’s Seat, Body Panels, Guide Roll, Nameplates : 5.20 Operator’s Seat & Rear Body Panels
+58
+Operator’s Seat, Body Panels, Guide Roll, Nameplates
+5.20 Operator’s Seat & Rear Body Panels
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+7H-05200
+SEAT ASSEMBLY (2 Pcs.)
+1
+12276-
+1A
+7H-0520A
+RETRACTABLE SEAT BELT
+OPT
+12276-
+2
+HA-08981
+LOCKNUT, 5/16-18
+4
+12276-
+3
+7H-0440A
+SEAT SUPPORT (With Tail Light Hole)
+1
+12276-
+4
+HA-14011
+SCREW, HEX HEAD, 1/2-13 x 1
+5
+12276-
+5
+5T-40091
+HYDRAULIC HAND PUMP MOUNT BKT
+1
+12276-
+6
+HA-10981
+LOCKNUT, 1/2-13
+5
+12276-
+7
+46-04150
+PANEL, HANDWHEEL & WATER VALVE
+1
+12276-
+8
+HA-06009
+SCREW, HEX HEAD, 1/4-20 x 3/4
+10
+12276-
+9
+HA-06862
+LOCKWASHER, 1/4
+10
+12276-
+10
+46-04170
+DECK PANEL, PRIMED 
+NOTE: Not Used with Wash Water
+1
+12276-
+12
+HA-08009
+SCREW, HEX HEAD, 5/16-18 x 3/4
+13
+12276-
+14
+HA-08981
+LOCKNUT, 5/16-18
+13
+12276-
+17
+46-0423A
+CONTROL VALVE PANEL
+1
+12276-
+18
+HA-06009
+SCREW, HEX HEAD, 1/4-20 x 3/4
+13
+12276-
+19
+HA-06862
+LOCKWASHER, 1/4
+13
+12276-
+20
+46-04418
+PANEL, INST. MOUNT (2” Gauge Style)
+1
+12276-
+46-04418
+PANEL, INST. MOUNT  (3” Gauge Pack Style)
+OPT
+12276-
+21
+HA-06006
+SCREW, HEX HEAD, 1/4-20 x 1/2
+4
+12276-
+22
+HA-06981
+LOCKNUT, HEX, 1/4-20
+4
+12276-
+23
+HA-08009
+SCREW, HEX HEAD, 5/16-18 x 3/4
+3
+12276-
+24
+HA-08862
+LOCKWASHER, 5/16
+3
+12276-
+25
+HA-08014
+SCREW, HEX HEAD, 5/16-18 x 1-1/2
+2
+12276-
+26
+HA-08860
+FLATWASHER, 5/16
+6
+12276-
+27
+HA-08862
+LOCKWASHER, 5/16
+2
+12276-
+28
+HA-08980
+NUT, HEX, 5/16-18
+4
+12276-
+29
+49-42460
+SNOW FLAP
+1
+12276-
+30
+1M-42100
+BAR, SNOW FLAP RETAINING
+1
+12276-
+31
+4X-0500C
+GROMMET, WATER VALVE ROD 
+(Incl. Truarc Retainer)
+1
+12276-
+32
+4X-0500B
+GROMMET, BLADE ADJUSTING ROD 
+(Incl. Truarc Retainer)
+1
+12276-
+33
+46-0430A
+WATER FILL COVER (Gas Only, Short Offset 5")
+1
+12276-
+46-0430B 
+WATER FILL COVER (Gas Only, Long Offset 9-1/4")
+1
+12276-
+34
+33-0010A 
+CABLE ASS'Y (Nylon Covered)
+1
+12276-
+35
+7H-15240
+SEAT HANDRAIL
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 59 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Operator’s Seat, Body Panels, Guide Roll, Nameplates : 5.20 Operator’s Seat & Rear Body Panels
+59
+Operator’s Seat, Body Panels, Guide Roll, Nameplates
+5.20 Operator’s Seat & Rear Body Panels
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+36
+4A-40520
+GRAB HANDLE (5.5" c-c Mt.)
+1
+12276-
+HA-06111
+SCREW, SOCKET HEAD 1/4 - 20NC x 1" LG
+2
+12276-
+HA-06981
+LOCKNUT, HEX 1/4 - 20NC
+2
+12276-
+37
+32-0405E
+CLEAR COVER PLATE
+1
+12276-
+7H-79400
+CUSHION SEAT BOTTOM 20”
+1
+12276-
+7H-79410
+CUSHION SEAT BACK 20”
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 60 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vertical Conveyor & Snow Breaker : 6.10 Vertical Conveyor & Optional Snow Breaker
+60
+6.10 Vertical Conveyor & Optional Snow Breaker
+Vertical Conveyor & Snow Breaker
+OR
+OR
+3
+1
+2
+9
+14
+5
+6
+5
+13
+4
+15
+32
+11
+16
+21
+23
+25
+24
+28
+27
+22
+48
+47
+37
+38
+45
+46
+45
+44
+43
+42
+11
+40
+39
+26
+51
+50
+29
+22
+19
+20
+3
+10
+11
+15A
+16
+29
+11
+32
+11
+22
+34
+31
+16
+19
+15
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 61 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vertical Conveyor & Snow Breaker : 6.10 Vertical Conveyor & Optional Snow Breaker
+61
+Vertical Conveyor & Snow Breaker
+6.10 Vertical Conveyor & Optional Snow Breaker
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2M-74450
+MOTOR 1.5 CU IN. 
+(M124-12 06 MB Case HPSS & Dust Seal)
+1
+12276-
+2M-7453K
+SEAL KIT FOR 2M-74450
+1
+12276-
+2
+F1-62090
+90° ELBOW, 06MB, 06MJ
+1
+12276-
+3
+F2-69130
+90° ELBOW, 12MP x 08FS
+2
+12276-
+4
+2A-0400K
+COUPLING, 3/4 DIA TO 1" DIA
+1
+12276-
+5A
+COUPLING HALF 3/4 BORE C/W 3/16 KEYWAY
+1
+12276-
+5B
+COUPLING HALF 1" BORE C/W 1/4 KEYWAY
+1
+12276-
+6
+2A-0400L
+FLEX DISC FOR COUPLING
+1
+12276-
+9
+15-01116
+KEY 3/16 x 1-1/2
+1
+12276-
+10
+HA-10013
+SCREW, HEX HEAD, 3/8-16 x 1-1/4
+2
+12276-
+11
+HA-10862
+LOCKWASHER, 3/8
+10
+12276-
+12
+HA-10861
+FLATWASHER, SAE STD 3/8
+2
+12276-
+13
+3M-11000
+MOTOR MOUNT
+1
+12276-
+14
+3M-11020
+ACCESS COVER FOR 3M-11000
+1
+12276-
+15
+HA-12014
+SCREW, HEX HEAD, 7/16-14 x 1-1/2
+4
+12276-
+15A
+HA-10018
+SCREW, HEX HEAD, 3/8NC x 2-1/2 
+4
+12276-
+HA-10862
+LOCKWASHER, 3/8
+4
+12276-
+16
+HA-12862
+LOCKWASHER, 7/16
+12
+12276-
+19
+1X-36642
+BEARING, ROLLER, 1-7/16
+2
+12276-
+20
+1Z-1684B
+GREASE FITTING 1/8 x 2-5/8 LG
+1
+12276-
+21
+HA-10029
+SCREW, HEX HEAD, 3/8-16 x 6-1/2
+3
+12276-
+22
+HA-10981
+LOCKNUT, 3/8-16
+6
+12276-
+23
+5A-0410C
+COVER, SLINGER HOUSING
+1
+12276-
+23A
+5A-0410E
+SPACER FOR 5A-0410C
+4
+12276-
+24
+5A-55130
+SCREW, VERTICAL CONVEYOR 62 LBS
+1
+12276-
+25
+15-02116
+KEY, 1/4 SQUARE x 1-1/2
+1
+12276-
+26
+5A-0410H
+HOUSING 
+(Vertical Conveyor, Primered c/w Hyd. Cylinder Mount)
+1
+12276-
+27
+HA-08009
+SCREW, HEX HEAD, 5/16-18 x 3/4
+6
+12276-
+28
+HA-08981
+LOCKNUT, HEX, 5/16-18
+6
+12276-
+29
+HA-10011
+SCREW, HEX HEAD, 3/8-16 x 1
+2,6
+12276-
+32
+HA-10014
+SCREW, HEX HEAD, 3/8-16 x 1-1/2
+1,5
+12276-
+34
+5C-69630
+SNOW BREAKER
+1
+12276-
+37
+1L-75400
+SPRING, SNOW BREAKER (5/8" Dia.)
+1
+12276-
+38
+59-03060
+CHAIN, SNOW BREAKER LINK
+1
+12276-
+39
+5T-73680
+BRACKET, CHAIN ANCHOR
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 62 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vertical Conveyor & Snow Breaker : 6.10 Vertical Conveyor & Optional Snow Breaker
+62
+Vertical Conveyor & Snow Breaker
+6.10 Vertical Conveyor & Optional Snow Breaker
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+40
+HA-08862
+LOCKWASHER, 5/16
+2
+12276-
+41
+HA-08980
+NUT, HEX, 5/16-18
+2
+12276-
+42
+4B-40830
+KNOB
+1
+12276-
+43
+HA-11980
+NUT, HEX, 3/8-24
+1
+12276-
+44
+HA-10860
+FLATWASHER, 3/8
+1
+12276-
+45
+8T-75380
+BUMPER, RUBBER
+2
+12276-
+46
+NOTE:
+BUILT INTO PANEL/
+1
+12276-
+10-1616A
+BUSHING, TENSION, HARDENED
+1
+12276-
+47A
+4E-04100
+ROD, SNOW BREAKER (Spring Location Changed)
+1
+12276-
+48
+36-01570
+CLEVIS
+1
+12276-
+50
+PL-0130B
+HOSE (Bottom Bearing Greasing 48" Lg)
+1
+12276-
+51
+1Z-01580
+FITTING GREASE
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 63 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vertical Conveyor & Snow Breaker : 6.10 Hydraulic Snow Breaker
+63
+Vertical Conveyor & Snow Breaker
+6.10 Hydraulic Snow Breaker
+BLACK
+PUMP FEED
+HAND
+PUMP
+2
+3
+20
+20
+21
+9
+10
+7
+6
+18
+12
+29
+30
+14
+27
+26
+4
+28
+15
+27
+34
+26
+5
+15
+13
+1
+13
+31
+32
+27
+19
+11
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 64 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Vertical Conveyor & Snow Breaker : 6.10 Hydraulic Snow Breaker
+64
+Vertical Conveyor & Snow Breaker
+6.10 Hydraulic Snow Breaker
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+2V-69630
+SOL. VALVE, HYD, 4 WAY (c/w Packard Plug & Diode)
+1
+12276-
+2
+2V-75090
+VALVE SPOOL CONTROL 
+(For Limit Sw. on 2V-75060,76552,5450A)
+1
+12276-
+3
+2V-75092
+COLLAR & WASHER  (Valve Microswitch Actuator)
+1
+12276-
+4
+2Y-69630
+HYDRAULIC CYLINDER 1" BORE x 8" STROKE
+1
+12276-
+2Y-6963K
+SEAL KIT FOR 2Y-69630
+OPT
+12276-
+5
+36-01570
+YOKE, CLEVIS
+1
+12276-
+6
+75-69650
+WIRING HARNESS, HYD. SNOW BREAKER
+1
+12276-
+7
+79-69631
+TIMER, MULTIFUNCTIONAL BLOCK
+1
+12276-
+8
+7P-0502A
+MICROSWITCH, 1.5" ACTUATOR
+1
+12276-
+9
+7P-69641
+SWITCH, PUSH BUTTON, N.C. (c/w 1/4"Spades)
+1
+12276-
+ 10
+7P-77370
+ROCKER SWITCH (Spst Red Pilot Light On/Off)
+1
+12276-
+ 11
+13-0502A
+SPACER BLOCK
+1
+12276-
+12
+F1-62090
+ADAPTER, STRAIGHT, 06MB, 06MJ
+2
+12276-
+13
+F1-69030
+ADAPTER, 90 DEG, 06MORB, 06FS
+2
+12276-
+ 14
+F1-75040
+ELBOW, 45 DEG, 8MORB, 6FPX
+1
+12276-
+15
+F2-69010
+ELBOW, 90 DEG, 02FPX, 02MP
+2
+12276-
+17
+F1-79160
+TEE, 06MJX, 06FJ, 06MJX
+1
+12276-
+18
+F2-9304F
+RESTRICTOR, .052" 06MP, 06FPX
+1
+12276-
+19
+HA-01014
+SCREW, HEX HEAD, 6 x 32 NC x 1-1/2" LG PLATED
+2
+12276-
+ 20
+HA-01994
+LOCKNUT, 6 x 32 NC
+2
+12276-
+21
+HA-04860
+WASHER, FLAT 3/16 PLATED
+2
+12276-
+22
+HA-06011
+SCREW, HEX HEAD 1/4" x 20" x 1"
+1
+12276-
+23
+HA-06015
+SCREW, HEX HEAD 1/4" x 20" x 1-3/4"
+2
+12276-
+24
+HA-06981
+NUT, LOCK 1/4" - 20 NC
+3
+12276-
+ 26
+HA-10014
+SCREW, HEX HEAD CAP 3/8" - 16 x 1-1/2"
+2
+12276-
+ 27
+HA-10981
+NUT, HEX HEAD LOCK 3/8" - 16 NC
+2
+12276-
+28
+HA-11982
+NUT, JAM HEX 3/8" - 24" NF
+1
+12276-
+29
+PM-1076H
+HOSE, HM, 04 x 19, 02MP, 06 FJX 45 DEG
+1
+12276-
+30
+PM-1104H
+HOSE, HM, 04 x 26, 02MP, 06 FJX 45 DEG
+1
+12276-
+31
+PM-3120C
+HOSE, HM, 06 x 30, 06MP, 06MP
+1
+12276-
+32
+PM-1068D
+HOSE, HM, 04 x 17, 06MP, 06FJX 90 DEG
+1
+12276-
+34
+HA-10861
+FLAT WASHER 3/8 SAE
+2
+12276-
+NOTE:  FACTORY SET AT 6 STROKES/MIN @ 2500 RPM ENGINE SPEED.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 65 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.10 Hydraulic System Components
+65
+7.10 Hydraulic System Components
+Hydraulic System
+11
+4A
+9
+7A
+8
+8A
+12
+6
+LOWER COND.
+RAISE COND.
+RAISE
+REVERSING 
+OPTION ONLY
+P
+P
+P
+A
+A
+A
+B
+B
+B
+T
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 66 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.10 Hydraulic System Components
+66
+Hydraulic System
+7.10 Hydraulic System Components
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+NOTE: Items not identified are shown in more detail in other sections of the Parts Book.
+4A
+2P-20010
+HAND PUMP (SAE Ports, No Relief Valve)
+1
+12276-
+F1-62030
+ADAPTER ST. 04MB x 06MJ
+2
+12276-
+6
+2V-5450A
+CONTROL VALVE (Walvoil)
+1
+12276-
+2V-5450B
+CONTROL VALVE (Walvoil, c/w Limit Switch Actuator) 
+(Use with Auto Snow Breaker Ass'y)
+1/OPT
+12276-
+2V-5455A
+SEAL KIT FOR 2V-5450A & 2V-5450B
+1
+12276-
+2V-75080
+HANDLE 10MM BENT 20° (Walvoil)
+2
+12276-
+2V-75085
+HANDLE 10MM BENT 90° (Walvoil)
+1
+12276-
+F1-62150
+ADAPTER, STR, 08MB, 08 MJ
+3
+12276-
+F1-62140
+ADAPTER, STR, 08MB, 06 MJ
+4
+12276-
+F1-18040
+PLUG, 08 MBP
+1
+12276-
+F3-79080
+TEE, 37° FLARE, 08 MJT (3)
+1
+12276-
+7A
+F2-9303E
+RESTRICTOR FITTING .040" 04FS, 04MP
+1
+12276-
+8
+2V-4658C
+FLOW CONTROL FITTING .078" 08MP, 08FP
+1
+12276-
+8A
+F2-9315M
+90° FLOW CONTROL RESTRICTOR .094", 04FS, 
+04MP RESTRICTOR F2-9315M NOT USED ON SIDE 
+DUMP MACHINE
+1
+12276-
+9
+2V-44590
+CHECK VALVE (Mounted on Cylinder, Hydraforce)
+1
+12276-
+2V-44591
+P.O. CHECK VALVE CARTRIDGE 
+(For 2V-44590 Vickers)
+2
+12276-
+10
+KZ-81015
+DOWN PRESSURE CHECK VALVE KIT
+1
+12276-
+11
+3C-13040
+OIL COOLER
+1
+12276-
+KZ-0513M
+OIL COOLER KIT
+1
+14656-
+12
+2V-40500
+VALVE, 2 WAY SOLENOID N/C SAE 08
+1
+12276-
+7P-40500
+SWITCH, N.O.
+1
+12276-
+75-40515
+WIRE HARNESS, V. AUGER LOCKOUT VALVE
+1
+12276-
+7P-40525
+MOUNT BKT SWITCH
+1
+12276-
+KZ-40500
+KIT, VERTICAL AUGER LOCKOUT
+1
+12276-
+NOTE:
+1) ON UNITS EQUIPPED WITH REVERSIBLE AUGERS, THE HORIZONTAL AUGER MOTOR IS 
+CHANGED TO A BI-DIRECTIONAL MOTOR WITH A CASE DRAIN. THE RETURN LINE SIDE OF 
+THE MOTOR IS HOSED BACK TO THE CONTROL VALVE.
+2) SNOW TANK LIFT SPEED 9 SEC. ENGINE 1050 RPM.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 67 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.10 Hydraulic System Components
+67
+Hydraulic System
+7.10 Hydraulic System Components
+KZ-0513M 
+Oil Cooler Sub 
+IND 
+PART NO. 
+DESCRIPTION 
+QTY 
+S/N RANGE 
+1 
+3C-13006 
+BRACKET 
+1 
+12276- 
+ 
+HA-10008 
+BOLT, 3/8” – 16 x 5/8” 
+4 
+14656- 
+ 
+HA-10862 
+WASHER, LOCK 3/8” 
+4 
+14656- 
+ 
+HA-08860 
+WASHER, USS FLAT 5/16” 
+4 
+12276- 
+2 
+3C-13065 
+OIL COOLER 
+1 
+12276- 
+3 
+27-30102 
+CLAMP, SPLIT-RING HANGER, 1 - 1/8” OD 
+4 
+14656- 
+ 
+HF-03609 
+SCREW, 10” - 24 x ¾” 
+4 
+12276- 
+ 
+HF-03993 
+NUT, NYLOCK, 10”-24 
+4 
+12276- 
+4 
+FW-4268A 
+FITTING, ELBOW 
+2 
+12276- 
+ 
+PX-3104A 
+HOSE, 1” x 26” 
+2 
+12276- 
+5 
+HD-72901 
+J CLIP, 5/16” - 18 
+2 
+12276- 
+ 
+ 
+ 
+ 
+ 
+1 
+5 
+4 
+3 
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 68 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.20 Hydraulic System Hoses
+68
+Hydraulic System
+7.20 Hydraulic System Hoses
+60B
+60C
+60A
+COND
+IN
+OUT
+84
+85
+9A
+90
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 69 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.20 Hydraulic System Hoses
+69
+Hydraulic System
+7.20 Hydraulic System Hoses
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+9A
+PM-4408B
+HOSE, 1/2 x 102, 08MP, 08MP
+1
+12276-
+10
+PM-6152B
+HOSE, 3/4 x 38, 12MP, 12MP
+1
+12276-
+PM-4144B
+HOSE, 1/2 x 36, 08MP, 08MP
+1
+12276-
+13
+PM-4552E
+HOSE, 1/2 x 138, 08FJX, 08FJ90X
+1
+12276-
+21
+PM-1540D
+HOSE, 1/4 x 135, 06FJX, 04MP
+1
+12276-
+22
+PM-1540D
+HOSE, 1/4 x 135, 06FJX, 04MP
+1
+12276-
+24
+RC-2156B
+HOSE, 1-1/4 x 39 (Use 27-2020A Clamp)
+1
+12276-
+32
+P6-1072A
+HOSE, 1/4 x 18 (Use 27-2001A Clamp)
+1
+12276-
+43
+PM-1084C
+HOSE, 1/4 x 21, 04MP, 04MPX
+2
+12276-
+45
+PM-4308D
+HOSE, 1/2 x 77, 08FJX 90°, 08MP
+1
+12276-
+50
+PM-4052B
+HOSE, 1/2 x 13, 08FJX 90°, 08FJX
+1
+12276-
+54
+PM-3272A
+HOSE, 3/8 x 68, 06FJX, 06MP
+1
+12276-
+55
+RC-2114A
+HOSE, 1-1/4 x 28-1/2"
+1
+12276-
+60A
+PM-1552B
+HOSE, 1/4 x 138, 06FJX, 06FJX90M
+1
+12276-
+60B
+PM-3120A
+HOSE, 3/8 x 30”, 06FJX, 06FJX90 
+(with Board Brush Only)
+1
+12276-
+60C
+F3-62080
+UNION ADAPTER, 06MJ x 06MJ (Non B.B. Only)
+1
+12276-
+61
+PM-3140C
+HOSE, 3/8 x 35, 06FJX 90M, 08FJX90M
+1
+12276-
+62
+PM-1176D
+HOSE, 1/4 x 44, 04MPX, 06FJX90M
+1
+12276-
+63
+PM-3136D
+HOSE, 3/8 x 34, 08MP, 06FJX90M
+1
+12276-
+64
+PM-3208E
+HOSE, 3/8 x 52, 08MP, 06FJX90S
+1
+12276-
+65
+PM-4236C
+HOSE, 1/2 x 59, 08MP, 08FJX90S
+1
+12276-
+66
+PM-3516A
+HOSE, 3/8 x 129, 04MP, 06FJX90M
+1
+12276-
+67
+PM-3204D
+HOSE, 3/8 x 51, 04MPX, 06FJX90M
+1
+12276-
+68
+PM-3196C
+HOSE, 3/8 x 49, 04MP, 06FJX90M
+1
+12276-
+72
+PM-1272G
+HOSE, 1/4 x 68, 06MP, 06FJX90S
+1
+12276-
+73
+PX-3112A
+HOSE, 1 x 28
+1
+12276-
+74
+PX-3368A
+HOSE, 1 x 92
+1
+12276-
+81
+PM-1037B
+HOSE, 1/4 x 9-1/4, 4MP X 4MP
+1
+12276-
+82
+PC-4188A
+HOSE, 3/4 x 47, 12 FJX, 12 FJX 45°
+2
+12276-
+83
+PM-6098B
+HOSE, 3/4 X 24-1/2, 12MP, 12MP 
+1
+12276-
+REVERSIBLE AUGER OPTION
+84
+PM-4308E
+HOSE 1/2 X 77, 08MBX x 90° x 08MP +1, F2-69130 
+(Eliminate Hose #10)
+OPT
+85
+PM-3180B
+HOSE, 3/8 x 45, 06MP, 06MP 
+(Case Drain for Reversible Auger Motor Only)
+OPT
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 70 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.20 Hydraulic System Hoses
+70
+Hydraulic System
+7.20 Hydraulic System Hoses
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+F2-69090
+FITTING 90°
+OPT
+12276-
+FD-07040
+ELBOW, 3/4 NPT x 1/2" NPT
+1
+12276-
+90
+7A-15880
+HYD. OIL RETURN HEADER, MANIFOLD BLOCK
+1
+12276-
+NOTE:
+1) CHECK VALVE MOUNTED ON CONTROL VALVE S.N. 4801-4981. MOUNTED ON 
+CONDITIONER CYLINDER S.N. 4981-UP.
+2) FOR BOARD BRUSH RELATED HOSES, SEE BOARD BRUSH SECTION.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 71 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.30 Hydraulic Oil Tank, Filter & Fittings
+71
+Hydraulic System
+7.30 Hydraulic Oil Tank, Filter & Fittings
+48
+47
+46
+4
+5
+6
+50
+3A
+39
+40
+41
+42
+1A
+35
+36
+38
+31
+27
+43
+29
+31
+28
+30
+45
+10 MIC. HYDROSTAT
+25 MIC ACC.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 72 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Hydraulic System : 7.30 Hydraulic Oil Tank, Filter & Fittings
+72
+Hydraulic System
+7.30 Hydraulic Oil Tank, Filter & Fittings
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1A
+7A-04800
+HYDRAULIC OIL TANK
+1
+12276-
+7A-04800
+HYDRAULIC OIL TANK (Larger Battery Box Support)
+1
+12276-
+3A
+7A-0480B
+OIL TANK COVER C/W FILL HOLE
+1
+12276-
+4
+7D-34000
+VENT CAP, FILTERED
+1
+12276-
+5
+HA-13980
+NUT HEX 7/16-20 
+1
+12276-
+6
+2E-0013A
+O-RING .070 x .426
+1
+12276-
+23
+FD-18161
+PLUG, SQ. HD. 1/2" NPT
+1
+12276-
+24
+HA-10011
+SCREW, HEX HD 3/8 x 16 x 1" LG
+4
+12276-
+25
+HD-10860
+FLAT WASHER 3/8
+4
+12276-
+26
+HA-10981
+LOCKNUT HEX, 3/8-16
+4
+12276-
+27
+3R-0410B
+FILTER ASSY  (Hydrostatic System) (3 PSI Bypass)
+1
+12276-
+28
+3R-0410D
+FILTER ELEMENT 10 MICRON
+1
+12276-
+29
+3R-0410A
+FILTER ASSY  (Accessory System) (3 PSI Bypass)
+1
+12276-
+30
+3R-0410C
+FILTER ELEMENT 25 MICRON
+1
+12276-
+31
+FW-42200
+ADAPTER 1-1/4 NPT - 1-1/4 HOSE
+2
+12276-
+35
+7K-15740
+GAUGE OIL LEVEL (1/2 X 13 NC) (LENZ)
+1
+12276-
+36
+FW-42160
+ADAPTER 1" NPT x 1" HOSE
+1
+12276-
+38
+FL-1806S
+1/4 NPT SQ. HD. STEEL PLUG C/W 1/8 DIA HOLE
+1
+12276-
+39
+FL-67020
+ELBOW 90° 1/4MP x 1/4MP
+2
+12276-
+40
+FD-17060
+CROSS 1/4 NPTF
+2
+12276-
+41
+FD-18060
+PLUG 1/4 NPT
+1
+12276-
+42
+FW-67090
+ELBOW 90° 1/4 MP x 1/4 HOSE
+3
+12276-
+43
+HA-11981
+3/8-24 NYLOCK NUT
+8
+12276-
+HA-10861
+3/8” SAE F/W
+8
+12276-
+44
+FW-43060
+STRAIGHT 1/4 NPT x 1/4 HOSE
+1
+12276-
+45
+23-04400
+"Y" ADAPTER 90° 1" MNPT, 1" HOSE BARB, 3/4 FNPT
+1
+12276-
+46
+FF-0106M
+NIPPLE, GALV. SCH 40, 1/4 NPT x 3" LG TBE
+1
+12276-
+47
+FF-13060
+FULL COUPLING, 1/4" NPT GALV.
+1
+12276-
+48
+3C-0022B
+PLASTIC CAP
+1
+12276-
+7D-3400K
+VENT KIT  (Consists of 4,38,46,47,48)
+1/OPT
+12276-
+50
+FD-18210
+3/4 NPT SQ HD PLUG
+1
+12276-
+51
+FF-18161
+1/2 NPT SQ HD PLUG (Drain) 
+FILTER HOUSING PARTS
+1
+12276-
+F
+2D-0350A
+TOP COVER SQ. “O” RING
+1
+12276-
+J
+2D-0350B
+CASTING TO HOUSING SQ. “O” RING
+1
+12276-
+L
+2D-0350C
+HOUSING TO TANK GASKET
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 73 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Snow Tanks : 8.10 Front Dumping Snow Tank & Lid
+73
+8.10 Front Dumping Snow Tank & Lid
+Snow Tanks
+60
+39
+4
+21
+20
+3
+47
+37
+34
+26
+24
+30
+35
+26
+32
+31
+29
+25
+23
+27
+41
+9
+13
+11
+10
+49
+50
+11
+8
+5A
+48
+43
+40
+42
+51
+36
+33
+26
+15
+12
+25
+1A
+38
+9A
+28
+36A
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 74 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Snow Tanks : 8.10 Front Dumping Snow Tank & Lid
+74
+Snow Tanks
+8.10 Front Dumping Snow Tank & Lid
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1A
+7A-44000
+SNOW TANK (Low Profile Lid Style)   915LB/415KG
+1
+12276-
+5A
+7B-0410C
+LID, FRONT C/W BOLT STYLE HINGE (Low Profile)
+1
+12276-
+7
+1Z-01580
+GREASE FITTING, 1/8 NPT
+1
+12276-
+8
+2F-0450A
+SEAL, LID (1/2 x 1-1/2 x 1 Ft.)
+7 Ft.
+12276-
+9
+2F-1973A
+SEAL, LID (3/8 x 1-1/2 x 1 Ft.) 
+5 Ft.
+12276-
+9A
+2F-00120
+SEAL, LID (1/4 x 3/4 x 1 Ft.) C/W ADHESIVE TAPE
+5 Ft.
+12276-
+10
+4J-04050
+ROD END, SPHERICAL, 1/2-20 MALE
+2
+12276-
+1Z-3017B
+GREASE FITTING 4MM (For 4J-04050 & 4J-04060)
+2
+12276-
+11
+HA-15982
+NUT JAM, 1/2 x 20
+4
+12276-
+12
+HA-14862
+LOCKWASHER, 1/2
+2
+12276-
+13
+7B-0410N
+LINK, LID OPENING, FRONT DUMP LOW PROFILE
+2
+12276-
+15
+HA-19013
+SCREW, HEX HEAD, 5/8-18 x 1-1/4, GRADE 5
+2
+12276-
+23
+2V-4658C
+THROTTLE CHECK VALVE 5/64 (7 Sec Lift)
+1
+12276-
+24
+2Y-39350
+CYLINDER (Shur-Lift, 3" Bore x 16" Stroke)
+1
+12276-
+24A
+2Y-3935K
+SEAL KIT (Shur-Lift 2Y-39350 & 2Y-39370)
+1
+12276-
+25
+16-70580
+PIN, 1 x 3-5/8
+3
+12276-
+26
+HA-7064A
+E-RING, EXTERNAL, 1 INCH
+8
+12276-
+27A
+F2-9315M
+RESTRICTOR, 90 DEG, .094, 04MP, 04MPX
+1
+12276-
+28
+FW-67090
+90° ELBOW, 04 HOSE x 04MP
+1
+12276-
+29
+5T-40060
+BRACKET, CYLINDER MOUNTING CLEVIS
+1
+12276-
+30
+HA-12016
+SCREW, HEX HEAD, 7/16-14 x 2
+4
+12276-
+31
+HA-12860
+FLATWASHER, 7/16
+4
+12276-
+32
+HA-12862
+LOCKWASHER, 7/16
+4
+12276-
+33
+HA-12980
+NUT, HEX, 7/16-14
+4
+12276-
+34
+8P-04000
+CUSHION STRIP, 1/2 x 1-1/2 x 13" LG
+2
+12276-
+35
+16-70560
+PIN, 1 x 2-11/16
+1
+12276-
+36
+FH-15040
+HEX BUSHING, STEEL 1/2 x 1/4 NPT
+1
+12276-
+36A
+FD-15010
+HEX BUSHING, STEEL 3/8 NPT x 1/4 NPT
+1
+12276-
+37
+49-38593
+SAFETY STAND C/W HANDLE
+1
+12276-
+45-00042
+RETAINER CLIP, SAFETY STAND
+1
+12276-
+38
+HD-19605
+HINGE PIN BOLT (C/W Grease Fitting 5/8 NF - 1_" LG)
+2
+12276-
+39
+C4-00292
+SNOW SHOOT GUARD
+1
+12276-
+2F-00140
+RUBBER SEAL (Bulb Extrusion) 28”
+1
+12276-
+40
+45-00037
+PIVOT BRACKET, SNOW TANK (5/8 Bolts)
+2
+12276-
+41
+HL-18016
+5/8 NF x 1-3/4" LG HEX HD BOLT L9
+4
+12276-
+42
+HL-18981
+5/8 NF HEX NUT L9 STOVER
+4
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 75 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Snow Tanks : 8.10 Front Dumping Snow Tank & Lid
+75
+Snow Tanks
+8.10 Front Dumping Snow Tank & Lid
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+43
+HD-18867
+5/8 L9 ALLOY FLAT WASHER
+4
+12276-
+44
+HA-12013
+7/16 NC x 1-1/4" HEX HD BOLTS
+4
+12276-
+45
+HA-12981
+7/16 NC NYLOCK NUTS
+4
+12276-
+46
+HA-12860
+7/16 FLAT WASHERS
+4
+12276-
+47
+45-00041
+SAFETY STAND HOLDER
+1
+12276-
+47A
+7B-0520A
+WEAR STRIP (Rest Pad)
+2
+12276-
+48
+HD-0650F
+1/4NC x 3/8 LG SQ. HD SET SCREW
+2
+12276-
+49
+HD-15017
+BOLT, HEX, 1/2 x 20NF x 2-1/4 LG
+2
+12276-
+51
+45-00036
+BACK-UP PLATE SNOW TANK HINGE 5/8" BOLTS
+2
+12276-
+60
+49-04400
+SNOW TANK WINDOW KIT
+1
+12276-
+49-04401
+SNOW TANK WINDOW PANE
+1
+12276-
+47-15500
+HINGE LEFT HAND (Viewed from Driver Seat)
+1
+12276-
+47-15505
+HINGE RIGHT HAND (Viewed from Driver Seat)
+1
+12276-
+HA-04706
+SCREWS FILLISTER HEAD 10-32 x 1/2
+4
+12276-
+HA-04709
+SCREWS FILLISTER HEAD 10-32 x 3/4
+4
+12276-
+HA-03862
+#10 LOCKWASHER
+4
+12276-
+HA-03867
+#10 FLATWASHER
+4
+12276-
+49-04405
+HINGE BRACKET
+2
+12276-
+HA-06511
+TRUSS HEAD SCREW 1/4 - 20 x 1" LG
+2
+12276-
+4A-40520
+HANDLE
+1
+12276-
+HA-06111
+SOCKET HEAD SCREW 1/4 - 20 x 1" LG
+2
+12276-
+HA-06981
+HEX LOCK NUT 1/4 - 20NC
+4
+12276-
+49-04406
+WINDOW OPENING LIMITER BRACKET
+1
+12276-
+2H-0600A
+MAGNETIC STRIP 1/8 TK x 1"
+1.5'
+12276-
+2F-0012X
+FOAM GASKET 1/8 TK x 3/4"
+4.5'
+12276-
+HP-0684A
+1/4 ID PLASTIC WASHER
+2
+12276-
+ZR-54402
+GLOSS BLACK 1" WD STRIPING TAPE
+1.5'
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 76 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Snow Tanks : 8.20 Side Dumping Snow Tank & Lid (Optional)
+76
+Snow Tanks
+8.20 Side Dumping Snow Tank & Lid (Optional)
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+16-44000
+LATCH PIN, SNOW TANK DOOR
+2
+12276-
+2
+16-70585
+PIVOT PIN, CYLINDER ROD/SNOW TANK
+1
+12276-
+3
+1X-3000A
+FOLLOWER, CAM
+2
+12276-
+4
+2F-0012X
+SEAL, VINYL FOAM 1/8 X 3/4 ROLL X 50'
+8.5
+12276-
+5
+2F-1973A
+SEAL, 3/8" THICK X 1-1/2" WIDE X 1 FT.
+13
+12276-
+6
+49-38591
+SAFETY STAND
+1
+12276-
+7
+7A-44300
+SNOW TANK LEFT DUMP ASS'Y
+1
+12276-
+8
+7A-44330
+DOOR ASS'Y
+1
+12276-
+9
+7A-44335
+LATCH HANDLE ASS'Y
+1
+12276-
+10
+7A-44340
+CAM FOLLOWER ASS'Y
+1
+12276-
+7A-44343
+STEEL INNER BUSHING, .51 ID X .75 OD  1.44 LG
+1
+12276-
+11
+7A-44345
+DOOR LATCH ASS'Y, REAR
+1
+12276-
+12
+7A-44350
+DOOR LATCH SHAFT ASS'Y
+1
+12276-
+13
+7A-44355
+REAR BRACKET
+2
+12276-
+14
+7A-44356
+CAM GUIDE PLATE, DOOR LATCH
+1
+12276-
+15
+7A-44357
+CAM GUIDE PLATE BULKHEAD SPACER BUSHING
+3
+12276-
+16
+7A-44358
+SAFETY STD SUPPORT BRACKET
+1
+12276-
+17
+7A-44359
+SAFETY STD LOCATING SUPPORT BRACKET
+1
+12276-
+18
+7A-44361
+SNOW CHUTE GUARD OR SUB C4-00292
+1
+12276-
+C4-00292
+SNOW CHUTE GUARD
+1
+12276-
+19
+8P-04010
+CUSHION STRIP 1/2 X 1-1/2 X 7" RUBBER
+2
+12276-
+20
+HA-08014
+BOLT, HEX HEAD, 5/16" - 18NC X 1-1/2" LG
+2
+12276-
+21
+HA-08981
+NUT, LOCK, 5/16" - 18NC
+2
+12276-
+22
+HA-10211
+3/8 X 16NC X 1" LG PLATED CARRIAGE BOLT
+6
+12276-
+23
+HA-14015
+SCREW, H.H. 1/2" - 13 X 1-3/4"
+4
+12276-
+24
+HA-14017
+BOLT, HEX HEAD, 1/2" - 13NC X 2-1/4" LG
+5
+12276-
+25
+HA-14860
+WASHER, FLAT 1/2" PLATED
+4
+12276-
+26
+HA-14861
+WASHER, FLAT, SAE 1/2" DIA
+18
+12276-
+27
+HA-14862
+WASHER, LOCK 1/2"
+2
+12276-
+28
+HA-14981
+NUT, LOCK 1/2" - 13 STOVER
+4
+12276-
+29
+HA-14982
+NUT, JAM, HEX HEAD, 1/2" - 13NC
+3
+12276-
+30
+HA-14986
+NUT, LOCK, HEX, 1/2" - 13NC
+11
+12276-
+31
+HA-14991
+ACORN NUT, 1/2 X 13NC
+1
+12276-
+32
+HD-0640D
+1/4 X 20NC X 1/4" LG ALLEN HD SET SCREW
+2
+12276-
+33
+HD-14201
+PIVOT BOLT, GREASEABLE
+3
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 77 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Snow Tanks : 8.20 Side Dumping Snow Tank & Lid (Optional)
+77
+Snow Tanks
+8.20 Side Dumping Snow Tank & Lid (Optional)
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+34
+HE-10020
+3/8 x 16NC FLANGE HEX NUT PLATED 
+(with Washer 1 Pc)
+6
+12276-
+35
+7A-44365
+ACTUATOR, AUGER INTERLOCK SWITCH
+1
+12276-
+HA-06015
+1/4 – 20 X 1-3/4 LG HEX HD BOLT
+2
+12276-
+HA-06993
+1/4 – 20 NYLOCK NUT
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 78 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Water Tanks : 9.10 Ice Making Water Tank
+78
+Water Tanks
+9.10 Ice Making Water Tank
+29
+31
+32
+36
+39
+38
+30
+33
+35
+34
+37
+42
+28
+27
+22
+6
+8
+9
+7
+21
+20
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 79 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Water Tanks : 9.10 Ice Making Water Tank
+79
+Water Tanks
+9.10 Ice Making Water Tank
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+8
+FF-0131A
+NIPPLE, SCHED 40 GALV,1-1/4 NPT x CLOSE
+1
+12276-
+9
+2V-10120
+VALVE, GATE, 125# BRONZE, 1-1/4 NPT
+1
+12276-
+13
+HA-10860
+FLAT WASHER, 3/8
+8
+12276-
+15
+HA-10011
+SCREW, HEX HEAD, 3/8-16 x 1
+4
+12276-
+16
+HA-10981
+LOCKNUT, HEX, 3/8-16
+4
+12276-
+20
+RC-5280W
+HOSE, WATER, 1-5/8 x 70
+1
+12276-
+21
+27-2028A
+CLAMP, HOSE
+1
+12276-
+22
+FF-01315
+NIPPLE, SCH 40 GALV, 1-1/4 NPT X 5-1/2
+1
+12276-
+23
+FF-0141E
+2" x 3" LG TOE NIPPLE
+1
+12276-
+24
+27-2036A
+HOSE CLAMP
+2
+12276-
+25
+RD-1000W
+2-3/8 ID GREEN STRIPE HOSE 26" LG
+1
+12276-
+26
+7A-04900
+WATER FILL PIPE
+1
+12276-
+27
+KZ-14209
+WATER LEVEL GAUGE KIT
+   OPT
+12276-
+7K-14235
+SIGHT GAUGE ASS’Y ONLY
+1
+12276-
+28
+RH-4000A
+HOSE, 3/4 ID
+2’
+12276-
+29
+7A-0400A
+POLY WATER TANK
+1
+12276-
+30
+7A-04000
+POLY WATER TANK SUPPORT PAN
+1
+12276-
+31
+7A-0520B
+8" SCREW ON COVER ASS'Y
+1
+12276-
+32
+FV-66024
+2" NPT PVC TOE NIPPLE 3" LG
+1
+12276-
+33
+FV-2605C
+1-1/4" NPT PVC NIPPLE 5" LG
+1
+12276-
+34
+FP-2020A
+1-1/4" NPT PVC 90° ELBOW
+1
+12276-
+35
+FP-2024B
+1-1/4" NPT PVC - 1-1/2" HOSE BARB STRAIGHT
+1
+12276-13403
+FV-64027
+1 1/4x3” T.O.E. PVC SCHD 80 NIPPLE
+1
+13403-
+36
+FP-3232A
+2” NPT PVC 90° ELBOW
+1
+12276-
+37
+FP-0800A
+1/2" NPT PVC PIPE PLUG
+2
+12276-
+38
+RE-8144A
+HOSE 2” X 33” CUT LENGTH
+1
+12276-
+39
+27-2024A
+HOSE CLAMP 1-1/2”
+1
+12276-
+27-2036A
+HOSE CLAMP 2”
+1
+12276-
+40
+2F-0012X
+FOAM TAPE 1/8 TK, 3/4 WD, 6' LG
+1
+12276-
+42
+FP-0812C
+1/2” NPT PVC– 3/4” HOSE BARB (Water Level Gauge)
+OPT
+12276-
+50
+7A-0400K
+POLY WATER TANK KIT NOTE:   
+Contains Items 29 through 40.  
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 80 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Water Tanks : 9.20 Wash Water Tank (Optional)
+80
+Water Tanks
+9.20 Wash Water Tank (Optional)
+3
+17
+2
+34
+33
+12
+10
+32
+31
+19
+30
+29
+26
+25
+27
+15
+24
+23
+22
+41
+12
+1
+35
+1
+11
+11
+12
+12
+2
+39
+38
+37
+36
+40
+14
+13
+20
+15
+14
+28
+43
+42
+10
+11
+3
+40
+17
+6
+6
+8
+10
+13
+44
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 81 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Water Tanks : 9.20 Wash Water Tank (Optional)
+81
+Water Tanks
+9.20 Wash Water Tank (Optional)
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+RC-5136W
+GREEN STRIPE HOSE 1-5/8" DIA x 34" LG
+1
+12276-
+2
+RC-2176W
+GREEN STRIPE HOSE 1-1/4" DIA x 44" LG
+1
+12276-
+3
+23-04000
+MANIFOLD, WATER WASH RETURN
+1
+12276-
+4
+6P-0225L
+WASH WATER TANK LID SUPPORT ANGLE 
+2
+12276-
+6
+7A-04650
+TANK, 48 IMP GAL
+1
+12276-
+7
+7A-04660
+TANK TOP ROUND HOLE
+1
+12276-
+8
+7C-05400
+W.W. FILTER 400 MICRON MESH 30" LG
+1
+12276-
+9
+FW-43652
+CONNECTOR 1-1/4" NPT x 3-1/2" LG (T.O.E.)
+1
+12276-
+10
+HA-08013
+SCREWS 5/16" NC x 1-1/4" LG
+4
+12276-
+11
+HA-08860
+FLATWASHER 5/16"
+13
+12276-
+12
+HA-08981
+LOCKNUT 5/16" NC
+13
+12276-
+13
+HA-10013
+SCREW 3/8" NC x 1-1/4" LG
+9
+12276-
+14
+HA-10860
+FLATWASHER 3/8"
+11
+12276-
+15
+HA-10981
+LOCKNUT 3/8" NC
+8
+12276-
+17
+27-2024A
+HOSE CLAMP
+8
+12276-
+19
+2V-79700
+VALVE, BALL, BRONZE, 1-1/4 NPT
+1
+12276-
+23
+RC-5048A
+1-5/8" x 12" LG GREEN STRIPE
+1
+12276-
+28
+5T-40070
+WATER PUMP BRACKET (Bolt On, Used for Retrofits)
+1
+12276-
+32
+5T-1026A
+CONTROL ROD, BRACKET
+1
+12276-
+33
+4E-16490
+CONTROL ROD
+1
+12276-
+34
+4X-0500C
+GROMMET
+1
+12276-
+35
+4B-31460
+KNOB
+1
+12276-
+39A
+FF-15150
+PUMP OUTLET 1-1/4" - 1" BUSHING GAL.
+1
+12276-
+39B
+FF-04260
+1" STREET ELBOW GAL
+1
+12276-
+39C
+FW-43521
+1" NPT x 2-1/2" LG T.O.E. GAL.
+1
+12276-
+40
+FP-2024C
+ELBOW, 1-1/4 NPT X 1-1/2 HOSE BARB PLASTIC
+1
+12276-
+41
+RE-4000A
+HOSE, OVERFLOW, 1-1/2" X 50"
+1
+12276-
+KZ-0700B
+WASH WATER KIT
+OPT
+KZ-18120
+WASH WATER TRANSFER KIT
+OPT
+Items 22, 24 ,25, 26, 27, 28, 29, 30, 31, 36, 37, 38 
+SEE CONDITIONER GROUP 10.10
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 82 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+82
+10.10 Conditioner
+Conditioner
+34 49 48
+33
+30
+1
+47
+45
+63
+4
+62
+14
+59
+22
+9
+21
+19
+23
+24
+60
+20
+17
+26
+27
+39
+38
+50
+51
+44
+54
+40
+53
+52
+41
+43
+18
+56
+47
+3
+2
+57
+7
+30
+32
+46
+10
+11
+16
+6
+12
+13
+55
+61
+28
+38
+31
+32
+31A
+29
+48A
+48B
+16A
+29A
+8
+58
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 83 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+83
+Conditioner
+10.10 Conditioner
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1
+5H-40000
+FRAME WELDMENT (Without Wash Water Bkt)
+1
+12276-
+1A
+5H-72160
+CONDITIONER FRAME C/W W/W BRACKET 
+PRIMERED (350 lb.)
+1/OPT
+12276-
+6D-0437K
+RUNNER, 3/8" X 1" (Requires Welding)
+2
+12276-
+2
+49-39595
+SNOW SHIELD
+1
+12276-
+HA-10013
+SCREW, HEX HEAD, 3/8-16 x 1-1/4
+3
+12276-
+HA-10981
+LOCKNUT, HEX, 3/8-16
+3,4
+12276-
+3
+49-39598
+BRACKET, SNOW SHIELD
+1
+12276-
+HA-10009
+SCREW, HEX HEAD, 3/8-16 x 3/4
+1
+12276-
+4
+46-77492
+COVER, CONDITIONER END, GALV. 
+PERFORATED
+2
+12276-
+5
+46-39762
+COVER, CONDITONER CENTRE, GALV. 
+PERFORATED
+1
+12276-
+HF-08713
+SCREW, PAN HD. 5/16-18 x 1-14/ LG S/S
+6
+12276-
+HF-08981
+NUT, 5/16-18 NYLOCK S/S
+6
+12276-
+6
+42-73490
+BELT, WATER PUMP DRIVE
+1/OPT
+12276-
+42-7485A
+BELT, WATER PUMP, USED WITH BOLT ON PUMP 
+BKT.
+1
+12276-
+7
+5A-38250
+CONVEYOR SCREW, HORIZONTAL (3-1/2" 
+Paddle)
+1
+12276-
+8
+1X-33490
+BEARING, FLANGE, 1"
+2
+12276-
+HA-12313
+SCREW, SOCKET FLAT HEAD, 7/16 - 14 x 1-1/4
+4
+12276-
+HA-12013
+SCREW, HEX HEAD, 7/16 - 14 x 1-1/4
+4
+12276-
+9
+43-4028A
+SPROCKET, 28 TEETH
+1
+12276-
+43-73380
+BUSHING, TAPER LOCK, 1" BORE
+1
+12276-
+15-02116
+KEY, 1/4 SQUARE x 1-1/2
+1
+12276-
+10
+2M-74530
+MOTOR 2.17 IN3 (Bi-Dir. Permco Gear M124A-17 3 
+Hose HPSS & Dust Seal)
+1
+12276-
+2M-7453K
+SEAL KIT FOR 2M-74450 & 2M-74530
+1
+12276-
+HA-10013
+SCREW, HEX HEAD, 3/8-16 x 1-1/4
+2
+12276-
+HA-10861
+WASHER, FLAT, S.A.E. PATTERN, 3/8
+2
+12276-
+HA-10861
+LOCKWASHER, 3/8
+2
+12276-
+11
+2M-53160
+BRACKET, MOTOR MOUNTING (Fabricated)
+1
+12276-
+HA-10013
+SCREW, HEX HEAD, 3/8 - 16 x 1-1/4
+4
+12276-
+HA-10860
+WASHER, FLAT, 3/8
+4
+12276-
+HA-10981
+LOCKNUT, 3/8
+4
+12276-
+12
+43-39290
+SPROCKET, 15T, 3/4 BORE KEYED
+1
+12276-
+15-01116
+KEY, 3/16 SQ, 1-1/2 LG
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 84 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+84
+Conditioner
+10.10 Conditioner
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+13
+44-4071A
+CHAIN, ROLLER, #40 SINGLE, 70 PITCHES
+1
+12276-
+14
+49-72090
+GUARD, CONVEYOR CHAIN
+1
+12276-
+HA-18313
+SCREW, SOCKET FLAT HEAD, 5/8-11 x 1-1/4
+2
+12276-
+14A
+49-04010
+CHAIN GUARD FILLER PANEL 
+(Non Water Wash Only)
+1
+12276-
+14B
+49-72097
+GUARD, WASH WATER PUMP
+1
+12276-
+14C
+49-72098
+GUARD, WASH WATER PUMP
+1
+12276-
+14D
+49-72099
+GUARD, HORIZONTAL AUGER DRIVE MOTOR 
+SPROCKET
+1
+12276-
+16
+KZ-77220
+ASSY, CAST PULLEY, BUSHING AND HARDWARE
+1
+12276-
+41-77220
+PULLEY, CAST, 8"
+1
+12276-
+16A
+41-77210
+BUSHING, TAPER LOCK (For 41-77220)
+1
+12276-
+HF-06113
+SCREW, SOCKET HEAD CAP, S/S, 1/4 - 20NC x 
+1-1/4 LG 
+2
+12276-
+HF-07813
+LOCKWASHER, HIGH COLLAR, S/S, 1/4"
+2
+12276-
+17
+5K-33630
+BLADE, CONDITIONER, 77"
+1
+12276-
+84-01100
+BLADE ANGLE GAUGE
+OPT
+12276-
+00-00174
+BLADE HARDWARE SET 
+(1 Screw, 1 Lockwasher, 1 Nut)
+OPT
+12276-
+HF-14316
+SCREW, SOCKET FLAT HEAD, 1/2-13 x 2 S/S
+10
+12276-
+HF-14862
+LOCKWASHER, 1/2 S/S
+10
+12276-
+HF-14980
+NUT, HEX, HEAVY PATTERN, 1/2-13 S/S
+10
+12276-
+18
+5K-78890
+SUPPORT BAR, CONDITIONER BLADE
+1
+12276-
+19
+5F-33410
+FULCRUM, CONDITIONER BLADE, LEFT
+1
+12276-
+5F-33420
+FULCRUM, CONDITIONER BLADE, RIGHT
+1
+12276-
+20
+5F-33450
+ARM, BLADE HAMMER, LEFT OR RIGHT
+2
+12276-
+21
+13-22160
+BUSHING, FULCRUM
+2
+12276-
+HA-18318
+SCREW, SOCKET FLAT HEAD, 5/8-11 x 2-1/2 
+(Use HD-18318)
+1
+12276-
+HD-18318
+SPECIAL, FLAT HD SOC 5/8-11x 2-1/2
+1
+12276-
+HA-18018
+SCREW, HEX HEAD, 5/8-11 x 2-1/2
+1
+12276-
+HA-10860
+FLATWASHER, 5/8
+2
+12276-
+HA-18987
+NUT, THIN FLEXLOCK, 5/8-11
+2
+12276-
+22
+5T-10220
+BRACKET, HAMMER SUPPORT
+2
+12276-
+HA-14313
+SCREW, SOCKET FLAT HEAD, 1/2-13 x 1-1/4
+1
+12276-
+HA-14013
+SCREW, HEX HEAD, 1/2-13 x 1-1/4
+1
+12276-
+HA-14986
+NUT, FLEXLOCK, 1/2-13
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 85 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+85
+Conditioner
+10.10 Conditioner
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+23
+1L-33481
+SPRING, BLADE HAMMER
+2
+12276-
+HD-2251L
+SET-SCREW, SQUARE HEAD, 3/4-10 x 3
+2
+12276-
+24
+5T-16100
+BRACKET, LEAF SPRING SUPPORT
+2
+12276-
+HA-14313
+SCREW, SOCKET FLAT HEAD, 1/2-13 x 1-1/4  
+1
+12276-
+HA-14013
+SCREW, HEX HEAD, 1/2-13 x 1-1/4
+1
+12276-
+HA-14986
+NUT, FLEXLOCK, 1/2-13
+2
+12276-
+26
+1L-33580
+SPRING, EXTENSION, 1-1/4 DIA x 6-1/4
+2
+12276-
+27
+HC-1011X
+EYE-BOLT & NUT, 3/8-16 x 4
+2
+12276-
+28
+36-33930
+CLEVIS, BLADE ADJ.- R.H. & CTR.
+(C/W Grease Fitting)
+2
+12276-
+  
+36-3393A
+CLEVIS, BLADE ADJ.- L.H. (C/W Grease Fitting)
+1
+12276-
+HE-12015
+SCREW, HEX HEAD, 7/16-14 x 1-3/4 (Blade Adj. 
+Screw)
+3
+12276-
+HA-12981
+LOCKNUT, HEX, 7/16-14
+3
+12276-
+29
+5F-33510
+ROD, BLADE ANGLE ADJUSTING (c/w Lock Bolt)
+1
+12276-
+29A
+HF-08009
+SCREW, HEX HD. 5/16-18 x 3/4 LG S/S
+1
+12276-
+HA-08860
+5/16 FLAT WASHER
+1
+12276-
+HA-08862
+5/16 LOCK WASHER
+1
+12276-
+30
+5F-3734A
+ROD, BLADE HEIGHT ADJUSTING
+2
+12276-
+30A
+5F-37350
+BLADE HEIGHT ADJUSTING SCREW LOCK
+2
+OPT
+31
+1X-13500
+DELRIN THRUST BEARING
+3,2
+12276-
+31A
+1X-0440A
+BEARING, 2 BOLT FLANGE, BLADE ADJ.
+1
+12276-
+HA-10013
+SCREW, HEX HEAD, 3/8 x 16NC x 1-1/4 LG
+2
+12276-
+HA-10981
+NUT, HEX, 3/8 x 16NC NYLOCK
+2
+12276-
+32
+HF-22860
+3/4 S/S MILITARY WASHER
+3,2
+12276-
+33
+2B-33570
+U-JOINT, BLADE ADJUSTMENT
+1
+12276-
+15-01100
+KEY, 3/16 SQUARE x 1
+2
+12276-
+34
+4C-1873B
+HANDWHEEL AND ROD (Blade Adjusting 40" O.A.)
+1
+12276-
+4C-18732
+HANDWHEEL C/W HANDLE ONLY
+1
+12276-
+35
+4B-18750
+HANDLE
+1
+12276-
+38
+FW-43652
+CONNECTOR, 1-5/8 HOSE x 1-1/4 NPT x 3-1/2 
+(T.O.E.)
+3
+12276-
+39
+5X-70690
+PIPE, WASH WATER DISCHARGE ASSY
+1/OPT
+12276-
+40
+KZ-72260
+WASH WATER SUCTION ASSY
+1/OPT
+12276-
+41
+RE-5012A
+HOSE, 1-5/8 x 3-1/2
+1
+12276-
+42
+4E-16490
+ROD, WASH WATER CONTROL
+1/OPT
+12276-
+4E-1000A
+WATER VALVE BKT & U-JOINT WELDMENT ONLY
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 86 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+86
+Conditioner
+10.10 Conditioner
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+43
+5T-10180
+BRACKET, WASH WATER DISCHARGE/SUCTION 
+LINE
+1/OPT
+12276-
+44
+5X-70680
+PIPE, ICE MAKING WATER DISCHARGE
+1
+12276-
+5X-0520A
+STAINLESS STEEL TUBE ICE MAKING 
+WATER DISCHARGE ASS'Y. C/W 2, 5X-0521P 
+REMOVEABLE END PLUGS
+1
+12276-
+45
+5T-10170
+BRACKET, ICE MAKING WATER DISCHARGE 
+SUPPORT
+1
+12276-
+5T-10174
+BRACKET FOR STAINLESS STEEL WATER 
+DISCHARGE
+1/OPT
+12276-
+46
+2P-37570
+PUMP, WASH WATER SUCTION
+1/OPT
+12276-
+2P-33850
+IMPELLER, WATER PUMP
+1
+12276-
+2A-6000A
+CLUTCH ASS'Y, WATER PUMP INCLUDES COIL
+1
+12276-
+8F-37470
+COIL, CLUTCH ASS'Y.
+1
+12276-
+47
+2V-79700
+VALVE
+2
+12276-
+48
+4E-16440
+ROD, ICE-MAKING WATER CONTROL (39" O.A.)
+1
+12276-
+48A
+4E-1000A
+WATER VALVE BRACKET AND "U" JOINT 
+WELDMENT ONLY. (For Replacement Purposes.  
+Some Welding Required.)
+1
+12276-
+48B
+4E-1010A
+BOOT KIT, CONTROL ROD U-JOINT
+2
+12276-
+49
+4B-31460
+KNOB, CONTROL ROD HANDLE
+2
+12276-
+50
+5M-33550
+SQUEEGEE, RUBBER
+1
+12276-
+HF-10013
+SCREW HEX HD, 3/8-16NC x 1-1/4 LG S/S
+19
+12276-
+HF-10981
+NUT, LOCK, 3/8-16NC S/S
+19
+12276-
+51
+1M-33560
+BRACKET, SQUEEGEE RETAINING
+1
+12276-
+52
+5P-33620
+WATER SPREADER CLOTH, WHITE
+1
+12276-11143
+5P-33630
+WATER SPREADER CLOTH, BLACK
+1
+11144-
+HF-08309
+SCREW, FLAT HD SOCKET 5/16 x 18NC x 3/4 LG 
+S/S
+17
+12276-
+HF-08981
+LOCKNUT HEX 5/16 x 18NC S/S
+17
+12276-
+54
+5R-33600
+BAR, WATER SPREADER MOUNTING
+1
+12276-
+55
+5T-40070
+BRACKET, PUMP MOUNTING 
+(Used With Wash Water Retrofit Only)
+1
+12276-
+56
+7D-11000
+PLASTIC CAP
+2
+12276-
+5H-0501A
+PLASTIC CONDITIONER RUN (Option)
+1
+12276-
+HA-14013
+1/2x13NC x 1-1/4 LG HEX HD BOLT CONDITIONER 
+TO LIFT
+2
+12276-
+HA-14982
+1/2x13NC JAM NUT BAR SPACING ADJUSTMENT 
+2
+12276-
+57
+PL-0056B
+GREASE HOSE, HOR. AUGER, 14" LG
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 87 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.10 Conditioner
+87
+Conditioner
+10.10 Conditioner
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+58
+FL-64005
+GREASE HOSE, ADAPTER, 1/4-28NF x 1/8 NPT
+2
+12276-
+59
+1Z-01580
+GREASE FITTING 1/8 NPT
+2
+12276-
+60
+5T-30100
+GREASE HOSE MOUNT BRACKET
+2
+12276-
+KZ-33490B/M
+REMOTE GREASE KIT (Items #57,58,59 & 60) 
+1
+12276-
+NOTE: 1 Kit Does Both Sides.
+61
+46-77510
+GUARD, VERTICAL AUGER LOWER OPENING
+1
+12276-
+62
+46-77500
+GUARD, HORIZONTAL AUGER, RIGHT FRONT
+1
+12276-
+63
+46-77505
+GUARD, HORIZONTAL AUGER, LEFT FRONT
+1
+12276-
+CONDITIONER WT. C/W COVERS NON-WASH WATER    810 LB.
+CONDITIONER WT. C/W COVERS WITH WASH WATER   875 LB.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 88 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.15 Wash Water Pump
+88
+Conditioner
+10.15 Wash Water Pump
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 89 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.15 Wash Water Pump
+89
+Conditioner
+10.15 Wash Water Pump
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+**
+2P-37570
+COMPLETE PUMP (11870-0005)
+1
+12276-
+1 *
+00-09366
+SCREW (End Cover)
+5
+12276-
+2 *
+00-09358
+END COVER
+1
+12276-
+3 *
+00-00816
+GASKET
+1
+12276-
+4
+2P-33850
+IMPELLER (Rubber)
+1
+12276-
+ 
+2P-33852
+IMPELLER (Blue Elastomer)
+OPT
+12276-
+5 *
+00-00819
+WEAR PLATE
+1
+12276-
+6
+2P-37575
+BODY
+1
+12276-
+7
+HD-0640P
+SCREW (Cam)
+1
+12276-
+8 *
+00-09367
+CAM, BRASS
+1
+12276-
+9
+FL-18070
+"PIPE PLUG, 1/4"" NPT BRASS"
+2
+12276-
+10
+2P-3757A
+SLINGER
+1
+12276-
+11
+00-00817
+SEAL (Bearing)
+1
+12276-
+12
+00-09404
+BALL BEARING (Pump)
+1
+12276-
+13
+HA-7152A
+RETAINING RING (Bearing to Body)
+1
+12276-
+14
+HA-7076A
+RETAINING RING (Bearing to Shaft)
+1
+12276-
+15
+19-07000
+SHAFT
+1
+12276-
+16 *
+00-09359
+SEAL (Shaft)
+1
+12276-
+17
+15-81230
+ROLL PIN (Adaptor)
+2
+12276-
+18
+2P-37580
+ADAPTOR
+1
+12276-
+19
+15-70505
+KEY (Clutch Drive)
+1
+12276-
+20
+2A-6000H
+CLUTCH ASS'Y, COMPLETE 12V
+1
+12276-
+1X-6000H
+CLUTCH BEARING
+1
+12276-
+21
+8F-37470
+FIELD COIL (Replacement, 92300-0059)
+1
+12276-
+* = Kit, General Water Pump Repair Z Part No. 3758
+OPERATION
+Pump will self-prime at low or high speeds.  Make sure that all connections are airtight.
+DO NOT RUN PUMP DRY FOR MORE THAN 30 SECONDS. 
+LACK OF WATER FLOW MAY DAMAGE IMPELLER.
+To drain pump, loosen end cover screws.  To avoid costly shutdowns, keep a Jabsco Service Kit on hand.
+Impeller Replacement:  Remove end cover and gasket.  Pull impeller out by grasping hub with pliers.  
+With a rotary motion in the direction the pump will be turning, push the impeller into the impeller bore.  A 
+light coating of grease in the impeller bore will protect the impeller during initial dry start up.  Install gasket 
+and end cover.
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 90 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.20 Down Pressure Cylinder, Lift Bar & Yoke
+90
+Conditioner
+10.20 Down Pressure Cylinder, Lift Bar & Yoke
+Down Pressure Adjustment: 400 Series
+With conditioner in raised position make a mark here 
+30 inches from the ground. Lower conditioner all the 
+way until the relief valve in the control valve begins 
+to hiss and conditioner is all way down. Make a 
+second mark at 30 inches and measure the difference 
+between the two marks. 
+The correct difference is 3/4 in. ± 1/16 in. Adjustment 
+is made by screwing in or out the clevises on the two 
+conditioner cylinders located between the two rear 
+wheels. 1 complete revolution (360˚) of the clevises 
+will adjust the down pressure by 1/8 in. Be sure to 
+adjust the clevises evenly, and tighten the locknuts 
+when finished.
+27
+26
+31
+25
+30
+38
+31
+1A
+28
+29
+30
+36
+37
+7
+3A
+14
+11
+4A
+13
+16
+15
+12
+10
+8
+9
+24
+35
+23
+33
+34
+22
+PART OF 
+CHASSIS
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 91 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.20 Down Pressure Cylinder, Lift Bar & Yoke
+91
+Conditioner
+10.20 Down Pressure Cylinder, Lift Bar & Yoke
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+1A
+5J-0520A
+LIFT ARM ASSY (Includes Bushings)
+1
+12276-
+3A
+10-3624H
+BUSHING, BRONZE, 1-1/8 I.D. x 1-1/2" LG
+2
+12276-
+4A
+19-04030
+SHAFT, LIFT ARM
+1
+12276-
+7
+HA-34860
+FLATWASHER, 1-1/8
+1
+12276-
+8
+HD-1451F
+SET-SCREW, SQUARE HEAD, 1/2-13 x 2-1/2
+2
+12276-
+9
+HA-14982
+NUT, THIN PATTERN HEX, 1/2-13
+2
+12276-
+10
+38-77770
+GUIDE, LEAF SPRING, PRIMED
+2
+12276-
+11
+HA-12015
+SCREW, HEX HEAD, 7/16-14 x 1-3/4 LG
+2
+12276-
+12
+HA-12981
+LOCKNUT, 7/16-14
+2
+12276-
+13
+10-71300
+BUSHING, LIFT ARM YOKE
+2
+12276-
+14
+HD-1861F
+SCREW WITH GREASE FITTING, 5/8-11 x 2-1/2
+2
+12276-
+15
+HA-18986
+NUT, FLEXLOCK, 5/8-11
+2
+12276-
+16
+10-3220A
+HARDENED BUSHING 1”ID X 1-1/4 OD X 3/4 LG
+2
+12276-
+22
+HA-22021
+SCREW, HEX HEAD, 3/4-10 x 3-1/4 GRADE 5  
+2
+12276-
+23
+HA-22986
+NUT, FLEXLOCK, 3/4-10
+2
+12276-
+24
+1L-67540
+LEAF SPRING (Conditioner down pressure)
+2
+12276-
+25
+2Y-62290
+CYLINDER (Shur-Lift, 2" Bore x 3.81 Stroke)
+2
+12276-
+25A
+2Y-6229K
+SEAL KIT (Shur-Lift 2Y-62290, 20090 & 20100)
+1
+12276-
+26
+F2-69040
+90° ELBOW, SHORT, 04FS x 04HP
+2
+12276-
+27
+F2-9303E
+STRAIGHT RESTRICTOR 04FS x 04MP x .040"
+1
+12276-
+28
+36-04003
+CLEVIS, LIFT ARM CYLINDER
+2
+12276-
+29
+HA-19982
+NUT, THIN PATTERN HEX, 5/8-18
+2
+12276-
+30
+HD-1861F
+SCREW WITH GREASE FITTING, 5/8-11 x 2-1/2 
+4
+12276-
+31
+HA-18986
+NUT, FLEXLOCK, 5/8-11
+4
+12276-
+32
+1Z-04710
+GREASE FITTING, 1/4 DRIVE (Incl. w/Item 2)
+1
+12276-
+33
+5J-04020
+YOKE, LIFT ARM
+2
+12276-
+34
+10-2424A
+BUSHING
+2
+12276-
+35
+1Z-01580
+GREASE FITTING 1/8 NPT
+2
+12276-
+36
+HD-1050V
+SET SCREW SQ HD 3/8 NC x 1" LG
+2
+12276-
+37
+HA-10014
+3/8 NC x 1-1/2 HEX BOLT C/W NUT
+1
+12276-
+38
+HA-18862
+5/8 LOCKWASHER
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 92 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.30 Board Brush System
+92
+Conditioner
+10.30 Board Brush System
+35 PSI
+1500 PSI
+800 PSI
+5 PSI
+.078
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 93 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.30 Board Brush System
+93
+Conditioner
+10.30 Board Brush System
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+2
+2M-62067
+MOTOR (2.2 cu in 101-3539-009  235 RPM Full Speed
+1
+12276-
+2M-62042
+SEAL KIT FOR 2M-62067
+1
+12276-
+3
+2Y-87580
+CYLINDER (1" x 3-1/4 Shur-Lift 1/2" NF Rod)
+1
+12276-
+3A
+2Y-8757K
+SEAL KIT (Shur-Lift 2Y-87570 & 580)
+1
+12276-
+4A
+4J-04060
+ROD END FEMALE 1/2"
+1
+12276-
+4B
+4J-04050
+ROD END MALE 1/2"
+1
+12276-
+1Z-3017B
+GREASE FITTING 4MM (For 4J-04050 & 4J-04060)
+2
+12276-
+10
+2V-9040A
+VALVE MANIFOLD (F.P.S. Blue)
+1
+12276-
+2V-9045C
+COIL FOR SOLENOID VALVE 2V-9040A & 2V-9045A
+1
+12276-
+2V-9035B
+CHECK VALVE     35 PSI
+1
+12276-
+2V-9035C
+CHECK VALVE       5 PSI
+1
+12276-
+ORIFICE DISC .078”
+1
+12276-
+2V-9035D
+CHECK VALVE   300 PSI
+1
+12276-
+2V-9035F
+RELIEF VALVE   800 PSI
+1
+12276-
+2V-9035G
+RELIEF VALVE 1500 PSI
+1
+12276-
+11
+4F-55001
+BOARD BRUSH ARM
+1
+12276-
+12
+8R-0500A
+GUIDE WHEEL
+1
+12276-
+13
+15-62130
+GUIDE WHEEL PIN
+1
+12276-
+13A
+15-62140
+PIVOT PIN ASS'Y
+1
+12276-
+13B
+HA-08017
+BOLT, HEX HD 5/16 X 18NC X 2-1/4" LG
+1
+12276-
+13C
+HA-08981
+LOCKNUT 5/16
+1
+12276-
+14
+15-81116
+ROLL PIN 5/32" x 1-1/2"
+1
+12276-
+14A
+15-81110
+ROLL PIN 5/32" X 1-1/4"
+1
+12276-
+15
+4F-55200
+ARM MOUNT PAN
+1
+12276-
+16
+4F-55101
+ARM PIVOT SHAFT (c/w Stop Bracket)
+1
+12276-
+17
+4F-55143
+SHAFT STOP PLATE
+1
+12276-
+18
+4F-55045
+MOTOR MOUNTING BKT
+1
+12276-
+20
+10-19440
+SPACER BUSHING (Welded to Arm & Pan)
+2
+12276-
+21
+15-02108
+1/4" x 1-1/4" SQUARE KEY
+1
+12276-
+22
+43-0916C
+BRUSH MT. PLATE ADAPTER QD 1”
+1
+12276-
+23
+5V-0500A
+ADAPTER CLAMP RING 
+1
+12276-
+24
+5V-62020
+BOARD BRUSH RING
+1
+12276-
+25
+5V-62021
+BOARD BRUSH MT. PLATE
+1
+12276-
+26
+5V-62022
+BOARD BRUSH RETAINER RING
+1
+12276-
+33
+PM-3120A
+HOSE 3/8" x 30", 06 FJX90 x 06FJX  (Feed.)
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 94 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.30 Board Brush System
+94
+Conditioner
+10.30 Board Brush System
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+F3-62080
+UNION ADAPTER, 06MJ x 06MJ (Non B.B. Only. Joins 
+Hoses #33 & 46)
+1/OPT
+12276-
+42
+PM-1104C
+HOSE 1/4" x 26", 04MP x 04MP  (Tank)
+1
+12276-
+43
+PM-1316A
+HOSE 1/4" x 79", 02MP x 06FJX 90  (Cylinder)
+2
+12276-
+44
+PM-1392A
+HOSE 1/4" x 98", 04MP x 04FJX 90  (Motor)
+2
+12276-
+46
+PM-1552B
+HOSE 1/4" x 138", 06FJX, 06FJX 90M 
+1
+12276-
+47
+F1-6249E
+ADAPTER, 3/16 TUBE, 02MP
+1
+12276-
+48
+FL-70310
+ELBOW, 90°, 02FP x 02FP
+1
+12276-
+49
+FW-67080
+ELBOW, 90° STREET, 02MP, 04 HOSE BARB
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 95 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.30 Board Brush System
+95
+Conditioner
+10.30 Board Brush System
+44
+57
+60
+79
+79
+43
+13A
+A
+B
+60
+80
+57A
+13B
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 96 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.30 Board Brush System
+96
+Conditioner
+10.30 Board Brush System
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+50
+27-2001A
+CLAMP, HOSE #4
+1
+12276-
+51
+HA-15017
+BOLT, HEX HEAD, 1/2"-20NF x 2-1/4" LG
+1
+12276-
+52
+HA-08867
+WASHER, FLAT 5/16" L9
+4
+12276-
+53
+HA-08011
+BOLT, HEX HEAD, 5/16"-18NC x 1" LG
+5
+12276-
+54
+HL-06013
+SCREW, HEX HEAD, 1/4"-20NC x 1-1/4" LG  GR8
+3
+12276-
+55
+HA-06862
+WASHER, LOCK 1/4" DIA.
+3
+12276-
+56
+HA-08981
+NUT, LOCK, 5/16" - 18NC
+2
+12276-
+57
+HA-14014
+BOLT, HEX HEAD, 1/2"-13NC x 1-1/2" LG
+1
+12276-
+57A
+HD-1451B  
+SCREW, SQ. HEAD, 1/2"-13NC x 2" LG
+1
+12276-
+58
+F1-64359
+ADAPTER, STRAIGHT, 10MB, 04FPX
+2
+12276-
+59
+F2-69010
+ELBOW, 90°, 02MP, 02FPX
+2
+12276-
+60
+F1-62090
+ADAPTER, STRAIGHT, 06MB, 06MJ
+4
+12276-
+61
+F1-69020
+FITTING, 90°, 06MB, 06MJ
+1
+12276-
+62
+HA-15982
+NUT, JAM, HEX HEAD, 1/2"-20NF
+2
+12276-
+63
+HD-14013
+BOLT, HEX HEAD, 1/2"-13NC x 1-1/4" LG
+1
+12276-
+65
+HA-15017
+BOLT, HEX HEAD, 1/2"-20NF x 2-1/4" LG
+1
+12276-
+66
+HA-10981
+LOCKNUT, HEX HEAD 3/8"-16NC
+2
+12276-
+67
+HA-14982
+NUT, JAM, HEX HEAD, 1/2"-13NC
+3
+12276-
+68
+HA-0650N
+SET SCREW, SQ. HEAD, 1/4"-20NC x 3/4 LG
+1
+12276-
+69
+HA-06864
+WASHER, STAR, 1/4" DIA.
+2
+12276-
+70
+HA-06981
+NUT LOCK, 1/4"-20NC
+2
+12276-
+71
+HA-06025
+BOLT, HEX HEAD, 1/4"-20NC x 4-1/2" LG
+2
+12276-
+72
+HA-10017
+BOLT, HEX HEAD 3/8" -16NC x 2-1/4" LG
+2
+12276-
+73
+10-3624H
+BUSHINGS, BRONZE, 2" OD, 1-1/8" ID, 1-1/2" LG
+2
+12276-
+74
+HA-06860
+WASHER, FLAT 1/4" DIA.
+2
+12276-
+75
+8T-12550
+RUBBER BUMPER
+1
+12276-
+76
+HA-07009
+SCREW, HEX HEAD, 1/4" x 28NF x 3/4" LG
+3
+12276-
+77
+HA-06864
+WASHER, FLAT 1/4"
+3
+12276-
+78
+7P-77350
+SWITCH, ROCKER
+1
+12276-
+79
+HA-15981
+LOCKNUT, HEX, 1/2"-20NF
+2
+12276-
+80
+F1-62070
+ADAPTER, STRAIGHT, 06MB-04MJ
+2
+12276-
+81
+78-77540
+DIODE ASSEMBLY
+1
+12276-
+HA-72901
+“J” CLIP NUT RETAINER 5/16-18NC “LONG”
+2
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 97 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.40 Edger Attachment, Bolt onto Conditioner (Optional)
+97
+Conditioner
+10.40 Edger Attachment, Bolt onto Conditioner (Optional)
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 98 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conditioner : 10.40 Edger Attachment, Bolt onto Conditioner (Optional)
+98
+Conditioner
+10.40 Edger Attachment, Bolt onto Conditioner (Optional)
+IND
+PART NO.
+DESCRIPTION
+QTY
+S/N RANGE
+KZ-74820
+EDGER KIT, INCLUDING ITEMS 1 THROUGH 16
+1
+12276-
+1
+5E-71200
+FRAME, EDGER
+1
+12276-
+2
+HA-18016
+SCREW, HEX HD, 5/8-11 x 2"
+2
+12276-
+3
+HA-18986
+NUT, HEX FLEXLOCK, 5/8-11
+2
+12276-
+4
+HA-14014
+SCREW, HEX HD, 1/2-13 x 1-1/2
+1
+12276-
+5
+HA-14986
+NUT, HEX FLEXLOCK, 1/2-13
+1
+12276-
+6
+5E-71770
+BLADE, EDGER
+1
+12276-
+7
+HD-0840F
+SOCKET SET SCREW, 5/8-16 x 3/8
+2
+12276-
+8
+HD-1451F
+SET SCREW, SQUARE HD, 1/2-13 x 2-1/2
+2
+12276-
+9
+HA-10860
+FLAT WASHER, 3/8
+3
+12276-
+10
+5M-76500
+SQUEEGEE, EDGER
+1
+12276-
+11
+1M-33780
+BAR, SQUEEGEE RETAINING
+1
+12276-
+12
+HA-10014
+SCREW, HEX HD, 3/8-16 x 1-1/2
+3
+12276-
+13
+HA-10981
+LOCKNUT, HEX, 3/8-16
+3
+12276-
+14
+5E-71210
+PLASTIC SPACER; USED ON M/C EQUIPPED WITH 
+PLASTIC CONDITIONER RUNNER WEAR STRIP
+1
+12276-
+15
+HA-18861
+5/8 SAE FLAT WASHER
+2
+12276-
+16
+HA-12860
+7/16 FLAT WASHER
+1
+12276-
+17
+5E-71780
+KNIFE GUARD 14" LG
+1
+12276-
+parts list 
+Table of 
+Contents
+
+
+===== PAGE 99 =====
+** ZAMBONI 450 **
+CONSOLIDATED PARTS LIST
+ Conveyor Bearings : 11.10 Conveyor Bearings
+99
+11.10 Conveyor Bearings
+Conveyor Bearings
+1.	 Lubricate Daily
+2.	 Check set screen weekly to ensure auger is firmly clamped into bearing sleeves.  
+Augers should not move from side to side or up and down.  
+Augers should not be noisy (metal on metal). If something has been picked up in the augers, immediately 
+after freeing, check bearing set screws for tightness.
+3.	 2 set screws per bearing, 2 bearings per auger.
+4.	 1 5/32” allen key is required for set screws on vertical auger.
+5.	 A 1/8” or 3 mm allen key is required for set screws on horizontal auger.
+parts list 
+Table of 
+Contents
