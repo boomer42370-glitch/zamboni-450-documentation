@@ -39,30 +39,45 @@ function renderList(){
  $('markers').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.item===window.selected));
  $('hotspots').querySelectorAll('.hotspot').forEach(b=>b.classList.toggle('active',b.dataset.item===window.selected));
 }
-async function renderHotspots(g){
+// Positions relevées manuellement sur les planches constructeur (aperçu 1088 × 1408).
+// Plusieurs pastilles peuvent correspondre au même repère.
+const HOTSPOTS={
+ "GEN 1":{
+  1:[[989,477]],2:[[211,451]],3:[[175,854]],4:[[682,1030]],5:[[803,922]],6:[[835,895]],
+  7:[[892,579],[877,869]],8:[[918,843]],9:[[310,998]],10:[[285,367]],11:[[710,1000]],
+  12:[[574,309]],13:[[285,309]],14:[[254,309]],15:[[221,309]],16:[[188,309]],17:[[482,309]],
+  18:[[391,309],[285,1095]],19:[[422,309],[254,1095],[742,966]],20:[[894,638]],21:[[924,638]],
+  22:[[624,1062]],23:[[237,1043]],24:[[205,1043]],25:[[173,1043]],26:[[319,1095]],
+  27:[[835,376],[859,407]],28:[[416,1047]],29:[[195,503]],30:[[100,672]],31:[[114,776]],
+  33:[[211,408],[638,309]],34:[[179,408],[670,309]],35:[[445,1095]],36:[[414,1095]],
+  37:[[383,1095]],38:[[253,367]],39:[[220,367]],40:[[100,555]],41:[[606,309]]
+ },
+ "GEN 2":{
+  1:[[896,552]],2:[[173,619]],3:[[286,1008]],4:[[828,966]],5:[[916,866]],6:[[941,839]],
+  7:[[916,599],[966,812]],8:[[957,775]],9:[[380,1082]],10:[[220,559]],11:[[852,937]],
+  12:[[588,436]],13:[[224,508]],14:[[197,508]],15:[[174,508]],16:[[147,508]],17:[[398,403]],
+  18:[[206,471],[494,1036]],19:[[231,471],[522,1036],[883,914]],20:[[941,599]],21:[[966,599]],
+  22:[[828,1001]],23:[[430,1063]],24:[[455,1063]],25:[[480,1063]],26:[[470,1036]],
+  27:[[835,485],[859,515]],28:[[532,987]],29:[[153,647]],30:[[238,965]],31:[[175,925]],
+  33:[[199,563],[644,436]],34:[[174,563],[672,436]],35:[[662,1035]],36:[[632,1035]],
+  37:[[606,1035]],38:[[190,559]],39:[[162,559]],40:[[128,703]],41:[[614,436]],42:[[898,892]]
+ }
+};
+function renderHotspots(g){
  const layer=$('hotspots');layer.innerHTML='';
- const page=g==='GEN 1'?'006':'009';
- try{
-  const [tsvResponse,dimResponse]=await Promise.all([
-   fetch('extraction/diagrams/page-'+page+'.tsv'),
-   fetch('extraction/diagrams/dimensions.json')
-  ]);
-  if(!tsvResponse.ok||!dimResponse.ok)throw Error('Coordonnées OCR indisponibles');
-  const tsv=await tsvResponse.text(),dims=await dimResponse.json(),dim=dims['page-'+page];
-  const found=new Set();
-  tsv.split(/\r?\n/).slice(1).forEach(line=>{
-   const c=line.split('\t');if(c.length<12)return;
-   const conf=Number(c[10]),label=(c[11]||'').trim();
-   if(conf<75||!/^([1-9]|[1-3][0-9]|4[0-2])$/.test(label))return;
-   const item=String(Number(label));
-   if(!itemsForGeneration(g).some(p=>p.item===item))return;
-   const left=Number(c[6]),top=Number(c[7]),width=Number(c[8]),height=Number(c[9]);
-   const btn=document.createElement('button');btn.type='button';btn.className='hotspot';btn.textContent=item;btn.dataset.item=item;
-   btn.style.left=((left+width/2)/dim.width*100)+'%';btn.style.top=((top+height/2)/dim.height*100)+'%';
-   btn.setAttribute('aria-label','Afficher le repère '+item);btn.addEventListener('click',()=>selectItem(item));layer.appendChild(btn);found.add(item);
+ const positions=HOTSPOTS[g]||{};
+ Object.entries(positions).forEach(([item,points])=>{
+  if(!itemsForGeneration(g).some(p=>p.item===String(item)))return;
+  points.forEach(([x,y],index)=>{
+   const btn=document.createElement('button');btn.type='button';btn.className='hotspot';
+   btn.textContent=item;btn.dataset.item=item;
+   btn.style.left=(x/1088*100)+'%';btn.style.top=(y/1408*100)+'%';
+   btn.setAttribute('aria-label','Afficher le repère '+item);
+   btn.title='Repère '+item+' — afficher la référence constructeur';
+   btn.addEventListener('click',()=>selectItem(String(item)));
+   layer.appendChild(btn);
   });
-  if(!found.size)layer.innerHTML='<span class="muted">Les repères du dessin sont accessibles dans la liste située sous la vue.</span>';
- }catch(e){layer.innerHTML='<span class="muted">Les repères du dessin sont accessibles dans la liste située sous la vue.</span>';}
+ });
 }
 function itemsForGeneration(g){return data.items.filter(p=>p.generation===g)}
 function add(i){const p=data.items[i],key=p.generation+'|'+p.partNo;let line=quote.find(x=>x.key===key);if(line)line.qty+=1;else quote.push({key,generation:p.generation,partNo:p.partNo,description:p.description,qty:1,price:0});renderQuote()}
