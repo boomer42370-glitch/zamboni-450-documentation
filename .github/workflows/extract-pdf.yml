@@ -107,6 +107,16 @@ jobs:
           print("Vector callouts:", {k: len(v["labels"]) for k,v in result.items()})
           print("Detected labels:", {k: sorted(set(x["label"] for x in v["labels"])) for k,v in result.items()})
           PY
+      - name: Archive original exploded-view pages for inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: zamboni-450-original-diagrams
+          path: |
+            extraction/diagrams/page-006.png
+            extraction/diagrams/page-009.png
+            extraction/diagrams/dimensions.json
+            extraction/diagrams/callout_positions.json
+          retention-days: 7
       - name: Commit extracted text
         run: |
           git config user.name "github-actions[bot]"
