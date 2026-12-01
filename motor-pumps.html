@@ -2,17 +2,66 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zamboni 450 — Moteur et pompes</title>
 <style>
-:root{font-family:Arial,sans-serif;color:#17212b;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}header{background:#152b40;color:white;padding:18px 22px}header h1{margin:0 0 5px;font-size:22px}header p{margin:0;color:#d4e0ea}.wrap{max-width:1450px;margin:auto;padding:18px}.notice{background:#fff4d8;border:1px solid #e8cc80;border-radius:8px;padding:11px 14px;margin-bottom:16px;font-size:14px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}.controls input,.controls select{padding:10px;border:1px solid #bac5cf;border-radius:7px;background:white}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(330px,.9fr);gap:16px}.panel{background:white;border:1px solid #dce2e7;border-radius:10px;padding:14px;min-width:0}.panel h2{font-size:18px;margin:0 0 12px}.drawing{background:#fff;border:1px solid #e2e6ea;min-height:360px;position:relative;display:grid;place-items:center;padding:8px}.drawing img{width:100%;height:auto;object-fit:contain;display:block}.caption{font-size:12px;color:#66737e;margin-top:8px}.parts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-top:12px}.parts button{border:1px solid #9aabb8;border-radius:6px;padding:9px 3px;background:#f7fafc;font-weight:bold;cursor:pointer}.parts button:hover,.parts button.active{background:#173d5c;color:white;border-color:#173d5c}.partlist{max-height:420px;overflow:auto}.row{display:grid;grid-template-columns:45px 1fr auto;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid #edf0f2;font-size:13px}.row b{font-size:13px}.row small{display:block;color:#63717d;margin-top:3px}.row button,.action{border:0;border-radius:6px;background:#17618d;color:white;padding:8px 10px;cursor:pointer}.quote-line{display:grid;grid-template-columns:1fr 60px 30px;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #edf0f2;font-size:12px}.quote-line input{width:100%;padding:6px;border:1px solid #cbd4db;border-radius:5px}.total{text-align:right;font-size:18px;font-weight:bold;padding:13px 0}.muted{color:#65727d;font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap}.secondary{background:#596875}.empty{padding:16px;text-align:center;color:#71808b}.foot{font-size:12px;color:#65727d;margin-top:12px}@media(max-width:850px){.layout{grid-template-columns:1fr}.parts{grid-template-columns:repeat(7,minmax(0,1fr))}}
+:root{font-family:Arial,sans-serif;color:#17212b;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}header{background:#152b40;color:white;padding:18px 22px}header h1{margin:0 0 5px;font-size:22px}header p{margin:0;color:#d4e0ea}.wrap{max-width:1450px;margin:auto;padding:18px}.notice{background:#fff4d8;border:1px solid #e8cc80;border-radius:8px;padding:11px 14px;margin-bottom:16px;font-size:14px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}.controls input,.controls select{padding:10px;border:1px solid #bac5cf;border-radius:7px;background:white}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(330px,.9fr);gap:16px}.panel{background:white;border:1px solid #dce2e7;border-radius:10px;padding:14px;min-width:0}.panel h2{font-size:18px;margin:0 0 12px}.drawing{background:#fff;border:1px solid #e2e6ea;min-height:360px;position:relative;display:grid;place-items:center;padding:8px}.drawing img{display:none}.model3d{width:100%;height:520px;display:block;touch-action:none;background:linear-gradient(#f7fafc,#e9eff4);border-radius:6px}.model-controls{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.model-controls button{border:1px solid #9aabb8;border-radius:6px;padding:8px 11px;background:#fff;cursor:pointer}.model-note{font-size:12px;color:#66737e;margin:6px 0 10px}.caption{font-size:12px;color:#66737e;margin-top:8px}.parts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-top:12px}.parts button{border:1px solid #9aabb8;border-radius:6px;padding:9px 3px;background:#f7fafc;font-weight:bold;cursor:pointer}.parts button:hover,.parts button.active{background:#173d5c;color:white;border-color:#173d5c}.partlist{max-height:420px;overflow:auto}.row{display:grid;grid-template-columns:45px 1fr auto;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid #edf0f2;font-size:13px}.row b{font-size:13px}.row small{display:block;color:#63717d;margin-top:3px}.row button,.action{border:0;border-radius:6px;background:#17618d;color:white;padding:8px 10px;cursor:pointer}.quote-line{display:grid;grid-template-columns:1fr 60px 30px;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #edf0f2;font-size:12px}.quote-line input{width:100%;padding:6px;border:1px solid #cbd4db;border-radius:5px}.total{text-align:right;font-size:18px;font-weight:bold;padding:13px 0}.muted{color:#65727d;font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap}.secondary{background:#596875}.empty{padding:16px;text-align:center;color:#71808b}.foot{font-size:12px;color:#65727d;margin-top:12px}@media(max-width:850px){.layout{grid-template-columns:1fr}.parts{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media print{header,.controls,.notice,.parts,.actions,.foot,.layout>section:first-child,.layout>section:nth-child(2)>h2:first-child,.partlist{display:none!important}body{background:white}.wrap{max-width:none;padding:0}.layout{display:block}.panel{border:0;box-shadow:none;padding:0}.quote-panel{display:block!important}.drawing{display:none}}
 </style></head>
 <body><header><h1>Zamboni 450 — Moteur et pompes</h1><p>Catalogue de pièces interactif · Famille 1.10 · Prototype</p></header>
 <div class="wrap"><div class="notice"><b>Attention :</b> GEN 1 et GEN 2 sont distinctes. Les références doivent être confirmées avec le numéro de série de la machine avant toute commande. Les dessins sont ceux du catalogue constructeur ; aucune géométrie 3D OEM n'est fournie à ce stade.</div>
 <div class="controls"><input id="search" type="search" placeholder="Rechercher une référence ou une désignation…" style="flex:1;min-width:230px"><select id="generation"><option value="GEN 1">GEN 1 — S/N 12276 à 14664</option><option value="GEN 2">GEN 2 — S/N 14665 et suivants</option></select></div>
-<div class="layout"><section class="panel"><h2>Vue éclatée constructeur</h2><div class="drawing"><a id="diagramLink" href="extraction/diagrams/page-006.png" target="_blank" rel="noopener" title="Ouvrir le dessin en haute résolution"><img id="diagram" src="extraction/diagrams/page-006.png" alt="Vue éclatée constructeur"></a></div><div class="caption" id="diagramCaption">Sélectionnez un repère dans la liste située sous le dessin pour afficher les pièces correspondantes.</div><h2 style="margin-top:16px">Numéros des repères</h2><div class="parts" id="markers"></div></section>
+<div class="layout"><section class="panel"><h2>Vue éclatée constructeur</h2><div class="drawing"><canvas id="model3d" class="model3d" aria-label="Vue éclatée 3D schématique du moteur et des pompes"></canvas></div><div class="model-controls"><button id="explode">Vue éclatée</button><button id="assemble">Vue assemblée</button><button id="resetView">Réinitialiser la vue</button></div><p class="model-note">Modèle 3D schématique reconstruit à partir des planches constructeur. Les formes et espacements sont indicatifs, pas des plans CAO Zamboni.</p><div class="caption" id="diagramCaption">Sélectionnez un repère dans la liste située sous le dessin pour afficher les pièces correspondantes.</div><h2 style="margin-top:16px">Numéros des repères</h2><div class="parts" id="markers"></div></section>
 <section class="panel quote-panel"><h2>Pièces de la famille</h2><div class="partlist" id="partlist"></div><h2 style="margin-top:20px">Mon devis</h2><div id="quote"><div class="empty">Cliquez sur « Ajouter » pour constituer votre devis.</div></div><div class="actions"><button class="action" onclick="window.print()">Imprimer / enregistrer en PDF</button><button class="action secondary" id="clear">Vider le devis</button></div><p class="foot">Le devis contient uniquement les pièces ajoutées. Modifiez les quantités ou supprimez les lignes si nécessaire.</p></section></div></div>
 <script>
 let data,quote=[];
 const $=id=>document.getElementById(id);
+let scene,camera,renderer,orbit,modelRoot,parts3d=[],exploded=true,selected3d=null;
+function init3D(){
+ const canvas=$('model3d');scene=new THREE.Scene();scene.background=new THREE.Color(0xf1f5f8);
+ camera=new THREE.PerspectiveCamera(42,1,.1,100);camera.position.set(8,6,9);
+ renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+ orbit=new OrbitControls(camera,canvas);orbit.enableDamping=true;orbit.target.set(0,0,0);
+ scene.add(new THREE.HemisphereLight(0xffffff,0x697887,2));const light=new THREE.DirectionalLight(0xffffff,2.2);light.position.set(6,10,8);scene.add(light);
+ modelRoot=new THREE.Group();scene.add(modelRoot);
+ const mat=(color,metalness=.35,roughness=.45)=>new THREE.MeshStandardMaterial({color,metalness,roughness});
+ const metal=mat(0x8999a6,.7),dark=mat(0x344653,.5),blue=mat(0x28648a,.55),black=mat(0x202a32,.15),rubber=mat(0x24282b,.05);
+ function add(item,geom,material,pos,scale=[1,1,1]){const g=new THREE.Group();const m=new THREE.Mesh(geom,material);m.scale.set(...scale);g.add(m);g.position.set(...pos);g.userData.item=String(item);modelRoot.add(g);parts3d.push(g);return g}
+ // Main 96V PMAC motor housing, cooling ribs and end cap.
+ add(1,new THREE.CylinderGeometry(.95,.95,2.7,48),blue,[0,0,0],[1,1,1]);
+ add(1,new THREE.CylinderGeometry(1.02,1.02,.16,48),metal,[0,1.42,0]);
+ add(1,new THREE.CylinderGeometry(1.02,1.02,.16,48),metal,[0,-1.42,0]);
+ for(let y=-1.1;y<=1.1;y+=.22)add(1,new THREE.TorusGeometry(.96,.035,8,48),metal,[0,y,0]).rotation.x=Math.PI/2;
+ // Hydrostatic pump and hydraulic pump blocks.
+ add(2,new THREE.BoxGeometry(1.35,1.15,1.3),dark,[2.15,1.45,0]);
+ add(2,new THREE.CylinderGeometry(.48,.48,.8,32),metal,[2.95,1.45,0],[1,1,1]);
+ add(3,new THREE.BoxGeometry(1.15,.95,1.1),blue,[2.1,-1.15,0]);
+ add(3,new THREE.CylinderGeometry(.32,.32,.6,32),metal,[2.8,-1.15,0]);
+ // Motor support and riser plates.
+ add(4,new THREE.BoxGeometry(2.6,.18,2.5),metal,[0,-2.05,0]);
+ add(22,new THREE.BoxGeometry(1.9,.45,1.8),dark,[0,-1.7,0]);
+ // pump mounts and support brackets
+ for(const x of [-.85,.85])add(5,new THREE.CylinderGeometry(.18,.18,.48,24),rubber,[x,-1.45,1.12]);
+ add(9,new THREE.BoxGeometry(.22,1.25,1.8),metal,[3.2,.1,-.85]);
+ add(11,new THREE.BoxGeometry(.18,.85,1.2),metal,[-2.2,.25,0]);
+ add(17,new THREE.BoxGeometry(.9,.15,.8),metal,[-2.1,-.65,0]);
+ // hydroback / neutral control unit
+ add(10,new THREE.BoxGeometry(.65,.55,.65),dark,[-2.65,.55,.1]);
+ add(13,new THREE.CylinderGeometry(.28,.28,.8,24),blue,[-2.75,-.3,.1]);
+ add(12,new THREE.BoxGeometry(.22,.45,.22),black,[-2.25,.95,.1]);
+ // illustrative fittings around pump body
+ for(let i=0;i<6;i++){const a=i*Math.PI/3;add(27+i%4,new THREE.CylinderGeometry(.09,.09,.38,16),metal,[2.3+Math.cos(a)*.75,Math.sin(a)*.7,.8]);}
+ // small fasteners shown as grouped representative hardware
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;add(18+i%8,new THREE.CylinderGeometry(.07,.07,.22,12),metal,[Math.cos(a)*1.25,-2.35,Math.sin(a)*1.25]);}
+ // Store exploded and assembled positions
+ parts3d.forEach((g,i)=>{g.userData.home=g.position.clone();g.userData.exploded=g.position.clone().add(new THREE.Vector3((g.position.x>=0?1:-1)*(.35+(i%3)*.16),((i%2)?1:-1)*(.28+(i%4)*.08),(i%2?1:-1)*.45));});
+ function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+ new ResizeObserver(resize).observe(canvas);resize();
+ $('explode').onclick=()=>setExploded(true);$('assemble').onclick=()=>setExploded(false);$('resetView').onclick=()=>{camera.position.set(8,6,9);orbit.target.set(0,0,0);orbit.update()};
+ canvas.addEventListener('pointerdown',()=>{});
+ animate();
+}
+function setExploded(v){exploded=v;parts3d.forEach(g=>g.position.copy(v?g.userData.exploded:g.userData.home));}
+function animate(){requestAnimationFrame(animate);if(renderer&&scene){orbit.update();renderer.render(scene,camera)}}
+function select3D(item){selected3d=String(item);parts3d.forEach(g=>{const m=g.children[0].material;m.emissive=new THREE.Color(g.userData.item===selected3d?0x284f18:0x000000);m.emissiveIntensity=g.userData.item===selected3d?.45:0;});}
+
 function filtered(){const g=$('generation').value,q=$('search').value.trim().toLowerCase();return data.items.filter(p=>p.generation===g&&(!q||(p.partNo+' '+p.description+' '+p.item).toLowerCase().includes(q)))}
 function selectItem(i){
  window.selected=String(i);
@@ -48,5 +97,5 @@ function renderQuote(){
  $('quote').querySelectorAll('[data-remove]').forEach(e=>e.onclick=()=>{quote.splice(+e.dataset.remove,1);renderQuote()});
 }
 $('search').addEventListener('input',()=>{window.selected=null;render()});$('generation').addEventListener('change',()=>{window.selected=null;render()});$('clear').onclick=()=>{quote=[];renderQuote()};
-fetch('data/motor-pumps-1-10.json').then(r=>{if(!r.ok)throw Error('Données indisponibles');return r.json()}).then(d=>{data=d;render();renderQuote()}).catch(e=>{$('partlist').textContent='Erreur de chargement des références : '+e.message});
+init3D();\nfetch('data/motor-pumps-1-10.json').then(r=>{if(!r.ok)throw Error('Données indisponibles');return r.json()}).then(d=>{data=d;render();renderQuote()}).catch(e=>{$('partlist').textContent='Erreur de chargement des références : '+e.message});
 </script></body></html>
