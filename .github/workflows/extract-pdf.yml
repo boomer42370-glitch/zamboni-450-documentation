@@ -43,6 +43,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -rf extraction/previews\n          git add -f extraction/texte_extrait.txt extraction/nombre_pages.txt extraction/ocr_complet.txt
+          rm -rf extraction/previews\n          git add -f extraction/
           git commit -m "Extract searchable text from Zamboni 450 parts list" || echo "No changes"
           git push
