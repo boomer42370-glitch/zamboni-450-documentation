@@ -1,0 +1,269 @@
+{
+  "title": "Zamboni 450 — 1.10 Motor and Pumps",
+  "source": "450 Parts List (1).pdf",
+  "sourceRevision": "DM-20376 / REV 07/22/26",
+  "sourcePages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "status": "transcription_partielle_verifiee_sur_texte_extrait",
+  "note": "Les repères 2 et 3 regroupent plusieurs références de sous-composants. Géométrie 3D non OEM à reconstruire. Vérifier le numéro de série de la machine avant toute commande.",
+  "items": [
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "1",
+      "partNo": "2L-55700",
+      "description": "MOTOR,96V PMAC, M450",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-0404A",
+      "description": "PUMP,HYDROSTATIC M46,",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-0404B",
+      "description": "SHAFT (15T Long X 9T for 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-05872",
+      "description": "SHAFT BEARING (For 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "KZ-0404S",
+      "description": "SHAFT KIT (15T Long X 9T Long for 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-05864",
+      "description": "SHAFT SEAL (For 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-05869",
+      "description": "CRUSH RING (Charge Pump)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "KZ-0586P",
+      "description": "CONTROL SPOOL SEAL KIT (For 2P-0403A, 2P-05860, 2P-05870)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "2P-0586L",
+      "description": "CONTROL SPOOL LEVER",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "2",
+      "partNo": "KZ-05870",
+      "description": "GASKET & SEAL KIT (All M46 Pumps)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "3",
+      "partNo": "2P-0401A",
+      "description": "PUMP,HYDRAULIC, V10P",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "3",
+      "partNo": "2P-0401K",
+      "description": "SEAL KIT FOR 2P-0401A PUMP",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "4",
+      "partNo": "3M-04410",
+      "description": "MOUNT, ELECTRIC MOTOR, 450",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "5",
+      "partNo": "3M-56510",
+      "description": "RUBBER MOUNT,650 PUMP",
+      "qty": 4
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "1",
+      "partNo": "2L-55750",
+      "description": "MOTOR,96V PMAC, M450 GEN 2",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-0404A",
+      "description": "PUMP,HYDROSTATIC M46,",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-0404B",
+      "description": "SHAFT (15T Long X 9T for 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-05872",
+      "description": "SHAFT BEARING (For 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "KZ-0404S",
+      "description": "SHAFT KIT (15T Long X 9T Long for 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-05864",
+      "description": "SHAFT SEAL (For 2P-0403A & 2P-0404A)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-05869",
+      "description": "CRUSH RING (Charge Pump)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "KZ-0586P",
+      "description": "CONTROL SPOOL SEAL KIT (For 2P-0403A, 2P-05860, 2P-05870)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "2P-0586L",
+      "description": "CONTROL SPOOL LEVER",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "2",
+      "partNo": "KZ-05870",
+      "description": "GASKET & SEAL KIT (All M46 Pumps)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "3",
+      "partNo": "2P-0401A",
+      "description": "PUMP,HYDRAULIC, V10P",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "3",
+      "partNo": "2P-0401K",
+      "description": "SEAL KIT FOR 2P-0401A PUMP",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "4",
+      "partNo": "3M-04410",
+      "description": "MOUNT, ELECTRIC MOTOR, 450",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "5",
+      "partNo": "3M-56510",
+      "description": "RUBBER MOUNT,650 PUMP",
+      "qty": 4
+    }
+  ]
+}
