@@ -32,7 +32,7 @@ jobs:
                   pix = page.get_pixmap(matrix=fitz.Matrix(1.0,1.0), alpha=False)
                   pix.save(f"extraction/previews/page-{i+1:03}.png")
                   if i in (5, 8):
-                      diagram = page.get_pixmap(matrix=fitz.Matrix(2.0,2.0), alpha=False)
+                      diagram = page.get_pixmap(matrix=fitz.Matrix(4.0,4.0), alpha=False)
                       diagram.save(f"extraction/diagrams/page-{i+1:03}.png")
           with open("extraction/nombre_pages.txt", "w") as f:
               f.write(str(len(doc)))
@@ -42,7 +42,7 @@ jobs:
           # Keep the previously generated full OCR text; only regenerate coordinate TSVs
           # for the two motor/pump exploded-view pages used by the interactive viewer.
           for p in 006 009; do
-            tesseract "extraction/diagrams/page-${p}.png" "extraction/diagrams/page-${p}" -l fra+eng tsv 2>/dev/null || true
+            tesseract "extraction/diagrams/page-${p}.png" "extraction/diagrams/page-${p}" -l eng --psm 11 tsv 2>/dev/null || true
           done
           python - <<'PY'
           import fitz, json
