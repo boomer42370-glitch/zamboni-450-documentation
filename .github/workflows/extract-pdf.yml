@@ -37,13 +37,10 @@ jobs:
           with open("extraction/nombre_pages.txt", "w") as f:
               f.write(str(len(doc)))
           PY
-      - name: OCR scanned pages in French and English
+      - name: OCR callout positions on exploded views
         run: |
-          for f in extraction/previews/*.png; do
-            base=$(basename "$f" .png)
-            tesseract "$f" "extraction/previews/$base" -l fra+eng 2>/dev/null || true
-          done
-          cat extraction/previews/*.txt > extraction/ocr_complet.txt
+          # Keep the previously generated full OCR text; only regenerate coordinate TSVs
+          # for the two motor/pump exploded-view pages used by the interactive viewer.
           for p in 006 009; do
             tesseract "extraction/diagrams/page-${p}.png" "extraction/diagrams/page-${p}" -l fra+eng tsv 2>/dev/null || true
           done
