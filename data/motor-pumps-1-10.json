@@ -10,8 +10,8 @@
     10,
     11
   ],
-  "status": "transcription_partielle_verifiee_sur_texte_extrait",
-  "note": "Les repères 2 et 3 regroupent plusieurs références de sous-composants. Géométrie 3D non OEM à reconstruire. Vérifier le numéro de série de la machine avant toute commande.",
+  "status": "transcription_complete_from_extracted_tables_deduplicated",
+  "note": "Références transcrites des tableaux constructeur pages 7-8 et 10-11. Les repères 2 et 3 regroupent plusieurs sous-composants. Vérifier le numéro de série de la machine avant toute commande. Vue 2D constructeur, pas une géométrie 3D OEM.",
   "items": [
     {
       "generation": "GEN 1",
@@ -140,6 +140,321 @@
       "qty": 4
     },
     {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "6",
+      "partNo": "HF-22860",
+      "description": "3/4 SS MILITARY WASHER",
+      "qty": 4
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "7",
+      "partNo": "HD-12862",
+      "description": "WASHER, SPECIAL (1.50 x .469 x .19 TK)",
+      "qty": 8
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "8",
+      "partNo": "HA-10015",
+      "description": "BOLT, HEX HD (3/8-16 x 1.75)",
+      "qty": 4
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "9",
+      "partNo": "5T-05230",
+      "description": "BRKT, PUMP SUPPORT",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "10",
+      "partNo": "1P-03002",
+      "description": "NEUTRAL START & HYDROBACK",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "11",
+      "partNo": "5T-05220",
+      "description": "BRKT, HYDROSTAT CABLE & NEUTRAL",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "12",
+      "partNo": "7P-79621",
+      "description": "SWITCH, NEUTRAL SAFETY",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "13",
+      "partNo": "32-04050",
+      "description": "HYDROBACK UNIT",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "14",
+      "partNo": "HF-07718",
+      "description": "STUD, 1/4-28x2-3/4 SST",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "15",
+      "partNo": "4J-04011",
+      "description": "BALL JOINT,WITH STUD",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "16",
+      "partNo": "HA-07982",
+      "description": "JAM NUT, HEX (1/4-28 GR 5)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "17",
+      "partNo": "5T-05225",
+      "description": "BRKT, HYDROBACK MOUNT",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "18",
+      "partNo": "HA-10860",
+      "description": "WASHER, FLAT (3/8)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "19",
+      "partNo": "HA-10981",
+      "description": "NUT, NYLOC (3/8-16 GR 5)",
+      "qty": 10
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "20",
+      "partNo": "HM-17860",
+      "description": "WASHER, FLAT (M10)",
+      "qty": 6
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "21",
+      "partNo": "HM-17011",
+      "description": "BOLT, HEX HD (M10x1.5x20mm)",
+      "qty": 6
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "22",
+      "partNo": "3M-04420",
+      "description": "RISER, ELECTRIC MOTOR, 450",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "23",
+      "partNo": "HA-10861",
+      "description": "WASHER, FLAT, SAE SFD (3/8)",
+      "qty": 5
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "24",
+      "partNo": "HA-10862",
+      "description": "WASHER, LOCK (3/8)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "25",
+      "partNo": "HA-10114",
+      "description": "CAPSCREW, SKT HD (3/8-16 x 1.5)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "26",
+      "partNo": "HA-10011",
+      "description": "BOLT, HEX HD (3/8-16 x 1)",
+      "qty": 5
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "27",
+      "partNo": "F1-18040",
+      "description": "PLUG, MALE, O-RING BOSS, 08 (3/4 - 16)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "28",
+      "partNo": "F1-62360",
+      "description": "FITTING-STR (12JICM-16ORBM)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "29",
+      "partNo": "FW-4268A",
+      "description": "ELBOW,90 DEG MALE, 12ORB-16BEAD",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "30",
+      "partNo": "FW-4262T",
+      "description": "FITTING, STR, 20 BEAD TO 16 ORBM",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "31",
+      "partNo": "F1-62150",
+      "description": "FITTING-STR (08JICM-08ORBM)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "33",
+      "partNo": "HA-06862",
+      "description": "WASHER, LOCK (1/4)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "34",
+      "partNo": "HA-07980",
+      "description": "NUT, HEX (1/4-28 GR 5)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "35",
+      "partNo": "HD-14860",
+      "description": "WASHER, FLAT (1/2)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "36",
+      "partNo": "HA-14862",
+      "description": "WASHER, LOCK (1/2)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "37",
+      "partNo": "HA-14115",
+      "description": "CAPSCREW, SKT HD (1/2-13 x 1.75)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "38",
+      "partNo": "HA-10009",
+      "description": "BOLT, HEX HD (3/8-16 x 0.75)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "39",
+      "partNo": "HA-10995",
+      "description": "NUT, STOVER 3/8-16",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "40",
+      "partNo": "FW-4277A",
+      "description": "FITTING-SWEPT 90 (20 BEAD-16ORBM)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 1",
+      "serialRange": "12276-14664",
+      "page": 7,
+      "item": "41",
+      "partNo": "HA-06860",
+      "description": "WASHER, FLAT (1/4)",
+      "qty": 1
+    },
+    {
       "generation": "GEN 2",
       "serialRange": "14665-",
       "page": 10,
@@ -208,7 +523,7 @@
       "page": 10,
       "item": "2",
       "partNo": "KZ-0586P",
-      "description": "CONTROL SPOOL SEAL KIT (For 2P-0403A, 2P-05860, 2P-05870)",
+      "description": "CONTROL SPOOL SEAL KIT (For 2P-0403A, 2P- 05860, 2P-05870)",
       "qty": 1
     },
     {
@@ -264,6 +579,330 @@
       "partNo": "3M-56510",
       "description": "RUBBER MOUNT,650 PUMP",
       "qty": 4
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "6",
+      "partNo": "HF-22860",
+      "description": "3/4 SS MILITARY WASHER",
+      "qty": 4
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "7",
+      "partNo": "HD-12862",
+      "description": "WASHER, SPECIAL (1.50 x .469 x .19 TK)",
+      "qty": 8
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "8",
+      "partNo": "HA-10015",
+      "description": "BOLT, HEX HD (3/8-16 x 1.75)",
+      "qty": 4
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "9",
+      "partNo": "5T-05231",
+      "description": "BRKT, PUMP SUPPORT, GEN 2 MOTOR",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "10",
+      "partNo": "1P-03002",
+      "description": "NEUTRAL START & HYDROBACK",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "11",
+      "partNo": "5T-05221",
+      "description": "BRKT, HYDROSTAT CABLE & NEUTRAL",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "12",
+      "partNo": "7P-79621",
+      "description": "SWITCH, NEUTRAL SAFETY",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "13",
+      "partNo": "32-04050",
+      "description": "HYDROBACK UNIT",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "14",
+      "partNo": "HF-07718",
+      "description": "STUD, 1/4-28x2-3/4 SST",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "15",
+      "partNo": "4J-04011",
+      "description": "BALL JOINT,WITH STUD",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "16",
+      "partNo": "HA-07982",
+      "description": "JAM NUT, HEX (1/4-28 GR 5)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "17",
+      "partNo": "5T-05235",
+      "description": "BRKT, AUTO-BACK, GEN 2 MOTOR",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "18",
+      "partNo": "HA-10860",
+      "description": "WASHER, FLAT (3/8)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "19",
+      "partNo": "HA-10981",
+      "description": "NUT, NYLOC (3/8-16 GR 5)",
+      "qty": 10
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "20",
+      "partNo": "HM-17860",
+      "description": "WASHER, FLAT (M10)",
+      "qty": 6
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "21",
+      "partNo": "HM-17011",
+      "description": "BOLT, HEX HD (M10x1.5x20mm)",
+      "qty": 6
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "22",
+      "partNo": "3M-04420",
+      "description": "RISER, ELECTRIC MOTOR, 450",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "23",
+      "partNo": "HA-10861",
+      "description": "WASHER, FLAT, SAE SFD (3/8)",
+      "qty": 9
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "24",
+      "partNo": "HA-10862",
+      "description": "WASHER, LOCK (3/8)",
+      "qty": 3
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "25",
+      "partNo": "HA-10863",
+      "description": "CAPSCREW, SKT HD (3/8-16 X 1.5)",
+      "qty": 3
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "26",
+      "partNo": "HA-10011",
+      "description": "BOLT, HEX HD (3/8-16 x 1)",
+      "qty": 5
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "27",
+      "partNo": "F1-18040",
+      "description": "PLUG, MALE, O-RING BOSS, 08 (3/4 - 16)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "28",
+      "partNo": "F1-62360",
+      "description": "FITTING-STR (12JICM-16ORBM)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "29",
+      "partNo": "FW-4268A",
+      "description": "ELBOW, 90 DEG MALE, 12ORB-16BEAD",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "30",
+      "partNo": "FW-4262T",
+      "description": "FITTING, STR, 20 BEAD TO 16 ORBM",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "31",
+      "partNo": "F1-62150",
+      "description": "FITTING-STR (08JICM-08ORBM)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "33",
+      "partNo": "HA-06862",
+      "description": "WASHER, LOCK (1/4)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "34",
+      "partNo": "HA-07980",
+      "description": "NUT, HEX (1/4-28 GR 5)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "35",
+      "partNo": "HD-14860",
+      "description": "WASHER, FLAT (1/2)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "36",
+      "partNo": "HA-14862",
+      "description": "WASHER, LOCK (1/2)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "37",
+      "partNo": "HA-14115",
+      "description": "CAPSCREW, SKT HD (1/2-13 x 1.75)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "38",
+      "partNo": "HA-10009",
+      "description": "BOLT, HEX HD (3/8-16 x 0.75)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "39",
+      "partNo": "HA-10995",
+      "description": "NUT, STOVER 3/8-16",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "40",
+      "partNo": "FW-4277A",
+      "description": "FITTING-SWEPT 90 (20 BEAD-16ORBM)",
+      "qty": 1
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "41",
+      "partNo": "HA-06860",
+      "description": "WASHER, FLAT (1/4)",
+      "qty": 2
+    },
+    {
+      "generation": "GEN 2",
+      "serialRange": "14665-",
+      "page": 10,
+      "item": "42",
+      "partNo": "3M-04430",
+      "description": "SPACER, MOTOR TO PUMP, 450",
+      "qty": 1
     }
   ]
 }
