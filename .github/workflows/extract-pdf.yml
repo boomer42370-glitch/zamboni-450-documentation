@@ -20,7 +20,6 @@ jobs:
           mkdir -p extraction/previews
           python - <<'PY'
           import fitz, os
-          from PIL import Image, ImageOps, ImageDraw
           pdf_path = "450 Parts List (1).pdf"
           doc = fitz.open(pdf_path)
           with open("extraction/texte_extrait.txt", "w", encoding="utf-8") as out:
