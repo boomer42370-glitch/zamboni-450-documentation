@@ -2,27 +2,17 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zamboni 450 — Autres familles</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#17212b;font-family:Arial,sans-serif}
-header{background:#152b40;color:#fff;padding:18px 22px}header h1{margin:0 0 5px;font-size:23px}header p{margin:0;color:#d4e0ea}
-.wrap{max-width:1600px;margin:auto;padding:16px}.nav,.groups,.sections,.pagebuttons{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-button,a.btn{border:1px solid #aebbc5;background:#fff;color:#173d5c;border-radius:7px;padding:9px 12px;cursor:pointer;text-decoration:none;font-weight:600}
-button.active{background:#173d5c;color:#fff}.groups button{font-size:14px}.sections button{font-size:13px}
-.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
-.panel{background:#fff;border:1px solid #dce2e7;border-radius:10px;padding:13px;min-width:0}.panel h2{font-size:17px;margin:0 0 10px}
-.viewer{width:100%;height:650px;border:1px solid #cbd5de;border-radius:7px;background:#eef2f5}
-.info{font-size:13px;color:#5e6d79;margin:8px 0}.pagebuttons button{padding:7px 10px}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.viewer{height:560px}}
+:root{font-family:Arial,sans-serif;color:#17212b;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}header{background:#152b40;color:#fff;padding:18px 22px}header h1{margin:0 0 5px;font-size:22px}header p{margin:0;color:#d4e0ea}.site-nav{display:flex;gap:10px;flex-wrap:wrap;padding:10px 22px;background:#e4ebf1;border-bottom:1px solid #cbd6df}.site-nav a{padding:9px 13px;border-radius:7px;background:#173d5c;color:#fff;text-decoration:none;font-weight:bold;font-size:14px}.wrap{max-width:1450px;margin:auto;padding:18px}.groups,.sections{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.groups button,.sections button,.pages button{border:1px solid #9aabb8;border-radius:6px;padding:9px 11px;background:#fff;color:#173d5c;font-weight:bold;cursor:pointer}.groups button.active,.sections button.active,.pages button.active{background:#173d5c;color:white}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(330px,.9fr);gap:16px}.panel{background:#fff;border:1px solid #dce2e7;border-radius:10px;padding:14px;min-width:0}.panel h2{font-size:18px;margin:0 0 12px}.drawing{background:#fff;border:1px solid #e2e6ea;min-height:360px;position:relative;display:grid;place-items:center;padding:8px}.drawing canvas{width:100%;height:auto;display:block}.caption,.muted{font-size:12px;color:#66737e;margin-top:8px}.pages{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.controls input{padding:9px;border:1px solid #bac5cf;border-radius:7px;min-width:180px;flex:1}.partlist{max-height:690px;overflow:auto}.row{display:grid;grid-template-columns:45px 1fr auto;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid #edf0f2;font-size:13px}.row b{font-size:13px}.row small{display:block;color:#63717d;margin-top:3px}.row button,.action{border:0;border-radius:6px;background:#17618d;color:white;padding:8px 10px;cursor:pointer}.quote-line{display:grid;grid-template-columns:1fr 60px 30px;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #edf0f2;font-size:12px}.quote-line input{width:100%;padding:6px;border:1px solid #cbd4db;border-radius:5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.secondary{background:#596875!important}.empty{padding:16px;text-align:center;color:#71808b}.foot{font-size:12px;color:#65727d;margin-top:12px}@media(max-width:850px){.layout{grid-template-columns:1fr}}@media print{header,.site-nav,.groups,.sections,.controls,.pages,.actions,.foot{display:none!important}.layout{display:block}.panel{border:0}.partlist{max-height:none;overflow:visible}}
 </style></head><body>
-<header><h1>Zamboni 450 — Autres familles de pièces</h1><p>Dessins constructeur et nomenclatures d’origine — sélectionne une famille puis une sous-rubrique.</p></header>
-<main class="wrap">
-<nav class="nav"><a class="btn" href="index.html">← Accueil du catalogue</a><a class="btn" href="motor-pumps.html">Moteur et pompes</a></nav>
-<div class="groups" id="groups"></div><div class="sections" id="sections"></div>
+<header><h1>Zamboni 450 — Autres familles de pièces</h1><p>Catalogue interactif · Dessin constructeur à gauche · Pièces et devis à droite</p></header>
+<nav class="site-nav"><a href="index.html">Accueil du catalogue</a><a href="motor-pumps.html">Moteur et pompes</a></nav>
+<div class="wrap"><div class="groups" id="groups"></div><div class="sections" id="sections"></div>
 <div class="layout">
-<section class="panel"><h2 id="drawingTitle">Dessin constructeur</h2><iframe class="viewer" id="drawing" title="Dessin technique constructeur" loading="lazy"></iframe><p class="info" id="drawingInfo"></p><a class="btn" id="openDrawing" target="_blank" rel="noopener">Ouvrir le dessin seul</a></section>
-<section class="panel"><h2 id="partsTitle">Nomenclature des pièces</h2><div class="pagebuttons" id="pageButtons"></div><iframe class="viewer" id="parts" title="Nomenclature constructeur" loading="lazy"></iframe><p class="info" id="partsInfo">La nomenclature affichée est la page originale du catalogue constructeur. Utilise la recherche du lecteur PDF pour retrouver une référence.</p><a class="btn" id="openParts" target="_blank" rel="noopener">Ouvrir la nomenclature seule</a></section>
-</div></main>
-<script>
-const pdf='450%20Parts%20List%20(1).pdf';
+<section class="panel"><h2 id="drawingTitle">Vue éclatée constructeur</h2><div class="drawing"><canvas id="drawingCanvas" aria-label="Dessin constructeur"></canvas></div><div class="caption" id="drawingCaption">Chargement du dessin constructeur…</div><h2 style="margin-top:16px">Pages du dessin</h2><div class="pages" id="drawingPages"></div></section>
+<section class="panel"><h2 id="partsTitle">Pièces de la famille</h2><div class="controls"><input id="search" type="search" placeholder="Rechercher une référence ou une désignation…"></div><div class="pages" id="listPages"></div><div class="partlist" id="partlist"><div class="empty">Chargement de la nomenclature…</div></div><h2 style="margin-top:20px">Mon devis</h2><div id="quote"><div class="empty">Cliquez sur « Ajouter » pour constituer votre devis.</div></div><div class="actions"><button class="action" onclick="window.print()">Imprimer / enregistrer en PDF</button><button class="action secondary" id="clear">Vider le devis</button></div><p class="foot">Les références et désignations sont reprises du catalogue constructeur. Vérifiez toujours le numéro de série avant commande.</p></section>
+</div></div>
+<script type="module">
+const pdfUrl='450%20Parts%20List%20(1).pdf';
 const groups=[
 {name:'2 · Systèmes électriques',s:[['2.10','Armoire électrique de commande',16,[17]],['2.20','Coffret électrique de commande',18,[19]],['2.30','Ensemble de batteries et chargeurs',20,[21,22,23,24,25,26,27,28,29,30]],['2.40','Éléments du tableau de bord',31,[32]],['2.50','Schéma électrique',33,[34]]]},
 {name:'3 · Essieux et transmission',s:[['3.10','Essieux avant et arrière, direction et suspension',35,[36,37]],['3.20','Ensemble de l’essieu avant',38,[39,40,41]],['3.30','Ensemble de l’essieu arrière',42,[43,44,45]],['3.40','Lavage des pneus (en option)',46,[47]],['3.50','Boîte de transfert et transmission',48,[49]]]},
@@ -35,23 +25,48 @@ const groups=[
 {name:'10 · Rabot de glace',s:[['10.10','Rabot de glace',82,[83,84,85,86,87]],['10.15','Pompe d’eau de lavage',88,[89]],['10.20','Vérin de pression, barre de relevage et chape',90,[91]],['10.30','Système de brosse de rive',92,[93,94,95,96]],['10.40','Accessoire de coupe-bordure (en option)',97,[98]]]},
 {name:'11 · Roulements du convoyeur',s:[['11.10','Roulements du convoyeur',99,[99]]]}
 ];
-let gi=0,si=0,pi=0;
-const $=id=>document.getElementById(id);
-function pdfPage(n){return pdf+'#page='+n+'&zoom=page-width'}
-function render(){
- $('groups').innerHTML=groups.map((g,i)=>'<button data-g="'+i+'" class="'+(i===gi?'active':'')+'">'+g.name+'</button>').join('');
- $('groups').querySelectorAll('button').forEach(b=>b.onclick=()=>{gi=+b.dataset.g;si=0;pi=0;render()});
- $('sections').innerHTML=groups[gi].s.map((s,i)=>'<button data-s="'+i+'" class="'+(i===si?'active':'')+'">'+s[0]+' · '+s[1]+'</button>').join('');
- $('sections').querySelectorAll('button').forEach(b=>b.onclick=()=>{si=+b.dataset.s;pi=0;render()});
- const s=groups[gi].s[si],listPages=s[3];if(pi>=listPages.length)pi=0;
- $('drawingTitle').textContent=s[0]+' — '+s[1]+' : dessin';
- $('drawing').src=pdfPage(s[2]);$('openDrawing').href=pdfPage(s[2]);
- $('drawingInfo').textContent='Page '+s[2]+' du catalogue constructeur. Le dessin original est affiché directement depuis le PDF.';
- $('partsTitle').textContent=s[0]+' — Nomenclature des pièces';
- $('pageButtons').innerHTML=listPages.map((n,i)=>'<button data-p="'+i+'" class="'+(i===pi?'active':'')+'">Page '+n+'</button>').join('');
- $('pageButtons').querySelectorAll('button').forEach(b=>b.onclick=()=>{pi=+b.dataset.p;render()});
- const n=listPages[pi];$('parts').src=pdfPage(n);$('openParts').href=pdfPage(n);
- $('partsInfo').textContent='Page '+n+' du catalogue constructeur · '+(pi+1)+' sur '+listPages.length+' page(s) de nomenclature pour cette rubrique.';
+const $=id=>document.getElementById(id);let pdf,gi=0,si=0,di=0,li=0,rows=[],quote=[];
+const current=()=>groups[gi].s[si];
+function makePages(container,pages,index,handler){$(container).innerHTML=pages.map((n,i)=>'<button type="button" data-i="'+i+'" class="'+(i===index?'active':'')+'">Page '+n+'</button>').join('');$(container).querySelectorAll('button').forEach(b=>b.onclick=()=>handler(+b.dataset.i))}
+async function draw(){
+ const s=current(),n=s[2]+di;if(di>=1){} 
+ $('drawingTitle').textContent='Vue éclatée constructeur — '+s[0]+' '+s[1];
+ const page=await pdf.getPage(n),scale=1.5,viewport=page.getViewport({scale}),canvas=$('drawingCanvas'),ctx=canvas.getContext('2d');
+ canvas.width=viewport.width;canvas.height=viewport.height;await page.render({canvasContext:ctx,viewport}).promise;
+ $('drawingCaption').textContent='Dessin original du constructeur · page '+n+' du catalogue.';
+ makePages('drawingPages',[s[2]],0,()=>{});
 }
-render();
+function lineItems(textContent){
+ const items=textContent.items.filter(x=>x.str&&x.str.trim()).map(x=>({str:x.str.trim(),x:x.transform[4],y:x.transform[5]}));
+ const lines=[];for(const it of items){let line=lines.find(l=>Math.abs(l.y-it.y)<2);if(!line){line={y:it.y,items:[]};lines.push(line)}line.items.push(it)}
+ return lines.sort((a,b)=>b.y-a.y).map(l=>l.items.sort((a,b)=>a.x-b.x).map(x=>x.str).join(' ').replace(/\s+/g,' ').trim());
+}
+function parseRows(lines){
+ const out=[];let active=null;
+ const part=/^(?:[A-Z0-9]{1,4}-[A-Z0-9]{3,}|[A-Z0-9]{2,}-[A-Z0-9]{2,})$/;
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i];if(/^(IND|PART NO\.|DESCRIPTION|QTY|S\/N RANGE)$/i.test(line))continue;
+  const m=line.match(/^(\d+[A-Z]?)\s+([A-Z0-9][A-Z0-9-]{3,})\s+(.+)$/);
+  if(m){if(active)out.push(active);active={item:m[1],partNo:m[2],description:m[3],qty:'',serialRange:''};continue}
+  if(active&&/^\d+(?:\s|$)/.test(line)&&!active.qty){const q=line.match(/^(\d+|OPT)\s*(.*)$/);if(q){active.qty=q[1];active.serialRange=q[2]||'';continue}}
+  if(active&&/^\d{4,5}-?$/.test(line)){active.serialRange=line;continue}
+  if(active){if(!active.qty&&/^(\d+|OPT)$/.test(line))active.qty=line;else active.description+=' '+line}
+ }
+ if(active)out.push(active);
+ return out.filter(x=>x.partNo&&!/^\d+$/.test(x.partNo));
+}
+async function loadList(){
+ const s=current(),pageNo=s[3][li],page=await pdf.getPage(pageNo),tc=await page.getTextContent(),lines=lineItems(tc);
+ rows=parseRows(lines);
+ $('partsTitle').textContent='Pièces — '+s[0]+' '+s[1];
+ const q=$('search').value.toLowerCase();const filtered=rows.filter(p=>(p.item+' '+p.partNo+' '+p.description).toLowerCase().includes(q));
+ $('partlist').innerHTML=filtered.map((p,i)=>'<div class="row"><b>Rep. '+p.item+'</b><div><b>'+p.partNo+'</b><small>'+p.description+'</small><small>Qté catalogue : '+(p.qty||'—')+' · S/N '+(p.serialRange||'voir catalogue')+'</small></div><button type="button" data-i="'+i+'">Ajouter</button></div>').join('')||'<div class="empty">Aucune ligne reconnue sur cette page avec ce filtre. Consultez la page originale en ouvrant le PDF constructeur.</div>';
+ $('partlist').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>add(filtered[+b.dataset.i]));
+ $('partsPageInfo');
+}
+function add(p){const key=p.partNo;let x=quote.find(q=>q.key===key);if(x)x.qty++;else quote.push({key,partNo:p.partNo,description:p.description,qty:1});renderQuote()}
+function renderQuote(){$('quote').innerHTML=quote.length?quote.map((p,i)=>'<div class="quote-line"><div><b>'+p.partNo+'</b><br>'+p.description+'</div><input type="number" min="1" value="'+p.qty+'" data-i="'+i+'"><button data-r="'+i+'">×</button></div>').join(''):'<div class="empty">Aucune pièce dans le devis. Ajoutez des pièces depuis la liste.</div>';$('quote').querySelectorAll('input').forEach(e=>e.onchange=()=>{quote[+e.dataset.i].qty=Math.max(1,+e.value||1);renderQuote()});$('quote').querySelectorAll('[data-r]').forEach(e=>e.onclick=()=>{quote.splice(+e.dataset.r,1);renderQuote()})}
+async function render(){ $('groups').innerHTML=groups.map((g,i)=>'<button data-g="'+i+'" class="'+(i===gi?'active':'')+'">'+g.name+'</button>').join('');$('groups').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{gi=+b.dataset.g;si=di=li=0;render()});$('sections').innerHTML=groups[gi].s.map((s,i)=>'<button data-s="'+i+'" class="'+(i===si?'active':'')+'">'+s[0]+' · '+s[1]+'</button>').join('');$('sections').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{si=di=li=0;render()});const s=current();di=0;li=0;makePages('listPages',s[3],li,async i=>{li=i;await loadList();makePages('listPages',s[3],li,arguments.callee)});await draw();await loadList()}
+$('search').addEventListener('input',loadList);$('clear').onclick=()=>{quote=[];renderQuote()};
+try{const lib=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs';pdf=await lib.getDocument(pdfUrl).promise;await render();renderQuote()}catch(e){$('drawingCaption').textContent='Impossible de charger le dessin constructeur : '+e.message;$('partlist').innerHTML='<div class="empty">Le catalogue ne peut pas être chargé. Actualisez la page ou vérifiez votre connexion.</div>'}
 </script></body></html>
