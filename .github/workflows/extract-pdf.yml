@@ -55,12 +55,12 @@ jobs:
           for file in files:
               if not file.exists(): continue
               with file.open(encoding="utf-8") as f:
-                  reader=csv.reader(f, delimiter="\\t")
+                  reader=csv.reader(f, delimiter="\t")
                   h=next(reader, None)
                   if header is None: header=h
                   rows.extend(row for row in reader if row and len(row)>=12)
           with target.open("w",encoding="utf-8",newline="") as f:
-              w=csv.writer(f,delimiter="\\t");w.writerow(header or []);w.writerows(rows)
+              w=csv.writer(f,delimiter="\t");w.writerow(header or []);w.writerows(rows)
           for file in files:
               if file.exists(): file.unlink()
           PY
