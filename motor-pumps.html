@@ -8,7 +8,7 @@
 <body><header><h1>Zamboni 450 — Moteur et pompes</h1><p>Catalogue de pièces interactif · Famille 1.10 · Prototype</p></header>
 <div class="wrap"><div class="notice"><b>Attention :</b> GEN 1 et GEN 2 sont distinctes. Les références doivent être confirmées avec le numéro de série de la machine avant toute commande. Les dessins sont ceux du catalogue constructeur ; aucune géométrie 3D OEM n'est fournie à ce stade.</div>
 <div class="controls"><input id="search" type="search" placeholder="Rechercher une référence ou une désignation…" style="flex:1;min-width:230px"><select id="generation"><option value="GEN 1">GEN 1 — S/N 12276 à 14664</option><option value="GEN 2">GEN 2 — S/N 14665 et suivants</option></select></div>
-<div class="layout"><section class="panel"><h2>Vue éclatée constructeur</h2><div class="drawing"><img id="diagram" src="extraction/diagrams/page-006.png" alt="Vue éclatée constructeur"></div><div class="caption" id="diagramCaption">Sélectionnez un repère dans la liste située sous le dessin pour afficher les pièces correspondantes.</div><h2 style="margin-top:16px">Numéros des repères</h2><div class="parts" id="markers"></div></section>
+<div class="layout"><section class="panel"><h2>Vue éclatée constructeur</h2><div class="drawing"><a id="diagramLink" href="extraction/diagrams/page-006.png" target="_blank" rel="noopener" title="Ouvrir le dessin en haute résolution"><img id="diagram" src="extraction/diagrams/page-006.png" alt="Vue éclatée constructeur"></a></div><div class="caption" id="diagramCaption">Sélectionnez un repère dans la liste située sous le dessin pour afficher les pièces correspondantes.</div><h2 style="margin-top:16px">Numéros des repères</h2><div class="parts" id="markers"></div></section>
 <section class="panel quote-panel"><h2>Pièces de la famille</h2><div class="partlist" id="partlist"></div><h2 style="margin-top:20px">Mon devis</h2><div id="quote"><div class="empty">Cliquez sur « Ajouter » pour constituer votre devis.</div></div><div class="actions"><button class="action" onclick="window.print()">Imprimer / enregistrer en PDF</button><button class="action secondary" id="clear">Vider le devis</button></div><p class="foot">Le devis contient uniquement les pièces ajoutées. Modifiez les quantités ou supprimez les lignes si nécessaire.</p></section></div></div>
 <script>
 let data,quote=[];
@@ -21,9 +21,11 @@ function selectItem(i){
 }
 function render(){
  const g=$('generation').value,items=filtered();
- $('diagram').src=g==='GEN 1'?'extraction/diagrams/page-006.png':'extraction/diagrams/page-009.png';
+ const diagramPath=g==='GEN 1'?'extraction/diagrams/page-006.png':'extraction/diagrams/page-009.png';
+ $('diagram').src=diagramPath;
+ $('diagramLink').href=diagramPath;
  $('diagram').alt='Vue éclatée constructeur moteur et pompes '+g;
- $('diagramCaption').textContent='Choisissez un numéro sous le dessin pour afficher les références correspondantes.';
+ $('diagramCaption').textContent='Cliquez sur le dessin pour l’ouvrir en haute résolution et mieux lire les traits de repérage. Les numéros sous le dessin servent à retrouver les pièces.';
  const inds=[...new Set([...items.map(p=>p.item),'32'])].sort((a,b)=>Number(a)-Number(b));
  $('markers').innerHTML=inds.map(i=>'<button type="button" data-item="'+i+'" class="'+(window.selected===i?'active':'')+'">'+i+'</button>').join('');
  $('markers').querySelectorAll('button').forEach(b=>b.onclick=()=>selectItem(b.dataset.item));
