@@ -42,7 +42,28 @@ jobs:
           # Keep the previously generated full OCR text; only regenerate coordinate TSVs
           # for the two motor/pump exploded-view pages used by the interactive viewer.
           for p in 006 009; do
-            tesseract "extraction/diagrams/page-${p}.png" "extraction/diagrams/page-${p}" -l eng --psm 11 tsv 2>/dev/null || true
+            for mode in 11 12 6; do
+              tesseract "extraction/diagrams/page-${p}.png" "extraction/diagrams/page-${p}-psm${mode}" -l eng --psm ${mode} tsv 2>/dev/null || true
+            done
+            python - "${p}" <<'PY'
+          import sys, csv
+          from pathlib import Path
+          p=sys.argv[1]
+          files=[Path(f"extraction/diagrams/page-{p}-psm{m}.tsv") for m in (11,12,6)]
+          target=Path(f"extraction/diagrams/page-{p}.tsv")
+          rows=[]; header=None
+          for file in files:
+              if not file.exists(): continue
+              with file.open(encoding="utf-8") as f:
+                  reader=csv.reader(f, delimiter="\\t")
+                  h=next(reader, None)
+                  if header is None: header=h
+                  rows.extend(row for row in reader if row and len(row)>=12)
+          with target.open("w",encoding="utf-8",newline="") as f:
+              w=csv.writer(f,delimiter="\\t");w.writerow(header or []);w.writerows(rows)
+          for file in files:
+              if file.exists(): file.unlink()
+          PY
           done
           python - <<'PY'
           import fitz, json
@@ -50,7 +71,7 @@ jobs:
           out = {}
           for n in (6, 9):
               page = doc[n-1]
-              out[f"page-{n:03}"] = {"width": round(page.rect.width*2), "height": round(page.rect.height*2)}
+              out[f"page-{n:03}"] = {"width": round(page.rect.width*4), "height": round(page.rect.height*4)}
           with open("extraction/diagrams/dimensions.json", "w") as f:
               json.dump(out, f, indent=2)
           PY
