@@ -1,0 +1,49 @@
+name: Extract Zamboni 450 parts list
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra
+          python -m pip install --upgrade pip
+          pip install pymupdf pillow
+      - name: Extract PDF text and page previews
+        run: |
+          mkdir -p extraction/previews
+          python - <<'PY'
+          import fitz, os
+          from PIL import Image, ImageOps, ImageDraw
+          pdf_path = "450 Parts List (1).pdf"
+          doc = fitz.open(pdf_path)
+          with open("extraction/texte_extrait.txt", "w", encoding="utf-8") as out:
+              out.write(f"Document: {pdf_path}\nNombre de pages: {len(doc)}\n\n")
+              for i, page in enumerate(doc):
+                  out.write(f"\n\n===== PAGE {i+1} =====\n")
+                  out.write(page.get_text("text"))
+                  pix = page.get_pixmap(matrix=fitz.Matrix(1.0,1.0), alpha=False)
+                  pix.save(f"extraction/previews/page-{i+1:03}.png")
+          with open("extraction/nombre_pages.txt", "w") as f:
+              f.write(str(len(doc)))
+          PY
+      - name: OCR scanned pages in French and English
+        run: |
+          for f in extraction/previews/*.png; do
+            base=$(basename "$f" .png)
+            tesseract "$f" "extraction/previews/$base" -l fra+eng 2>/dev/null || true
+          done
+          cat extraction/previews/*.txt > extraction/ocr_complet.txt
+      - name: Commit extracted text
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extraction
+          git commit -m "Extract searchable text from Zamboni 450 parts list" || echo "No changes"
+          git push
