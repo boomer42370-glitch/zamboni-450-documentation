@@ -25,7 +25,7 @@ const groups=[
 {name:'10 · Rabot de glace',s:[['10.10','Rabot de glace',82,[83,84,85,86,87]],['10.15','Pompe d’eau de lavage',88,[89]],['10.20','Vérin de pression, barre de relevage et chape',90,[91]],['10.30','Système de brosse de rive',92,[93,94,95,96]],['10.40','Accessoire de coupe-bordure (en option)',97,[98]]]},
 {name:'11 · Roulements du convoyeur',s:[['11.10','Roulements du convoyeur',99,[99]]]}
 ];
-const $=id=>document.getElementById(id);let pdf,gi=0,si=0,di=0,li=0,rows=[],quote=[];
+const $=id=>document.getElementById(id);const requestedFamily=Number(new URLSearchParams(location.search).get('famille'));let pdf,gi=Number.isInteger(requestedFamily)&&requestedFamily>=2&&requestedFamily<=11?requestedFamily-2:0,si=0,di=0,li=0,rows=[],quote=[];
 const current=()=>groups[gi].s[si];
 function makePages(container,pages,index,handler){$(container).innerHTML=pages.map((n,i)=>'<button type="button" data-i="'+i+'" class="'+(i===index?'active':'')+'">Page '+n+'</button>').join('');$(container).querySelectorAll('button').forEach(b=>b.onclick=()=>handler(+b.dataset.i))}
 async function draw(){
