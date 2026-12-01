@@ -31,8 +31,14 @@ function makePages(container,pages,index,handler){$(container).innerHTML=pages.m
 async function draw(){
  const s=current(),n=s[2]+di;if(di>=1){} 
  $('drawingTitle').textContent='Vue éclatée constructeur — '+s[0]+' '+s[1];
- const page=await pdf.getPage(n),scale=1.5,viewport=page.getViewport({scale}),canvas=$('drawingCanvas'),ctx=canvas.getContext('2d');
- canvas.width=viewport.width;canvas.height=viewport.height;await page.render({canvasContext:ctx,viewport}).promise;
+ const page=await pdf.getPage(n);
+ // Rendu haute définition : 3x minimum, jusqu'à 4x sur les écrans haute densité.
+ const scale=Math.min(4,Math.max(3,(window.devicePixelRatio||1)*2));
+ const viewport=page.getViewport({scale}),canvas=$('drawingCanvas'),ctx=canvas.getContext('2d',{alpha:false});
+ canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
+ canvas.style.width='100%';canvas.style.height='auto';
+ ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+ await page.render({canvasContext:ctx,viewport}).promise;
  $('drawingCaption').textContent='Dessin original du constructeur · page '+n+' du catalogue.';
  makePages('drawingPages',[s[2]],0,()=>{});
 }
